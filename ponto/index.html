@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ponto RHAqui | Ponto pelo celular para o comércio</title>
-<meta name="description" content="Ponto RHAqui: registro de ponto pelo celular com localização, folgas e atestados aprovados por e-mail e folha do mês em PDF. Implantação e suporte da RHAqui, em Candeias e região.">
+<meta name="description" content="Ponto RHAqui: ponto pelo celular com localização, entrada por CPF e senha, escala e espelho no app, folgas e atestados aprovados por e-mail, resumo diário e folha do mês em PDF. Serviço da RHAqui Soluções Empresariais.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -319,6 +319,33 @@ footer a:hover{color:#fff}
 .lst li:before{content:"✓";position:absolute;left:0;color:var(--ver);font-weight:800}
 @media(max-width:980px){.ph .g,.ped .g,.mos{grid-template-columns:1fr}.vant{grid-template-columns:1fr}.passos{grid-template-columns:1fr 1fr}.ph .tel .cel+.cel{display:none}}
 @media(max-width:620px){.passos{grid-template-columns:1fr}.form .dup,.form .bts{grid-template-columns:1fr}.ph{padding:48px 0 56px}.sec{padding:64px 0}}
+
+.vant.fun div{background:#fff}
+.grupo{margin-top:56px}
+.grupo h3.gt{font-size:22px;color:var(--esc);display:flex;align-items:center;gap:10px}
+.grupo h3.gt i{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--cla);color:var(--ver);border-radius:999px;padding:4px 10px}
+.vant h3 small{display:inline-block;margin-left:6px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;background:var(--pon);color:var(--esc);border-radius:999px;padding:2px 8px;vertical-align:middle}
+.aten{margin:0 16px 12px;background:#FFF7ED;border:1px solid #FDBA74;border-radius:12px;padding:10px 12px;font-size:13px;color:#7c2d12}
+.aten b{display:block;margin-bottom:4px}
+.tela .av{margin:10px 12px 0;background:#FFF7ED;border:1px solid #FDBA74;color:#7c2d12;border-radius:10px;padding:8px;font-size:10.5px;text-align:center}
+.cli-g{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.cli{border:1px solid var(--lin);border-radius:22px;padding:26px;display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center;background:#fff}
+.cli .lg{width:150px;height:110px;border-radius:16px;background:var(--fun);display:grid;place-items:center;overflow:hidden}
+.cli .lg img{max-width:85%;max-height:85%;object-fit:contain}
+.cli .lg.vazio{border:2px dashed var(--lin);color:var(--sua);font-size:12px;text-align:center;padding:10px}
+.cli h3{font-size:20px;color:var(--esc)}
+.cli .onde{color:var(--ver);font-weight:600;font-size:14px;margin:2px 0 8px}
+.cli p{color:var(--sua);font-size:15px}
+.cli blockquote{margin-top:10px;font-style:italic;color:var(--esc);font-size:14.5px;border-left:3px solid var(--pon);padding-left:10px}
+.prc{width:100%;border-collapse:collapse;margin-top:36px;background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--lin)}
+.prc th{background:var(--esc);color:#fff;text-align:left;padding:14px 16px;font-size:15px}
+.prc td{padding:14px 16px;border-top:1px solid var(--lin);font-size:15.5px}
+.prc td b{color:var(--esc);font-size:18px}
+.cond{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.cond span{background:var(--cla);color:var(--esc);border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px}
+.nota{margin-top:16px;font-size:13.5px;color:var(--sua)}
+@media(max-width:980px){.cli-g{grid-template-columns:1fr}}
+@media(max-width:620px){.cli{grid-template-columns:1fr}.prc th,.prc td{padding:10px;font-size:14px}}
 </style>
 </head>
 <body>
@@ -341,13 +368,13 @@ footer a:hover{color:#fff}
 <section class="ph" id="inicio">
   <div class="wrap g">
     <div>
-      <span class="selo">Em uso em Candeias</span>
+      <span class="selo">Serviço RHAqui · em uso em Candeias</span>
       <h1>Ponto <span>RH</span>Aqui</h1>
       <span class="cont" data-cont="Ponto RHAqui" hidden></span>
-      <p class="lead">O ponto da sua equipe pelo celular, com localização, sem aplicativo e sem relógio de ponto. Nós implantamos, treinamos a equipe e acompanhamos.</p>
+      <p class="lead">O ponto da sua equipe pelo celular, com localização e entrada segura por CPF e senha. Cada funcionário vê a própria escala e o próprio espelho; você recebe tudo pronto por e-mail. Nós implantamos, treinamos a equipe e acompanhamos.</p>
       <div class="acoes">
         <a class="btn btn-cla" href="#pedido">Solicitar o Ponto RHAqui</a>
-        <a class="btn btn-bor" id="waTopo" href="#pedido"><span>Pedir pelo formulário</span></a>
+        <a class="btn btn-bor" href="#planos"><span>Ver planos</span></a>
       </div>
     </div>
     <div class="tel">
@@ -355,7 +382,10 @@ footer a:hover{color:#fff}
         <div class="cab"><b>Olá, Ana</b><small>Empresa: Sua Loja</small></div>
         <div class="hora">07:58</div><div class="dt">segunda-feira</div>
         <div class="bt v">Registrar entrada</div>
+        <div class="bt c">Minha escala</div>
+        <div class="bt c">Meu espelho</div>
         <div class="bt c">Pedir folga ou atestado</div>
+        <div class="av">Amanhã você não está escalado. Bom descanso!</div>
         <div class="reg"><div><span>Entrada</span><b>07:58</b></div><div><span>Saída almoço</span><b>—</b></div><div><span>Saída</span><b>—</b></div></div>
       </div></div>
     </div>
@@ -364,27 +394,41 @@ footer a:hover{color:#fff}
 
 <section class="sec">
   <div class="wrap">
-    <span class="olho">Por que usar</span>
-    <h2>Ponto organizado sem complicar a rotina</h2>
+    <span class="olho">O que o Ponto RHAqui faz</span>
+    <h2>Tudo o que a sua equipe e você precisam, sem relógio de ponto</h2>
+    <p class="intro">Nada para instalar: o funcionário abre um link no celular. A planilha e os e-mails ficam com a sua empresa, com o seu nome e a sua logo.</p>
+
+    <div class="grupo"><h3 class="gt">Para o funcionário <i>no celular</i></h3>
     <div class="vant">
-      <div><h3>Batida pelo celular</h3><p>O funcionário abre um link e registra entrada, almoço e saída. Data, hora e localização ficam gravadas em cada registro.</p></div>
-      <div><h3>Conta feita sozinha</h3><p>Atrasos, horas extras e saldo calculados pela escala de cada pessoa, com a tolerância da CLT.</p></div>
-      <div><h3>Folgas e atestados</h3><p>O pedido chega por e-mail e o gestor aprova ou recusa com um clique. Atestado vai com foto.</p></div>
-      <div><h3>Resumo todo dia</h3><p>Às 18h chega um e-mail com quem bateu, quem atrasou e quem está de folga.</p></div>
-      <div><h3>Folha do mês pronta</h3><p>Todo dia 1º, a folha de ponto de cada funcionário em PDF, pronta para assinar e mandar ao contador.</p></div>
-      <div><h3>Gente de RH por trás</h3><p>Suporte humano pelo WhatsApp e ajuste às regras da convenção do comércio da região.</p></div>
-    </div>
+      <div><h3>Entrada com CPF e senha</h3><p>Cada pessoa entra com o próprio CPF. No primeiro acesso cria a sua senha; esqueceu, recupera sozinha com CPF e data de nascimento; pode trocar quando quiser.</p></div>
+      <div><h3>Batida com localização</h3><p>Entrada, almoço e saída. Cada registro grava data, hora e localização do momento da batida.</p></div>
+      <div><h3>Minha escala</h3><p>O funcionário vê os seus horários e folgas dos próximos dias, sem perguntar a ninguém.</p></div>
+      <div><h3>Meu espelho</h3><p>Acompanha as próprias batidas, horas e saldo do mês. Menos dúvida e menos discussão no fechamento.</p></div>
+      <div><h3>Aviso de folga</h3><p>O app avisa quando a pessoa não está escalada hoje ou amanhã, para ninguém vir à toa nem faltar por engano.</p></div>
+      <div><h3>Folga e atestado pelo app</h3><p>O pedido sai do celular com o motivo e a foto ou PDF do atestado, e a pessoa acompanha a resposta em "Meus pedidos".</p></div>
+    </div></div>
+
+    <div class="grupo"><h3 class="gt">Para o gestor <i>no e-mail e na planilha</i></h3>
+    <div class="vant">
+      <div><h3>Conta feita sozinha</h3><p>Horas, atrasos, horas extras e saldo pela escala de cada pessoa, com a tolerância da CLT aplicada.</p></div>
+      <div><h3>Aprovação com um clique</h3><p>Folgas, atestados e ajustes de dias anteriores chegam por e-mail com Aprovar e Recusar. Fica registrado quem aprovou e quando.</p></div>
+      <div><h3>Resumo diário às 18h30</h3><p>Todo dia, quem veio, quem faltou e quem está de folga, com o quadro "Atenção hoje" quando houver atraso, falta ou pendência.</p></div>
+      <div><h3>Aviso só quando há atraso</h3><p>Nada de e-mail a cada entrada: você só é avisado quando alguém chega atrasado além da tolerância.</p></div>
+      <div><h3>Resumo semanal e folhas do mês</h3><p>Toda segunda às 7h, o resumo da semana. Todo dia 1º, as folhas de ponto de todos em PDF de uma página, com espaço para assinatura, prontas para o contador.</p></div>
+      <div><h3>Enviado pela RHAqui</h3><p>Os e-mails saem da conta da RHAqui, e a planilha fica protegida contra apagamento acidental. Suporte humano pelo WhatsApp.</p></div>
+    </div></div>
   </div>
 </section>
 
 <section class="sec" style="padding-top:0">
   <div class="wrap">
     <span class="olho">Como fica na prática</span>
-    <h2>O que o gestor recebe</h2>
+    <h2>O que chega para o gestor</h2>
     <p class="intro">Exemplo com dados fictícios.</p>
     <div class="mos">
       <div class="mock">
-        <div class="bar">Resumo do dia · 18h</div>
+        <div class="bar">Resumo do dia · 18h30</div>
+        <div class="aten"><b>Atenção hoje</b>Bruna Lima chegou 14 min atrasada · Carlos Rocha pediu folga para sexta (aguardando aprovação)</div>
         <div class="cp">
           <table>
             <tr><th>Funcionário</th><th>Entrada</th><th>Saída</th><th>Situação</th></tr>
@@ -394,7 +438,7 @@ footer a:hover{color:#fff}
             <tr><td>Daniela Reis</td><td>07:55</td><td>18:10</td><td class="ok">+1h extra</td></tr>
           </table>
         </div>
-        <div class="leg">Chega por e-mail todos os dias, sem precisar abrir planilha.</div>
+        <div class="leg">Chega por e-mail todos os dias, sem precisar abrir a planilha.</div>
       </div>
       <div class="mock">
         <div class="bar">Folha de ponto · Ana Souza · Outubro</div>
@@ -407,21 +451,37 @@ footer a:hover{color:#fff}
             <tr><td colspan="4"><b>Total do mês</b></td><td class="ok"><b>+2:15</b></td></tr>
           </table>
         </div>
-        <div class="leg">PDF de uma página com espaço para assinaturas, enviado no dia 1º.</div>
+        <div class="leg">PDF de uma página com assinaturas da empresa e do colaborador, enviado no dia 1º e disponível a qualquer momento.</div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="sec" style="padding-top:0">
+<section class="sec" id="planos" style="background:var(--fun)">
+  <div class="wrap">
+    <span class="olho">Planos</span>
+    <h2>Preço claro, sem relógio para comprar</h2>
+    <table class="prc">
+      <tr><th>Funcionários</th><th>Mensalidade</th><th>Implantação única</th></tr>
+      <tr><td>Até 5</td><td><b>R$ 59</b>/mês</td><td>R$ 197</td></tr>
+      <tr><td>6 a 10</td><td><b>R$ 89</b>/mês</td><td>R$ 197</td></tr>
+      <tr><td>11 a 20</td><td><b>R$ 139</b>/mês</td><td>R$ 297</td></tr>
+      <tr><td>Acima de 20</td><td><b>R$ 139</b> + R$ 6 por funcionário extra</td><td>R$ 297</td></tr>
+    </table>
+    <div class="cond"><span>15 dias grátis, sem cobrar implantação</span><span>Treinamento online de 30 min incluso</span><span>Plano anual à vista com 10% de desconto</span><span>Contrato mínimo de 3 meses</span></div>
+    <p class="nota">Logo da empresa e e-mails automáticos inclusos a partir de 6 funcionários; até 5, acréscimo de R$ 20/mês. Ajustes fora do plano: R$ 80/hora. O Ponto RHAqui é um controle de jornada simples e não é um registrador eletrônico de ponto (REP); para empresas com mais de 20 funcionários, funciona como controle complementar e recomendamos confirmar com o seu contador.</p>
+  </div>
+</section>
+
+<section class="sec">
   <div class="wrap">
     <span class="olho">Como contratar</span>
     <h2>Do pedido ao primeiro registro</h2>
     <div class="passos">
       <div><h3>Pedido</h3><p>Você envia os dados da empresa pelo formulário abaixo, por WhatsApp ou por e-mail.</p></div>
       <div><h3>Conversa</h3><p>Entendemos horários, escalas e quem aprova folgas e atestados.</p></div>
-      <div><h3>Implantação</h3><p>Montamos tudo com os dados da sua equipe e treinamos os funcionários.</p></div>
-      <div><h3>Acompanhamento</h3><p>Suporte pelo WhatsApp e folha do mês todo dia 1º.</p></div>
+      <div><h3>Implantação</h3><p>Cadastramos a equipe, as escalas e os acessos, e treinamos os funcionários.</p></div>
+      <div><h3>Acompanhamento</h3><p>Suporte pelo WhatsApp, resumo todo dia e folhas do mês no dia 1º.</p></div>
     </div>
   </div>
 </section>
