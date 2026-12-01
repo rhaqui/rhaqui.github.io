@@ -361,20 +361,68 @@ button.btn{font-family:inherit}
 .modal .form .bts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.modal .form .bts .btn{padding:14px 16px;font-size:15px;white-space:nowrap}
 .modal .form .obs{font-size:12.5px;color:var(--sua);margin-top:12px}
 @media(max-width:620px){.modal .form .dup,.modal .form .bts{grid-template-columns:1fr}.modal .form{padding:22px 18px}}
+
+/* ===== versão enxuta 01/12 ===== */
+.vit .sc{position:absolute;inset:0;opacity:0;animation:troca 9s infinite;background:#fff;font-size:11px;color:#1F4B40}
+.vit .sc.s2{animation-delay:3s}.vit .sc.s3{animation-delay:6s}
+.vit .ah{background:#2c4a40;color:#fff;padding:14px 12px 12px}.vit .ah b{display:block;font-size:13px}.vit .ah small{opacity:.8}
+.vit .ab{padding:10px}.vit .hr{font-size:30px;font-weight:800;text-align:center;margin-top:4px}.vit .dt{text-align:center;color:#5b6b66;margin-bottom:8px}
+.vit .bt{border:1px solid #d6e4e0;border-radius:9px;padding:7px;text-align:center;font-weight:700;margin-top:6px}.vit .bt.on{background:#0F766E;color:#fff;border-color:#0F766E}
+.vit .loc{color:#0F766E;font-weight:700;text-align:center;margin-top:8px;font-size:10px}
+.vit .ln{display:flex;justify-content:space-between;padding:6px 2px;border-bottom:1px solid #edf3f1}.vit .ln.hj{background:#E6F6F2;font-weight:700}.vit .ln.fg span:last-child{color:#b45309;font-weight:700}
+.vit .kp{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:6px}.vit .kp div{background:#E6F6F2;border-radius:8px;padding:6px;text-align:center}.vit .kp b{display:block;font-size:15px}.vit .kp .ok2{color:#0F766E}.vit .kp small{color:#5b6b66}
+@media(max-width:560px){.vit .sc{font-size:9px}.vit .hr{font-size:22px}.vit .bt{padding:4px}}
+@media(prefers-reduced-motion:reduce){.vit .sc{animation:none}.vit .sc.s1{opacity:1}}
+
+.dig-sec .extras{display:grid;margin-top:24px}.dig-sec .ext.sob{color:var(--txt)}
+.cards-2{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+
+.sec-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:32px;align-items:center}
+.sec-top .ilu{width:100%;height:auto}
+@media(max-width:820px){.sec-top{grid-template-columns:1fr}.sec-top .ilu{max-width:380px;margin:0 auto}}
+
+.card.foto{padding:0;overflow:hidden}.card.foto img{width:100%;height:150px;object-fit:cover;display:block}.card.foto .cb{display:flex;flex-direction:column;gap:6px;padding:16px 20px 20px;flex:1}
+
+.vit .fone{position:absolute;left:0;bottom:0;z-index:2;width:200px;aspect-ratio:390/800;border:8px solid #10221d;border-radius:32px;overflow:hidden;background:#fff;box-shadow:0 24px 48px rgba(16,34,29,.35)}
+.vit .flut.a{left:4%;right:auto;top:34px;bottom:auto;animation:pulo 9s infinite}
+.vit .flut.b{left:auto;right:-8px;top:auto;bottom:150px}
+@keyframes troca{0%{opacity:0;transform:translateY(0)}4%{opacity:1}33%{opacity:1;transform:translateY(-4%)}37%,100%{opacity:0}}
+@keyframes pulo{0%,2%{transform:scale(.9);opacity:0}6%,30%{transform:scale(1);opacity:1}34%,100%{opacity:1}}
+@media(max-width:900px){.vit .fone{width:150px}.vit .flut.b{left:auto;right:0}}
+@media(max-width:560px){.vit .fone{width:130px;border-width:6px;border-radius:24px}.vit .flut.a{bottom:8px}.vit .flut.b{top:0}}
+@media(prefers-reduced-motion:reduce){.vit .flut.a{animation:none}}
+.escolha .esc-bt.dig .i{background:#b45309}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:22px}
+.card{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--lin);border-radius:18px;padding:20px;text-decoration:none;color:var(--txt);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(31,75,64,.14)}
+.card h3{font-size:19px;color:var(--esc);margin:0}
+.card p{margin:0;color:var(--sua);font-size:15px;flex:1}
+.card .vai2{font-weight:700;color:var(--ver);font-size:14.5px;margin-top:6px}
+.card .tg{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--ver)}
+.dig-sec{background:linear-gradient(135deg,#1F4B40,#0F766E);color:#fff}
+.dig-sec h2,.dig-sec .olho{color:#fff}.dig-sec .intro{color:#d8efe9}
+.dig-sec .card{border:0}
+.dig-sec .card.dest{border:3px solid #7ED67A}
+.dig-sec .card .tg{color:#b45309}
+.quem-c{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:28px;align-items:center;margin-top:18px}
+.quem-c img{width:100%;height:auto;border-radius:18px}
+@media(max-width:720px){.quem-c{grid-template-columns:1fr}}
+#empresa .cards{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.linha-at{display:inline-block;margin-top:10px;font-size:14px;color:var(--sua)}
+
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a href="#inicio" class="marca"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.2"/><path d="M5.5 19.5c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/></svg><i></i></span><span><b>RH</b>Aqui</span></a>
+    <a href="/" class="marca"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.2"/><path d="M5.5 19.5c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/></svg><i></i></span><span><b>RH</b>Aqui</span></a>
     <nav class="menu">
-      <a href="#servicos">Serviços</a>
-      <a href="#solucoes">Ponto e Escala</a>
-      <a href="#vagas">Vagas</a>
-      <a href="#planos">Planos</a>
-      <a href="#quem">Quem somos</a>
-      <a href="/escala/">Escala pronta</a>
+      <a href="/#empresa">Para empresas</a>
+      <a href="/#digital">Soluções digitais</a>
+      <a href="/#candidato">Candidatos</a>
+      <a href="/#quem">Quem somos</a>
+      <a href="/pedido/">Fazer pedido</a>
       <a class="btn btn-pri" href="https://wa.me/5571992022915" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg><span>Fale conosco</span></a>
     </nav>
   </div>
@@ -382,22 +430,22 @@ button.btn{font-family:inherit}
 
 <div class="escolha">
   <div class="wrap">
-    <p>Você é:</p>
-    <a class="esc-bt" href="#servicos"><span class="i"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></span><span><b>Sou empresa</b><small>Quero cuidar da minha equipe</small></span></a>
-    <a class="esc-bt cand" href="#vagas"><span class="i"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.9 3.1-6.5 7-6.5s7 2.6 7 6.5"/></svg></span><span><b>Sou candidato</b><small>Quero buscar oportunidades e aprimorar meu currículo</small></span></a>
+    <p>Você procura:</p>
+    <a class="esc-bt" href="#empresa"><span class="i"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></span><span><b>Sou empresa</b><small>Quero cuidar da minha equipe</small></span></a>
+    <a class="esc-bt dig" href="#digital"><span class="i"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 15v-3M12 15V9M16 15v-5"/></svg></span><span><b>Soluções digitais</b><small>Ponto, escala, planilhas e apps</small></span></a>
+    <a class="esc-bt cand" href="#candidato"><span class="i"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.9 3.1-6.5 7-6.5s7 2.6 7 6.5"/></svg></span><span><b>Sou candidato</b><small>Quero buscar oportunidades e aprimorar meu currículo</small></span></a>
   </div>
 </div>
 
-<!-- HERO -->
 <section class="hero" id="inicio">
   <div class="wrap hero-g">
     <div>
-      <span class="pill"><i></i>Consultoria de RH para o comércio · Candeias, Madre de Deus e Salvador</span>
+      <span class="pill"><i></i>Presencial em Candeias e região até Salvador · Online para todo o Brasil</span>
       <h1>O RH da sua loja, resolvido por <em>quem é daqui</em>.</h1>
       <p class="lead">Vagas, admissões, exames, ponto, escalas e demissões, do jeito que a CLT e a convenção do comércio pedem. Você cuida das vendas; a gente cuida da equipe.</p>
       <div class="acoes">
-        <a class="btn btn-pri" href="#ficha" data-ct="Conversa gratuita|Agende uma conversa gratuita|empresa">Agende uma conversa gratuita</a>
-        <a class="btn btn-sec" href="#servicos">Ver serviços</a>
+        <a class="btn btn-pri" href="/pedido/?tipo=conversa">Agende uma conversa gratuita</a>
+        <a class="btn btn-sec" href="#empresa">Ver serviços</a>
       </div>
       <div class="checks">
         <span><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Atendimento presencial e por WhatsApp</span>
@@ -405,9 +453,13 @@ button.btn{font-family:inherit}
         <span><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Tecnologia própria</span>
       </div>
     </div>
-    <div class="colagem">
+    <div class="colagem vit" aria-label="Telas do Ponto RHAqui e do Escala RHAqui (dados fictícios)">
       <img class="f1" src="https://images.pexels.com/photos/36730430/pexels-photo-36730430.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Vendedora sorrindo atendendo cliente no balcão de uma loja de roupas">
-      <img class="f2" src="https://images.pexels.com/photos/8475204/pexels-photo-8475204.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Dois donos de loja sorrindo">
+      <div class="fone"><div class="tela">
+<div class="sc s1"><div class="ah"><b>Ponto RHAqui</b><small>Olá, Maria Souza</small></div><div class="ab"><div class="hr">07:58</div><div class="dt">Terça, 1 de dezembro</div><div class="bt on">Registrar entrada</div><div class="bt">Saída para almoço</div><div class="bt">Retorno do almoço</div><div class="bt">Saída final</div><div class="loc">Localização confirmada</div></div></div>
+<div class="sc s2"><div class="ah"><b>Minha escala</b><small>Comércio 44h</small></div><div class="ab"><div class="ln"><span>Seg</span><span>08:00 – 18:00</span></div><div class="ln"><span>Ter</span><span>08:00 – 18:00</span></div><div class="ln"><span>Qua</span><span>08:00 – 18:00</span></div><div class="ln"><span>Qui</span><span>08:00 – 18:00</span></div><div class="ln"><span>Sex</span><span>08:00 – 18:00</span></div><div class="ln hj"><span>Sáb</span><span>08:00 – 12:00</span></div><div class="ln fg"><span>Dom</span><span>Folga</span></div></div></div>
+<div class="sc s3"><div class="ah"><b>Meu espelho</b><small>Novembro 2026</small></div><div class="ab"><div class="kp"><div><b>141:07</b><small>trabalhadas</small></div><div><b class="ok2">+0:59</b><small>saldo</small></div></div><div class="ln"><span>28 sáb</span><span>07:58 · 12:00</span></div><div class="ln"><span>27 sex</span><span>08:00 · 18:00</span></div><div class="ln"><span>26 qui</span><span>08:02 · 18:00</span></div><div class="ln"><span>25 qua</span><span>08:00 · 18:01</span></div><div class="ln"><span>24 ter</span><span>07:57 · 18:04</span></div></div></div>
+</div></div>
       <div class="flut a"><span class="ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Entrada registrada · 07:58</b><small>Ponto RHAqui · com localização</small></div></div>
       <div class="flut b"><span class="ok"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><div><b>Escala de dezembro pronta</b><small>Domingos e feriados no rodízio</small></div></div>
     </div>
@@ -421,67 +473,87 @@ button.btn{font-family:inherit}
   </div>
 </div>
 
-<!-- SERVIÇOS -->
-<section class="sec" id="servicos">
+
+<span id="servicos"></span><span id="planos"></span>
+<section class="sec" id="empresa">
   <div class="wrap">
-    <span class="olho">Consultoria de RH completa</span>
-    <h2>Da vaga aberta ao último dia do funcionário</h2>
-    <p class="intro">Contrate tudo ou só o que fizer sentido hoje. Atendemos empresas sem RH próprio e apoiamos quem já tem alguém cuidando do pessoal, sempre junto com o seu contador.</p>
+    <div class="sec-top"><div>
+    <span class="olho">Sou empresa</span>
+    <h2>Dúvida com férias, rescisão ou escala?</h2>
+    <p class="intro">Deixe o RH com a gente: da vaga aberta ao último dia do funcionário, do jeito que a CLT e a convenção pedem. Escolha o que precisa; os detalhes e o pedido abrem em outra página.</p>
+    </div><svg class="ilu" width="480" height="360" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Ilustração: profissional pensativo diante de processos de RH">
+<circle cx="250" cy="190" r="150" fill="#E6F6F2"/>
+<g font-family="Inter,Arial,sans-serif" font-weight="700">
+<g transform="translate(40 40)"><rect width="104" height="40" rx="20" fill="#fff" stroke="#c9dad5"/><text x="52" y="26" font-size="15" fill="#1F4B40" text-anchor="middle">Férias?</text></g>
+<g transform="translate(330 30)"><rect width="118" height="40" rx="20" fill="#fff" stroke="#c9dad5"/><text x="59" y="26" font-size="15" fill="#1F4B40" text-anchor="middle">Rescisão?</text></g>
+<g transform="translate(20 130)"><rect width="96" height="40" rx="20" fill="#0F766E"/><text x="48" y="26" font-size="15" fill="#fff" text-anchor="middle">Escala?</text></g>
+<g transform="translate(370 120)"><rect width="90" height="40" rx="20" fill="#fff" stroke="#c9dad5"/><text x="45" y="26" font-size="15" fill="#1F4B40" text-anchor="middle">CLT?</text></g>
+<text x="300" y="112" font-size="44" fill="#7ED67A">?</text><text x="170" y="98" font-size="30" fill="#0F766E" opacity=".6">?</text>
+</g>
+<circle cx="160" cy="92" r="4" fill="#c9dad5"/><circle cx="185" cy="118" r="6" fill="#c9dad5"/>
+<rect x="60" y="300" width="380" height="14" rx="7" fill="#1F4B40"/>
+<g transform="translate(300 250) rotate(-6)"><rect width="96" height="56" rx="6" fill="#fff" stroke="#c9dad5"/><rect x="10" y="12" width="60" height="6" rx="3" fill="#9fb8b1"/><rect x="10" y="26" width="74" height="5" rx="2.5" fill="#d6e4e0"/><rect x="10" y="38" width="50" height="5" rx="2.5" fill="#d6e4e0"/></g>
+<g transform="translate(316 238) rotate(4)"><rect width="96" height="56" rx="6" fill="#fff" stroke="#c9dad5"/><rect x="10" y="12" width="44" height="6" rx="3" fill="#0F766E"/><rect x="10" y="26" width="74" height="5" rx="2.5" fill="#d6e4e0"/><rect x="10" y="38" width="62" height="5" rx="2.5" fill="#d6e4e0"/></g>
+<path d="M150 300c0-62 34-96 92-96s92 34 92 96z" fill="#7fb8d6"/>
+<path d="M226 206l16 26 16-26z" fill="#fff"/>
+<path d="M238 214l4 6 4-6-4 50z" fill="#1F4B40"/>
+<rect x="228" y="176" width="28" height="34" rx="10" fill="#5a3a28"/>
+<ellipse cx="242" cy="146" rx="42" ry="48" fill="#6b4430"/>
+<path d="M200 140c-2-34 18-52 42-52s46 16 42 52c-6-14-14-22-20-24-14 6-38 6-52 0-6 4-10 12-12 24z" fill="#1d1410"/>
+<path d="M206 158c4 26 18 38 36 38s32-12 36-38c-6 10-14 14-20 14-6 6-26 6-32 0-6 0-14-4-20-14z" fill="#1d1410"/>
+<ellipse cx="200" cy="150" rx="7" ry="11" fill="#6b4430"/><ellipse cx="284" cy="150" rx="7" ry="11" fill="#6b4430"/>
+<path d="M220 132q8-7 16 0M250 129q9-5 17 2" stroke="#1d1410" stroke-width="4" fill="none" stroke-linecap="round"/>
+<circle cx="228" cy="146" r="4" fill="#1d1410"/><circle cx="258" cy="146" r="4" fill="#1d1410"/>
+<path d="M236 178q8-4 16 0" stroke="#6b4430" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M302 250c10-30 2-56-20-70" stroke="#7fb8d6" stroke-width="30" fill="none" stroke-linecap="round"/>
+<circle cx="270" cy="182" r="16" fill="#6b4430"/><rect x="258" y="166" width="10" height="20" rx="5" fill="#6b4430"/>
+<path d="M182 250c-8 20-6 36 0 50" stroke="#7fb8d6" stroke-width="30" fill="none" stroke-linecap="round"/>
+</svg></div>
+    <div class="cards"><a class="card foto" href="/pedido/?tipo=rh&mod=contratar"><img src="https://images.pexels.com/photos/4226115/pexels-photo-4226115.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Entrevista de emprego numa loja" loading="lazy"><div class="cb"><span class="tg">01</span><h3>Contratar bem</h3><span class="cont" data-cont="Contratar bem" hidden></span><p>Você só conversa com os finalistas. Recrutamento, admissão e exames.</p><span class="vai2">Ver detalhes e pedir &rarr;</span></div></a><a class="card foto" href="/pedido/?tipo=rh&mod=manter"><img src="https://images.pexels.com/photos/8475205/pexels-photo-8475205.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Colegas de avental conversando na loja" loading="lazy"><div class="cb"><span class="tg">02</span><h3>Manter a equipe em dia</h3><span class="cont" data-cont="Manter a equipe em dia" hidden></span><p>Departamento pessoal, regulamento, treinamentos e clima.</p><span class="vai2">Ver detalhes e pedir &rarr;</span></div></a><a class="card foto" href="/pedido/?tipo=rh&mod=proteger"><img src="https://images.pexels.com/photos/7875831/pexels-photo-7875831.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pessoa assinando documento" loading="lazy"><div class="cb"><span class="tg">03</span><h3>Proteger a empresa</h3><span class="cont" data-cont="Proteger a empresa" hidden></span><p>Prevenção antes da reclamação trabalhista: CLT, advertências e rescisões.</p><span class="vai2">Ver detalhes e pedir &rarr;</span></div></a><a class="card" href="/pedido/?tipo=eventos"><span class="tg">Equipe unida</span><h3>Eventos e confraternizações</h3><span class="cont" data-cont="Eventos e confraternizações" hidden></span><p>Fim de ano, integração e datas comemorativas, dentro do seu orçamento.</p><span class="vai2">Planejar meu evento &rarr;</span></a><a class="card" href="/pedido/?tipo=planos"><span class="tg">Formas de contratar</span><h3>Planos</h3><p>Avulso, RH Essencial ou RH Completo. Começa com uma conversa gratuita.</p><span class="vai2">Ver planos &rarr;</span></a></div>
+  </div>
+</section>
 
-    <div class="jor-g">
-      <article class="jor clic">
-        <div class="foto"><img src="https://images.pexels.com/photos/4226115/pexels-photo-4226115.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Entrevista de emprego"><span class="num">01 · CONTRATAR</span></div>
-        <div class="corpo">
-          <h3>Contratar bem</h3><span class="cont" data-cont="Contratar bem" hidden></span>
-          <p class="sub">Você só conversa com os finalistas.</p>
-          <ul class="opc">
-            <li><label><input type="checkbox" class="srv" data-mod="Contratar bem" value="Recrutamento e seleção"><span><b>Recrutamento e seleção</b>: triagem, entrevistas, testes e referências. Triagem a partir de R$ 97 por vaga, com a 1ª vaga grátis (<a href="/vagas/cadastrar/#triagem" style="text-decoration:underline;position:relative;z-index:2">ver níveis</a>)</span></label></li>
-            <li><label><input type="checkbox" class="srv" data-mod="Contratar bem" value="Admissão"><span><b>Admissão</b>: documentos, contrato, acordo de compensação e envio ao contador</span></label></li>
-            <li><label><input type="checkbox" class="srv" data-mod="Contratar bem" value="Exames ocupacionais e controle do vencimento de cada ASO"><span><b>Exames ocupacionais</b> e controle do vencimento de cada ASO</span></label></li>
-          </ul>
-          <p class="dica">Marque o que precisa e peça:</p>
-          <button type="button" class="btn btn-pri pedir" data-mod="Contratar bem">Pedir os serviços marcados</button>
-        </div>
-      </article>
-      <article class="jor clic">
-        <div class="foto"><img src="https://images.pexels.com/photos/8475205/pexels-photo-8475205.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Colegas de avental conversando na loja"><span class="num">02 · MANTER</span></div>
-        <div class="corpo">
-          <h3>Manter a equipe em dia</h3><span class="cont" data-cont="Manter a equipe em dia" hidden></span>
-          <p class="sub">Rotina organizada e gente que fica.</p>
-          <ul class="opc">
-            <li><label><input type="checkbox" class="srv" data-mod="Manter a equipe em dia" value="Ponto RHAqui (ponto pelo celular)"><span><b>Ponto RHAqui</b>: ponto pelo celular com localização, escala e espelho no app e folha do mês em PDF. A partir de R$ 59/mês (<a href="/ponto/" style="text-decoration:underline;position:relative;z-index:2">ver detalhes</a>)</span></label></li>
-            <li><label><input type="checkbox" class="srv" data-mod="Manter a equipe em dia" value="Departamento pessoal"><span><b>Departamento pessoal</b>: ponto, férias, 13º, atestados, afastamentos e benefícios</span></label></li>
-            <li><label><input type="checkbox" class="srv" data-mod="Manter a equipe em dia" value="Regulamento interno, cargos e salários e treinamentos"><span><b>Regulamento interno</b>, <b>cargos e salários</b> e <b>treinamentos</b></span></label></li>
-            <li><label><input type="checkbox" class="srv" data-mod="Manter a equipe em dia" value="Pesquisa de clima com plano de ação simples"><span><b>Pesquisa de clima</b> com plano de ação simples</span></label></li>
-            <li><label><input type="checkbox" class="srv" data-mod="Manter a equipe em dia" value="LGPD trabalhista"><span><b>LGPD trabalhista</b>: atestados, fotos e dados guardados como a lei pede</span></label></li>
-          </ul>
-          <p class="dica">Marque o que precisa e peça:</p>
-          <button type="button" class="btn btn-pri pedir" data-mod="Manter a equipe em dia">Pedir os serviços marcados</button>
-        </div>
-      </article>
-      <article class="jor clic">
-        <div class="foto"><img src="https://images.pexels.com/photos/7875831/pexels-photo-7875831.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pessoa assinando documento"><span class="num">03 · PROTEGER</span></div>
-        <div class="corpo">
-          <h3>Proteger a empresa</h3><span class="cont" data-cont="Proteger a empresa" hidden></span>
-          <p class="sub">Prevenção antes da reclamação trabalhista.</p>
-          <ul class="opc">
-            <li><label><input type="checkbox" class="srv" data-mod="Proteger a empresa" value="Adequação à CLT e à convenção"><span><b>Adequação à CLT e à convenção</b>: jornada, horas extras, banco de horas e pisos</span></label></li>
-            <li><label><input type="checkbox" class="srv" data-mod="Proteger a empresa" value="Advertências e medidas disciplinares aplicadas do jeito certo"><span><b>Advertências e medidas disciplinares</b> aplicadas do jeito certo</span></label></li>
-            <li><label><input type="checkbox" class="srv" data-mod="Proteger a empresa" value="Demissão e rescisão"><span><b>Demissão e rescisão</b>: aviso, verbas, documentos e exame demissional</span></label></li>
-            <li><label><input type="checkbox" class="srv" data-mod="Proteger a empresa" value="Entrevista de desligamento para entender por que as pessoas saem"><span><b>Entrevista de desligamento</b> para entender por que as pessoas saem</span></label></li>
-          </ul>
-          <p class="dica">Marque o que precisa e peça:</p>
-          <button type="button" class="btn btn-pri pedir" data-mod="Proteger a empresa">Pedir os serviços marcados</button>
-        </div>
-      </article>
-    </div>
-
-    <div class="extras">
-      <div class="ext sob clic">
+<span id="solucoes"></span>
+<section class="sec dig-sec" id="digital">
+  <div class="wrap">
+    <div class="sec-top"><div>
+    <span class="olho">Soluções digitais</span>
+    <h2>Planilha travada? Controle no caderno?</h2>
+    <p class="intro">Montamos planilhas, apps, portais e dashboards sob medida para empresas, funcionários e autônomos resolverem problemas do dia a dia.</p>
+    </div><svg class="ilu" width="480" height="360" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Ilustração: profissional diante de uma planilha complexa">
+<circle cx="230" cy="190" r="150" fill="#E6F6F2"/>
+<g transform="translate(270 34)"><rect width="190" height="150" rx="12" fill="#fff" stroke="#c9dad5"/><rect width="190" height="26" rx="12" fill="#1F4B40"/><rect y="14" width="190" height="12" fill="#1F4B40"/>
+<g fill="#E6F6F2"><rect x="12" y="38" width="36" height="16" rx="3"/><rect x="54" y="38" width="36" height="16" rx="3"/><rect x="96" y="38" width="36" height="16" rx="3"/><rect x="138" y="38" width="40" height="16" rx="3"/><rect x="12" y="60" width="36" height="16" rx="3"/><rect x="96" y="60" width="36" height="16" rx="3"/><rect x="138" y="60" width="40" height="16" rx="3"/><rect x="12" y="82" width="36" height="16" rx="3"/><rect x="54" y="82" width="36" height="16" rx="3"/><rect x="138" y="82" width="40" height="16" rx="3"/></g>
+<rect x="54" y="60" width="36" height="16" rx="3" fill="#fde2e2"/><rect x="96" y="82" width="36" height="16" rx="3" fill="#fde2e2"/>
+<text x="62" y="72" font-family="Inter,Arial" font-size="10" font-weight="700" fill="#c0392b">#REF!</text><text x="100" y="94" font-family="Inter,Arial" font-size="10" font-weight="700" fill="#c0392b">#N/D</text>
+<text x="12" y="122" font-family="monospace" font-size="11" fill="#1F4B40">=SE(PROCV(A2;Plan2!...</text>
+<path d="M14 136h160" stroke="#d6e4e0" stroke-width="5" stroke-linecap="round"/></g>
+<path d="M276 196c-20 10-26 30-14 44" stroke="#9fb8b1" stroke-width="3" fill="none" stroke-dasharray="6 6"/>
+<text x="40" y="96" font-family="Inter,Arial" font-weight="800" font-size="46" fill="#7ED67A">?</text>
+<text x="80" y="60" font-family="Inter,Arial" font-weight="800" font-size="28" fill="#0F766E" opacity=".6">?</text>
+<rect x="40" y="300" width="400" height="14" rx="7" fill="#1F4B40"/>
+<path d="M250 300l14-62h120l-14 62z" fill="#9fb8b1"/><path d="M240 300h150v6H240z" fill="#7d9993"/>
+<circle cx="317" cy="268" r="7" fill="#fff" opacity=".7"/>
+<path d="M100 300c0-60 32-94 88-94s88 34 88 94z" fill="#0F766E"/>
+<path d="M172 208q16 22 32 0" stroke="#0b5c56" stroke-width="5" fill="none"/>
+<rect x="175" y="178" width="26" height="32" rx="10" fill="#7a4a2e"/>
+<g fill="#24160f"><circle cx="160" cy="118" r="26"/><circle cx="188" cy="98" r="28"/><circle cx="218" cy="116" r="26"/><circle cx="150" cy="148" r="22"/><circle cx="226" cy="148" r="22"/><circle cx="156" cy="176" r="18"/><circle cx="222" cy="176" r="18"/></g>
+<ellipse cx="188" cy="148" rx="36" ry="42" fill="#7a4a2e"/>
+<path d="M154 128c10-22 58-22 68 0-10-8-26-10-34-10s-24 2-34 10z" fill="#24160f"/>
+<path d="M168 136q8-6 15 0M194 136q8-6 15 0" stroke="#24160f" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<circle cx="176" cy="150" r="4" fill="#24160f"/><circle cx="201" cy="150" r="4" fill="#24160f"/>
+<path d="M180 172q8 4 16-2" stroke="#4a2a18" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<circle cx="152" cy="164" r="4" fill="#7ED67A"/>
+<path d="M124 250c-14-40-6-80 22-100" stroke="#0F766E" stroke-width="28" fill="none" stroke-linecap="round"/>
+<circle cx="150" cy="140" r="14" fill="#7a4a2e"/>
+<path d="M250 252c20 10 36 18 50 26" stroke="#0F766E" stroke-width="28" fill="none" stroke-linecap="round"/>
+<circle cx="304" cy="282" r="13" fill="#7a4a2e"/>
+</svg></div>
+    <div class="extras"><div class="ext sob">
         <div>
           <div class="lot" data-lottie="dashboard" aria-hidden="true"></div>
           <span class="tag">Novo · Tecnologia sob medida</span>
-          <h3>Planilhas, portais e dashboards para a sua empresa</h3><span class="cont" data-cont="Planilha de controle|Dashboard|Portal da empresa|Automação de relatórios e avisos|App ou formulário no celular|Integração Google Planilhas e Excel/OneDrive|Apresentação gerencial em PowerPoint|Solução sob medida" hidden></span>
+          <h3>Planilhas, apps, portais e dashboards sob medida</h3><span class="cont" data-cont="Planilha de controle|Dashboard|Portal da empresa|Automação de relatórios e avisos|App ou formulário no celular|Integração Google Planilhas e Excel/OneDrive|Apresentação gerencial em PowerPoint|Solução sob medida" hidden></span>
           <p>Montamos planilhas, portais e painéis para organizar o que hoje está no papel, no caderno ou na cabeça de alguém, e para mostrar os números do negócio num lugar só.</p>
           <ul>
             <li>Planilhas de controle: estoque, caixa, vendas, entregas, frota, pedidos</li>
@@ -509,7 +581,7 @@ button.btn{font-family:inherit}
           <div class="entregues" id="entregues" hidden><b>Pedidos já recebidos</b>
             <ul data-cont-lista="Planilha de controle|Dashboard|Portal da empresa|Automação de relatórios e avisos|App ou formulário no celular|Integração Google Planilhas e Excel/OneDrive|Apresentação gerencial em PowerPoint|Solução sob medida"></ul>
           </div>
-          <button type="button" class="btn btn-pri" id="abrePlan">Faça seu pedido</button>
+          <a class="btn btn-pri" href="/pedido/?tipo=planilhas">Pedir orçamento grátis</a>
         </div>
         <div class="vitrine" aria-hidden="true">
           <div>
@@ -567,156 +639,22 @@ button.btn{font-family:inherit}
           </div>
           <div class="aviso-ex">Exemplos com dados fictícios</div>
         </div>
-      </div>
-      <div class="ext transp emprep">
-        <img src="https://images.pexels.com/photos/33693159/pexels-photo-33693159.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Funcionários entrando em um micro-ônibus">
-        <div><span class="tag">Com parceiro de transporte</span><h3>Transporte da equipe (fretamento)</h3><p>Rotas e horários montados pela escala de cada funcionário, com veículos licenciados e seguro. Comparamos com o custo do vale-transporte.</p><span class="embreve">Em preparação · em breve</span></div>
-      </div>
-      <div class="ext clic"><div class="lot" data-lottie="curriculo" aria-hidden="true"></div><span class="tag">Para quem busca emprego</span><h3>Currículos profissionais</h3><span class="cont" data-cont="Currículo profissional" hidden></span><p>Currículo bem escrito, com revisão e dicas para a entrevista.</p><a class="vai" href="#ficha" data-ct="Currículo profissional|Quero fazer meu currículo|pessoa">Quero fazer meu currículo &rarr;</a></div>
-      <div class="ext clic"><div class="lot" data-lottie="perfil" aria-hidden="true"></div><span class="tag">Novo</span><h3>Consultoria de LinkedIn</h3><span class="cont" data-cont="Consultoria de LinkedIn" hidden></span><p>Para profissionais: perfil completo, foto, título e resumo que chamam a atenção de recrutadores. Para empresas: página da empresa e vagas no LinkedIn para atrair bons candidatos. Feito sob medida com o Claude, uma das IAs mais avançadas do mundo, e revisado pela nossa especialista em RH.</p><a class="vai" href="/linkedin/">Conhecer a consultoria &rarr;</a></div>
-      <div class="ext clic"><div class="lot" data-lottie="eventos" aria-hidden="true"></div><span class="tag">Equipe unida</span><h3>Eventos e confraternizações</h3><span class="cont" data-cont="Eventos e confraternizações" hidden></span><p>Fim de ano, integração e datas comemorativas, com fornecedores parceiros e dentro do seu orçamento.</p><button type="button" class="btn btn-pri" id="abreEv">Planejar meu evento</button></div>
+      </div></div>
+    <p class="intro" style="margin-top:28px">Também da nossa casa:</p>
+    <div class="cards cards-2"><a class="card dest" href="/ponto/"><span class="tg">Destaque</span><h3>Ponto RHAqui</h3><span class="cont" data-cont="Ponto RHAqui" hidden></span><p>Ponto pelo celular com localização, escala e espelho no app e folha do mês em PDF. A partir de R$ 59/mês.</p><span class="vai2">Conhecer o Ponto &rarr;</span></a><a class="card dest" href="/escala/"><span class="tg">Destaque</span><h3>Escala RHAqui</h3><span class="cont" data-cont="Escala RHAqui" hidden></span><p>A gente monta a escala da sua equipe com domingos e feriados no rodízio, do jeito que a convenção pede.</p><span class="vai2">Quero minha escala &rarr;</span></a></div>
     </div>
   </div>
 </section>
 
-<!-- PRODUTOS -->
-<section class="sec prod" id="solucoes">
+<span id="vagas"></span>
+<section class="sec" id="candidato">
   <div class="wrap">
-    <span class="olho">Soluções próprias</span>
-    <h2>Tecnologia simples, com RH de verdade por trás</h2>
-    <p class="intro">Ferramentas que nós mesmos criamos e implantamos. Você não instala nada nem precisa entender de sistema: a gente monta, treina a equipe e acompanha.</p>
-    <div class="prod-g">
-      <article class="pcard clic">
-        <div>
-          <div class="lot" data-lottie="relogio" aria-hidden="true"></div>
-          <span class="badge">Em uso em Candeias</span>
-          <h3>Ponto <span>RH</span>Aqui</h3>
-          <div class="sub">Ponto pelo celular, com localização</div><span class="cont" data-cont="Ponto RHAqui" hidden></span>
-          <ul>
-            <li>Entrada por CPF e senha, sem aplicativo e sem relógio de ponto</li>
-            <li>Batida com localização; escala e espelho no celular do funcionário</li>
-            <li>Folgas e atestados pelo app, aprovados por e-mail com um clique</li>
-            <li>Resumo diário às 18h30 com "Atenção hoje" e aviso só de atraso</li>
-            <li>Folhas em PDF com assinatura todo dia 1º</li>
-          </ul>
-          <div class="rod">A partir de R$ 59/mês · 15 dias grátis</div>
-          <a class="btn btn-cla estica" href="/ponto/" style="margin-top:20px">Conhecer e solicitar</a>
-        </div>
-        <div class="cel"><div class="tela">
-          <div class="cab"><b>Olá, Uislani</b><small>Empresa: Sua Loja</small></div>
-          <div class="hora">07:58</div><div class="dt">segunda-feira, 23 de novembro</div>
-          <div class="bt v">Registrar entrada</div>
-          <div class="bt c">Minha escala · Meu espelho</div>
-          <div class="bt c">Pedir folga ou atestado</div>
-          <div class="reg"><div><span>Entrada</span><b>07:58</b></div><div><span>Saída almoço</span><b>—</b></div><div><span>Saída</span><b>—</b></div></div>
-        </div></div>
-      </article>
-      <article class="pcard clic">
-        <div>
-          <div class="lot" data-lottie="calendario" aria-hidden="true"></div>
-          <span class="badge">Novidade</span>
-          <h3>Escala <span>RH</span>Aqui</h3>
-          <div class="sub">Montagem de escalas de trabalho</div><span class="cont" data-cont="Escala RHAqui" hidden></span>
-          <ul>
-            <li>Nós montamos a escala do mês, dentro da CLT e da convenção do comércio</li>
-            <li>Folgas, domingos e feriados no rodízio</li>
-            <li>Cobertura mínima garantida no horário de pico</li>
-            <li>Acordo de compensação e PDF para assinatura</li>
-            <li>Escala aprovada vai direto para o Ponto RHAqui</li>
-          </ul>
-          <div class="rod">Adesão R$ 149,99 + a partir de R$ 49,99/mês por loja · online para todo o Brasil</div>
-          <a class="btn btn-cla estica" href="/escala/#pedido" style="margin-top:20px">Quero minha escala</a>
-        </div>
-        <div class="msub">
-          <div class="t">Dezembro · Loja Centro</div>
-          <table>
-            <tr><th>S</th><th>T</th><th>Q</th><th>Q</th><th>S</th><th>S</th><th>D</th></tr>
-            <tr><td>A</td><td>A</td><td class="f">F</td><td>A</td><td>A</td><td>A</td><td class="n">B</td></tr>
-            <tr><td>B</td><td class="f">F</td><td>B</td><td>B</td><td>B</td><td class="n">A</td><td class="f">F</td></tr>
-            <tr><td>C</td><td>C</td><td>C</td><td class="f">F</td><td>C</td><td>C</td><td class="n">C</td></tr>
-            <tr><td class="f">F</td><td>D</td><td>D</td><td>D</td><td class="f">F</td><td>D</td><td class="n">D</td></tr>
-          </table>
-          <div class="leg"><span>A–D turnos</span><span>F folga</span></div>
-        </div>
-      </article>
-    </div>
+    <span class="olho">Sou candidato</span>
+    <h2>Procurando emprego no comércio?</h2>
+    <div class="cards"><a class="card" href="/vagas/"><span class="tg">Grátis</span><h3>Vagas abertas</h3><p>Veja as vagas do comércio da região e candidate-se.</p><span class="vai2">Ver vagas &rarr;</span></a><a class="card" href="/pedido/?tipo=curriculo"><span class="tg">Para quem busca emprego</span><h3>Currículo profissional</h3><span class="cont" data-cont="Currículo profissional" hidden></span><p>Currículo bem escrito, com revisão e dicas para a entrevista.</p><span class="vai2">Quero fazer meu currículo &rarr;</span></a><a class="card" href="/linkedin/"><span class="tg">Novo</span><h3>Consultoria de LinkedIn</h3><span class="cont" data-cont="Consultoria de LinkedIn" hidden></span><p>Perfil que chama a atenção de recrutadores, revisado pela nossa especialista em RH.</p><span class="vai2">Conhecer a consultoria &rarr;</span></a></div>
   </div>
 </section>
 
-<!-- PRAIA / REGIÃO -->
-<section class="praia">
-  <div class="wrap">
-    <span class="olho" style="color:#9be89a">Onde atendemos</span>
-    <h2>Presencial em Candeias e região. Online para todo o Brasil.</h2>
-    <p>Da loja do centro à barraca da praia, vamos até a sua empresa em Candeias e nas cidades vizinhas, até Salvador. De qualquer lugar do Brasil, atendemos por vídeo e WhatsApp.</p>
-    <div class="locais"><span>Presencial: Candeias e cidades vizinhas, até Salvador</span><span>Online: todo o Brasil</span></div>
-  </div>
-  <span class="credito">Foto: praia de Buraquinho, Lauro de Freitas (BA)</span>
-</section>
-
-<!-- VAGAS -->
-<section class="sec" id="vagas">
-  <div class="wrap vag-g">
-    <div class="vag-f">
-      <img src="https://images.pexels.com/photos/7679784/pexels-photo-7679784.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Vendedora ajudando cliente a escolher uma camisa">
-      <div class="flut"><span class="ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Banco de talentos</b><small>Avisamos quando surgir a sua vaga</small></div></div>
-    </div>
-    <div>
-      <span class="olho">Vagas</span>
-      <h2>Procurando emprego no comércio?</h2>
-      <p class="intro">Veja as vagas de empresas de Candeias, Salvador e região, conferidas pela nossa equipe. Empresas anunciam grátis. Mande o seu currículo para o nosso banco de talentos. Não tem currículo ou quer melhorar o seu, ou o seu LinkedIn? A gente faz.</p>
-      <div class="vag-bt">
-        <a class="btn btn-pri" href="/vagas/">Ver vagas abertas</a>
-        <a class="btn btn-sec" href="/vagas/candidatar/">Enviar meu currículo</a>
-        <a class="btn btn-sec" href="#ficha" data-ct="Currículo profissional|Quero fazer meu currículo|pessoa">Quero fazer meu currículo</a>
-        <a class="btn btn-sec" href="/linkedin/">Quero melhorar meu LinkedIn</a>
-        <a class="btn btn-sec" href="/vagas/cadastrar/">Sou empresa: anunciar vaga grátis</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PLANOS -->
-<section class="sec planos" id="planos">
-  <div class="wrap">
-    <span class="olho">Formas de contratar</span>
-    <h2>Do serviço avulso ao RH completo</h2>
-    <div class="pl-g">
-      <div class="pl">
-        <h3>Avulso</h3><div class="para">Para uma necessidade pontual</div><span class="cont" data-cont="Orçamento de serviço avulso" hidden></span>
-        <p>Uma vaga, uma admissão ou demissão, um regulamento, uma escala ou um currículo. Orçamento fechado antes de começar.</p>
-        <a class="btn btn-sec" href="#ficha" data-ct="Orçamento de serviço avulso|Pedir orçamento|empresa">Pedir orçamento</a>
-      </div>
-      <div class="pl dest">
-        <span class="fit">Recomendado</span>
-        <h3>RH Essencial</h3><div class="para">Para quem não tem RH próprio</div><span class="cont" data-cont="Plano RH Essencial" hidden></span>
-        <p>Ponto RHAqui + acompanhamento mensal do ponto e das escalas + uma consulta por mês para tirar dúvidas trabalhistas.</p>
-        <a class="btn btn-cla" href="#ficha" data-ct="Plano RH Essencial|Quero o plano RH Essencial|empresa">Quero o Essencial</a>
-      </div>
-      <div class="pl">
-        <h3>RH Completo</h3><div class="para">Para quem quer delegar o RH</div><span class="cont" data-cont="Plano RH Completo" hidden></span>
-        <p>Vagas, recrutamento, admissão, exames, departamento pessoal, ponto, escalas, transporte, demissões e treinamentos, com o seu contador. Um RH inteiro, sem contratar um.</p>
-        <a class="btn btn-sec" href="#ficha" data-ct="Plano RH Completo|Quero o plano RH Completo|empresa">Quero o Completo</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- COMO -->
-<section class="sec" id="como">
-  <div class="wrap">
-    <span class="olho">Como trabalhamos</span>
-    <h2>Começar é simples</h2>
-    <div class="passos">
-      <div class="passo"><h3>Conversa gratuita</h3><p>Visitamos a sua empresa ou falamos por vídeo para entender a rotina.</p></div>
-      <div class="passo"><h3>Diagnóstico e proposta</h3><p>Mostramos o que está em risco e o que resolver primeiro, com valores claros.</p></div>
-      <div class="passo"><h3>Implantação</h3><p>Montamos tudo, entregamos os documentos e treinamos a equipe.</p></div>
-      <div class="passo"><h3>Acompanhamento</h3><p>Suporte humano e local pelo WhatsApp. Mudou a lei ou a convenção, avisamos você.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- QUEM SOMOS -->
 <section class="sec quem" id="quem">
   <div class="wrap">
     <span class="olho">Quem somos</span>
@@ -747,43 +685,7 @@ button.btn{font-family:inherit}
     </div>
     </div>
     <div class="frase">RH simples, humano e que funciona.</div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="sec" id="duvidas">
-  <div class="wrap faq-g">
-    <div>
-      <span class="olho">Dúvidas frequentes</span>
-      <h2>Perguntas comuns</h2>
-      <p class="intro">Não achou a sua? Chame no WhatsApp: a gente responde rápido.</p>
-    </div>
-    <div>
-      <details open><summary>Minha empresa é pequena. Vale a pena ter consultoria de RH?</summary><p>Vale, principalmente para evitar problemas trabalhistas. Uma reclamação por hora extra ou jornada mal controlada costuma custar muito mais do que organizar o RH desde o início.</p></details>
-      <details><summary>Vocês substituem o meu contador?</summary><p>Não. Trabalhamos junto com ele: organizamos o ponto, as ocorrências e os documentos dos funcionários, e o contador recebe tudo pronto para fechar a folha.</p></details>
-      <details><summary>Vocês marcam os exames admissionais e demissionais?</summary><p>Sim. Encaminhamos o funcionário para a clínica de medicina do trabalho, acompanhamos o resultado (ASO) e avisamos quando os exames periódicos estiverem perto de vencer.</p></details>
-      <details><summary>Como funciona o transporte de colaboradores?</summary><p>Montamos as rotas pelos endereços e horários da equipe e contratamos o fretamento com uma empresa parceira, com veículos licenciados e seguro. Você recebe uma proposta comparando o custo com o do vale-transporte.</p></details>
-      <details><summary>Atendem fora de Candeias?</summary><p>Sim. Presencialmente, atendemos Candeias e as cidades vizinhas, até Salvador. Online, por vídeo e WhatsApp, atendemos empresas de todo o Brasil.</p></details>
-      <details><summary>Preciso contratar o Ponto RHAqui para usar os outros serviços?</summary><p>Não. Cada serviço pode ser contratado separadamente.</p></details>
-      <details><summary>Quanto custa?</summary><p>Depende do tamanho da equipe e do serviço. Depois da conversa gratuita, enviamos uma proposta com valores fechados.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="cta" id="contato">
-  <div class="wrap">
-    <div class="cta-box">
-      <div>
-        <h2>Vamos conversar sobre a sua equipe?</h2>
-        <p>Conte o que mais toma o seu tempo com funcionários. Em poucos minutos dizemos como podemos ajudar.</p>
-      </div>
-      <div class="lado">
-        <a class="btn btn-cla" href="#ficha" data-ct="Conversa gratuita|Agende uma conversa gratuita|empresa">Chamar no WhatsApp</a>
-        <a class="btn btn-bor" href="mailto:rhaqui.solucoes@gmail.com">Enviar e-mail</a>
-        <div class="infos"><span>WhatsApp: (71) 99202-2915</span><span>E-mail: rhaqui.solucoes@gmail.com</span><span>Candeias/BA</span></div>
-      </div>
-    </div>
+    <p style="text-align:center;margin-top:18px"><a class="btn btn-pri" href="/pedido/?tipo=conversa">Agende uma conversa gratuita</a></p>
   </div>
 </section>
 
@@ -794,313 +696,13 @@ button.btn{font-family:inherit}
         <div class="marca"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.2"/><path d="M5.5 19.5c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/></svg><i></i></span><span><b>RH</b>Aqui</span></div>
         <p style="margin-top:10px">Soluções Empresariais · Uislani Gonçalves &amp; Marcelo Gonçalves</p>
       </div>
-      <div><h4>Navegue</h4><a href="#servicos">Serviços</a><br><a href="#solucoes">Ponto e Escala RHAqui</a><br><a href="/escala/">Escala pronta</a><br><a href="/ponto/">Ponto RHAqui</a><br><a href="/linkedin/">Consultoria de LinkedIn</a><br><a href="/vagas/">Vagas abertas</a><br><a href="/vagas/cadastrar/">Anunciar vaga grátis</a><br><a href="#planos">Planos</a></div>
+      <div><h4>Navegue</h4><a href="/#empresa">Para empresas</a><br><a href="/#digital">Soluções digitais</a><br><a href="/ponto/">Ponto RHAqui</a><br><a href="/escala/">Escala RHAqui</a><br><a href="/linkedin/">Consultoria de LinkedIn</a><br><a href="/vagas/">Vagas abertas</a><br><a href="/vagas/cadastrar/">Anunciar vaga grátis</a><br><a href="/pedido/">Fazer pedido</a></div>
       <div><h4>Contato</h4>(71) 99202-2915<br>rhaqui.solucoes@gmail.com<br>Candeias/BA</div>
     </div>
     <div class="lgpd">Privacidade: currículos e dados enviados pelo site, WhatsApp ou e-mail são usados só para recrutamento e atendimento, conforme a LGPD. A controladora dos dados é a RHAqui Soluções Empresariais. Para pedir acesso, correção ou exclusão, escreva para rhaqui.solucoes@gmail.com.<br>© 2026 RHAqui Soluções Empresariais · CNPJ 70.324.216/0001-98 · Candeias/BA. Todos os direitos reservados. Fotos: Pexels.</div>
   </div>
 </footer>
-
 <a class="zap" href="https://wa.me/5571992022915" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg></a>
-
-
-<div class="modal" id="mSrv" role="dialog" aria-modal="true" aria-labelledby="mSrvT">
-  <form class="form" onsubmit="return false">
-    <button type="button" class="fecha" aria-label="Fechar">&times;</button>
-    <h3 id="mSrvT">Ficha de pedido</h3>
-    <p class="msub" id="mSrvM"></p>
-    <div class="tags" id="mSrvTags"></div>
-    <label for="s_emp">Nome da empresa</label>
-    <input id="s_emp" autocomplete="organization" placeholder="Ex.: Loja Exemplo">
-    <div class="dup">
-      <div><label for="s_nom">Seu nome</label><input id="s_nom" autocomplete="name"></div>
-      <div><label for="s_tel">Telefone / WhatsApp</label><input id="s_tel" type="tel" autocomplete="tel" placeholder="(71) 9...."></div>
-    </div>
-    <label for="s_mail">E-mail <small style="font-weight:400;color:#5b6b66">(opcional, para receber a cópia do pedido)</small></label>
-    <input id="s_mail" type="email" autocomplete="email" inputmode="email" placeholder="seu@email.com">
-    <div class="dup">
-      <div><label for="s_qtd">Funcionários</label>
-        <select id="s_qtd"><option value="">Escolha</option><option>Até 5</option><option>6 a 10</option><option>11 a 20</option><option>Mais de 20</option></select></div>
-      <div><label for="s_cid">Cidade</label><input id="s_cid" autocomplete="address-level2" placeholder="Ex.: Candeias"></div>
-    </div>
-    <label for="s_obs">Conte um pouco do que precisa (opcional)</label>
-    <textarea id="s_obs" rows="3" placeholder="Ex.: preciso contratar 2 vendedores até dezembro"></textarea>
-    <div class="bts" style="grid-template-columns:1fr">
-      <a class="btn btn-pri" id="s_wa" href="#" role="button"><svg viewBox="0 0 24 24"><path d="M2.5 20.5 22 12 2.5 3.5 2.5 10l13 2-13 2z"/></svg><span>Enviar pedido</span></a>
-    </div>
-    <div class="aviso-ped" id="s_av" role="status"></div>
-    <p class="obs">Ao tocar em Enviar pedido, você confere o resumo na tela e confirma. Depois recebe o número do pedido, a ficha vai por e-mail para a equipe RHAqui (e para você, se informar o e-mail) e, se quiser, pode chamar no WhatsApp. Usamos os dados só para o atendimento, conforme a LGPD.</p>
-  </form>
-</div>
-<div class="modal" id="mPlan" role="dialog" aria-modal="true" aria-labelledby="mPlanT">
-  <form class="form" onsubmit="return false">
-    <button type="button" class="fecha" aria-label="Fechar">&times;</button>
-    <h3 id="mPlanT">Planilhas, portais e dashboards</h3>
-    <p class="msub">Conte o que você precisa. O orçamento é grátis e a conversa segue pelo WhatsApp com o Marcelo, que cuida das soluções em tecnologia.</p>
-    <details class="precos"><summary><b>Ver preços de lançamento</b></summary>
-      <table>
-        <tr><td>Ajuste ou conserto</td><td class="v">R$ 40/h (mín. 1 h)</td></tr>
-        <tr><td>Planilha simples (até 3 abas)</td><td class="v">R$ 98,50</td></tr>
-        <tr><td>Planilha completa (4 a 8 abas)</td><td class="v">R$ 198,50</td></tr>
-        <tr><td>Dashboard de indicadores</td><td class="v">R$ 248,50</td></tr>
-        <tr><td>Mini portal ou app Google</td><td class="v">a partir de R$ 398,50</td></tr>
-        <tr><td>PowerPoint gerencial (até 10 slides)</td><td class="v">R$ 123,50</td></tr>
-        <tr><td>Atualização mensal do PowerPoint</td><td class="v">R$ 74,50/mês</td></tr>
-        <tr><td>Suporte mensal (1 h inclusa)</td><td class="v">R$ 49,50/mês</td></tr>
-      </table>
-      <p>50% na aprovação e 50% na entrega · 1 rodada de ajustes · 7 dias de garantia nas fórmulas · prazo de 3, 7 ou 10 a 15 dias úteis.</p>
-    </details>
-    <label>Que tipo de solução você procura?</label>
-    <div class="grade">
-      <label><input type="checkbox" class="ps" value="Planilha de controle">Planilha de controle</label>
-      <label><input type="checkbox" class="ps" value="Dashboard (painel de indicadores)">Dashboard / painel</label>
-      <label><input type="checkbox" class="ps" value="Portal da empresa">Portal da empresa</label>
-      <label><input type="checkbox" class="ps" value="Automação de relatórios e avisos">Automação</label>
-      <label><input type="checkbox" class="ps" value="App ou formulário no celular">App ou formulário</label>
-      <label><input type="checkbox" class="ps" value="Integração Google Planilhas e Excel/OneDrive">Google Planilhas + Excel</label>
-      <label><input type="checkbox" class="ps" value="Apresentação gerencial em PowerPoint">Apresentação em PowerPoint</label>
-      <label><input type="checkbox" class="ps" value="Ainda não sei">Ainda não sei</label>
-    </div>
-    <label>O que você quer controlar ou acompanhar?</label>
-    <div class="grade">
-      <label><input type="checkbox" class="pc" value="Estoque">Estoque</label>
-      <label><input type="checkbox" class="pc" value="Caixa">Caixa</label>
-      <label><input type="checkbox" class="pc" value="Vendas">Vendas</label>
-      <label><input type="checkbox" class="pc" value="Entregas">Entregas</label>
-      <label><input type="checkbox" class="pc" value="Frota">Frota</label>
-      <label><input type="checkbox" class="pc" value="Pedidos">Pedidos</label>
-      <label><input type="checkbox" class="pc" value="Funcionários">Funcionários</label>
-      <label><input type="checkbox" class="pc" value="Contas a pagar e receber">Contas a pagar/receber</label>
-    </div>
-    <label for="p_out">Outro ou mais detalhes</label>
-    <input id="p_out" placeholder="Ex.: controle de validade dos produtos">
-    <label>A empresa já usa algum sistema para isso?</label>
-    <div class="rad">
-      <label><input type="radio" name="p_sis" value="Não">Não, é no papel ou na cabeça</label>
-      <label><input type="radio" name="p_sis" value="Planilha">Uso uma planilha</label>
-      <label><input type="radio" name="p_sis" value="Sim">Sim, tenho um sistema</label>
-    </div>
-    <input id="p_qual" placeholder="Qual sistema ou planilha? (opcional)" style="margin-top:8px">
-    <label for="p_arq">Anexar documentos (opcional)</label>
-    <div class="anexo">
-      <input id="p_arq" type="file" multiple accept=".pdf,.doc,.docx,.xls,.xlsx,.xlsm,.csv,.ods,.odt,.ppt,.pptx,.txt,.jpg,.jpeg,.png,.webp,.heic">
-      <small>A planilha que você já usa, a lista de melhorias que deseja, fotos do caderno ou um modelo de relatório. Até 3 arquivos, 10 MB no total.</small>
-      <ul id="p_arqs"></ul>
-    </div>
-    <div class="dup">
-      <div><label for="p_emp">Empresa</label><input id="p_emp" autocomplete="organization"></div>
-      <div><label for="p_nom">Seu nome</label><input id="p_nom" autocomplete="name"></div>
-    </div>
-    <label for="p_tel">Telefone / WhatsApp</label>
-    <input id="p_tel" type="tel" autocomplete="tel" placeholder="(71) 9....">
-    <label for="p_mail">E-mail <small style="font-weight:400;color:#5b6b66">(opcional, para receber a cópia do pedido)</small></label>
-    <input id="p_mail" type="email" autocomplete="email" inputmode="email" placeholder="seu@email.com">
-    <div class="bts" style="grid-template-columns:1fr">
-      <a class="btn btn-pri" id="p_wa" href="#" role="button"><svg viewBox="0 0 24 24"><path d="M2.5 20.5 22 12 2.5 3.5 2.5 10l13 2-13 2z"/></svg><span>Enviar pedido</span></a>
-    </div>
-    <div class="aviso-ped" id="p_av" role="status"></div>
-    <p class="obs">Ao tocar em Enviar pedido, você confere o resumo na tela e confirma. Depois recebe o número do pedido, a ficha vai por e-mail para a equipe RHAqui (e para você, se informar o e-mail) e, se quiser, pode chamar no WhatsApp. Usamos os dados só para o atendimento, conforme a LGPD.</p>
-  </form>
-</div>
-<div class="modal" id="mEv" role="dialog" aria-modal="true" aria-labelledby="mEvT">
-  <form class="form" onsubmit="return false">
-    <button type="button" class="fecha" aria-label="Fechar">&times;</button>
-    <h3 id="mEvT">Eventos e confraternizações</h3>
-    <p class="msub">Conte como imagina o evento. A gente monta a proposta com fornecedores parceiros, dentro do seu orçamento.</p>
-    <div class="dup">
-      <div><label for="e_tipo">Tipo de evento</label>
-        <select id="e_tipo"><option value="">Escolha</option><option>Confraternização de fim de ano</option><option>Integração da equipe</option><option>Aniversário da empresa</option><option>Data comemorativa</option><option>Outro</option></select></div>
-      <div><label for="e_data">Data prevista</label><input id="e_data" placeholder="Ex.: 19/12, sexta à noite"></div>
-    </div>
-    <div class="dup">
-      <div><label for="e_qtd">Quantas pessoas?</label><input id="e_qtd" type="number" min="1" inputmode="numeric" placeholder="Ex.: 25"></div>
-      <div><label for="e_orc">Orçamento aproximado</label><input id="e_orc" placeholder="Ex.: R$ 2.000 ou a definir"></div>
-    </div>
-    <label>Tem um tema específico?</label>
-    <div class="rad">
-      <label><input type="radio" name="e_tem" value="Não">Não, aceito sugestões</label>
-      <label><input type="radio" name="e_tem" value="Sim">Sim</label>
-    </div>
-    <input id="e_tema" placeholder="Qual tema? (opcional)" style="margin-top:8px">
-    <label>O local já está definido?</label>
-    <div class="rad">
-      <label><input type="radio" name="e_loc" value="Sim">Sim, já temos local</label>
-      <label><input type="radio" name="e_loc" value="Empresa">Vai ser na própria empresa</label>
-      <label><input type="radio" name="e_loc" value="Não">Não, preciso de indicação</label>
-    </div>
-    <input id="e_local" placeholder="Qual local ou bairro/cidade? (opcional)" style="margin-top:8px">
-    <label>Do que você precisa?</label>
-    <div class="grade">
-      <label><input type="checkbox" class="ec" value="Local">Local</label>
-      <label><input type="checkbox" class="ec" value="Comida e bebida">Comida e bebida</label>
-      <label><input type="checkbox" class="ec" value="Decoração">Decoração</label>
-      <label><input type="checkbox" class="ec" value="Dinâmicas e brincadeiras">Dinâmicas e brincadeiras</label>
-      <label><input type="checkbox" class="ec" value="Amigo secreto e brindes">Amigo secreto e brindes</label>
-      <label><input type="checkbox" class="ec" value="Música e som">Música e som</label>
-      <label><input type="checkbox" class="ec" value="Fotos">Fotos</label>
-      <label><input type="checkbox" class="ec" value="Premiação da equipe">Premiação da equipe</label>
-      <label><input type="checkbox" class="ec" value="Transporte">Transporte</label>
-    </div>
-    <label for="e_obs">Mais detalhes (opcional)</label>
-    <textarea id="e_obs" rows="2" placeholder="Ex.: queremos homenagear quem completou 5 anos de casa"></textarea>
-    <label for="e_emp">Empresa</label>
-    <input id="e_emp" autocomplete="organization">
-    <div class="dup">
-      <div><label for="e_nom">Seu nome</label><input id="e_nom" autocomplete="name"></div>
-      <div><label for="e_tel">Telefone / WhatsApp</label><input id="e_tel" type="tel" autocomplete="tel" placeholder="(71) 9...."></div>
-    </div>
-    <label for="e_mail">E-mail <small style="font-weight:400;color:#5b6b66">(opcional, para receber a cópia do pedido)</small></label>
-    <input id="e_mail" type="email" autocomplete="email" inputmode="email" placeholder="seu@email.com">
-    <div class="bts" style="grid-template-columns:1fr">
-      <a class="btn btn-pri" id="e_wa" href="#" role="button"><svg viewBox="0 0 24 24"><path d="M2.5 20.5 22 12 2.5 3.5 2.5 10l13 2-13 2z"/></svg> Enviar pedido</a>
-    </div>
-    <div class="aviso-ped" id="e_av" role="status"></div>
-    <p class="obs">Ao tocar em Enviar pedido, você confere o resumo na tela e confirma. Depois recebe o número do pedido, a ficha vai por e-mail para a equipe RHAqui (e para você, se informar o e-mail) e, se quiser, pode chamar no WhatsApp. Usamos os dados só para o atendimento, conforme a LGPD.</p>
-  </form>
-</div>
-<div class="modal" id="mCt" role="dialog" aria-modal="true" aria-labelledby="mCtT">
-  <form class="form" onsubmit="return false">
-    <button type="button" class="fecha" aria-label="Fechar">&times;</button>
-    <h3 id="mCtT">Fale com a RHAqui</h3>
-    <p class="msub">Preencha e envie. Você recebe um número de pedido e a nossa equipe responde pelo WhatsApp.</p>
-    <div class="so-emp"><label for="c_emp">Nome da empresa</label><input id="c_emp" autocomplete="organization" placeholder="Ex.: Loja Exemplo"></div>
-    <div class="dup">
-      <div><label for="c_nom">Seu nome</label><input id="c_nom" autocomplete="name"></div>
-      <div><label for="c_tel">Telefone / WhatsApp</label><input id="c_tel" type="tel" autocomplete="tel" placeholder="(71) 9...."></div>
-    </div>
-    <label for="c_mail">E-mail <small style="font-weight:400;color:#5b6b66">(opcional, para receber a cópia do pedido)</small></label>
-    <input id="c_mail" type="email" autocomplete="email" inputmode="email" placeholder="seu@email.com">
-    <div class="dup">
-      <div class="so-emp"><label for="c_qtd">Funcionários</label>
-        <select id="c_qtd"><option value="">Escolha</option><option>Até 5</option><option>6 a 10</option><option>11 a 20</option><option>Mais de 20</option></select></div>
-      <div class="so-pes"><label for="c_area">Cargo ou área que procura</label><input id="c_area" placeholder="Ex.: vendedor, caixa, gerente"></div>
-      <div><label for="c_cid">Cidade</label><input id="c_cid" autocomplete="address-level2" placeholder="Ex.: Candeias"></div>
-    </div>
-    <label for="c_msg" id="c_msgL">Conte um pouco do que precisa (opcional)</label>
-    <textarea id="c_msg" rows="3"></textarea>
-    <div class="bts" style="grid-template-columns:1fr">
-      <a class="btn btn-pri" id="c_wa" href="#" role="button"><svg viewBox="0 0 24 24"><path d="M2.5 20.5 22 12 2.5 3.5 2.5 10l13 2-13 2z"/></svg><span>Enviar pedido</span></a>
-    </div>
-    <div class="aviso-ped" id="c_av" role="status"></div>
-    <p class="obs">Ao tocar em Enviar pedido, você confere o resumo na tela e confirma. Depois recebe o número do pedido, a ficha vai por e-mail para a equipe RHAqui (e para você, se informar o e-mail) e, se quiser, pode chamar no WhatsApp. Usamos os dados só para o atendimento, conforme a LGPD.</p>
-  </form>
-</div>
-<script src="/pedido.js"></script>
-<script>
-(function(){
-  function $(id){return document.getElementById(id)}
-  function v(id){return ($(id).value||'').trim()}
-  var mod='',sel=[];
-  function abre(m){m.classList.add('on');document.body.style.overflow='hidden';var f=m.querySelector('input:not([type=checkbox]):not([type=radio])');}
-  function fecha(m){m.classList.remove('on');document.body.style.overflow=''}
-  document.querySelectorAll('.modal').forEach(function(m){
-    m.addEventListener('click',function(e){if(e.target===m)fecha(m)});
-    m.querySelector('.fecha').addEventListener('click',function(){fecha(m)});
-  });
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.modal.on').forEach(fecha)});
-  function estado(){document.querySelectorAll('.pedir').forEach(function(b){
-    var n=document.querySelectorAll('.srv[data-mod="'+b.dataset.mod+'"]:checked').length;
-    b.disabled=n===0;b.textContent=n?'Pedir '+(n===1?'o serviço marcado':'os '+n+' serviços marcados'):'Marque ao menos um serviço';
-  })}
-  document.querySelectorAll('.srv').forEach(function(c){c.addEventListener('change',estado)});
-  estado();
-  function txtS(){
-    var l=['Olá! Quero solicitar serviços de RH ('+mod+'):'];
-    sel.forEach(function(x){l.push('- '+x)});
-    if(v('s_emp'))l.push('Empresa: '+v('s_emp'));
-    if(v('s_nom'))l.push('Nome: '+v('s_nom'));
-    if(v('s_tel'))l.push('Telefone: '+v('s_tel'));
-    if(v('s_qtd'))l.push('Funcionários: '+v('s_qtd'));
-    if(v('s_cid'))l.push('Cidade: '+v('s_cid'));
-    if(v('s_obs'))l.push('Detalhes: '+v('s_obs'));
-    return l.join('\n');
-  }
-  function atuS(){}
-  ['s_emp','s_nom','s_tel','s_qtd','s_cid','s_obs'].forEach(function(id){$(id).addEventListener('input',atuS);$(id).addEventListener('change',atuS)});
-  document.querySelectorAll('.pedir').forEach(function(b){b.addEventListener('click',function(){
-    mod=b.dataset.mod;sel=[].map.call(document.querySelectorAll('.srv[data-mod="'+mod+'"]:checked'),function(c){return c.value});
-    $('mSrvM').textContent=mod+': confira os serviços e preencha seus dados. Ao enviar, você recebe um número de pedido.';
-    $('mSrvTags').innerHTML='';sel.forEach(function(x){var s=document.createElement('span');s.textContent=x;$('mSrvTags').appendChild(s)});
-    atuS();abre($('mSrv'));
-  })});
-  function txtP(){
-    var c=[].map.call(document.querySelectorAll('.pc:checked'),function(x){return x.value});
-    var s=document.querySelector('input[name=p_sis]:checked');
-    var t=[].map.call(document.querySelectorAll('.ps:checked'),function(x){return x.value});
-    var l=['Olá! Quero uma solução sob medida.'];
-    l.push('Tipo: '+(t.length?t.join(', '):'(a definir)'));
-    l.push('Controlar/acompanhar: '+(c.length?c.join(', '):'(a definir)'));
-    if(v('p_out'))l.push('Detalhes: '+v('p_out'));
-    if(s)l.push('Sistema atual: '+(s.value==='Não'?'nenhum (papel ou de cabeça)':s.value==='Planilha'?'uso uma planilha':'tenho um sistema')+(v('p_qual')?' - '+v('p_qual'):''));
-    if(v('p_emp'))l.push('Empresa: '+v('p_emp'));
-    if(v('p_nom'))l.push('Nome: '+v('p_nom'));
-    return l.join('\n');
-  }
-  function atuP(){}
-  $('mPlan').querySelectorAll('input').forEach(function(i){i.addEventListener('input',atuP);i.addEventListener('change',atuP)});
-  $('abrePlan').addEventListener('click',function(){atuP();abre($('mPlan'))});
-  function txtE(){
-    var c=[].map.call(document.querySelectorAll('.ec:checked'),function(x){return x.value});
-    var t=document.querySelector('input[name=e_tem]:checked'),lo=document.querySelector('input[name=e_loc]:checked');
-    var l=['Olá! Quero organizar um evento com a RHAqui.'];
-    if(v('e_tipo'))l.push('Tipo: '+v('e_tipo'));
-    if(v('e_data'))l.push('Data prevista: '+v('e_data'));
-    if(v('e_qtd'))l.push('Pessoas: '+v('e_qtd'));
-    if(t||v('e_tema'))l.push('Tema: '+(v('e_tema')||(t.value==='Não'?'sem tema, aceito sugestões':'sim, a definir')));
-    if(lo)l.push('Local: '+(lo.value==='Sim'?'já definido':lo.value==='Empresa'?'na própria empresa':'preciso de indicação')+(v('e_local')?' - '+v('e_local'):''));
-    else if(v('e_local'))l.push('Local: '+v('e_local'));
-    if(c.length)l.push('Preciso de: '+c.join(', '));
-    if(v('e_orc'))l.push('Orçamento: '+v('e_orc'));
-    if(v('e_obs'))l.push('Detalhes: '+v('e_obs'));
-    if(v('e_emp'))l.push('Empresa: '+v('e_emp'));
-    if(v('e_nom'))l.push('Nome: '+v('e_nom'));
-    if(v('e_tel'))l.push('Telefone: '+v('e_tel'));
-    return l.join('\n');
-  }
-  function atuE(){}
-  $('mEv').querySelectorAll('input,select,textarea').forEach(function(i){i.addEventListener('input',atuE);i.addEventListener('change',atuE)});
-  $('abreEv').addEventListener('click',function(){atuE();abre($('mEv'))});
-  var CURTO={'Exames ocupacionais e controle do vencimento de cada ASO':'Exames ocupacionais (ASO)','Regulamento interno, cargos e salários e treinamentos':'Regulamento, cargos e treinamentos','Pesquisa de clima com plano de ação simples':'Pesquisa de clima','Adequação à CLT e à convenção':'Adequação à CLT','Advertências e medidas disciplinares aplicadas do jeito certo':'Medidas disciplinares','Entrevista de desligamento para entender por que as pessoas saem':'Entrevista de desligamento'};
-  var P=window.RHAquiPedido;
-  if(P){
-    P.ligar({botao:$('s_wa'),aviso:$('s_av'),obrig:['nome','telefone'],coleta:function(){return {servico:mod,resumo:sel.map(function(x){return CURTO[x]||x}).join(', '),wa:'5571992022915',empresa:v('s_emp'),nome:v('s_nom'),telefone:v('s_tel'),email:v('s_mail'),cidade:v('s_cid'),linhas:txtS().split('\n').slice(1)}}});
-    P.ligar({botao:$('p_wa'),aviso:$('p_av'),obrig:['nome','telefone'],coleta:function(){var pc=[].map.call(document.querySelectorAll('.pc:checked'),function(x){return x.value});return {servico:'Planilhas, portais e dashboards',resumo:(function(){var t=[].map.call(document.querySelectorAll('.ps:checked'),function(x){return x.value.replace(' (painel de indicadores)','')});return (t.length?t.join(', '):'Solução sob medida')+(pc.length?' - '+pc.join(', '):(v('p_out')?' - '+v('p_out'):''))})(),wa:'5571981737865',anexos:anexosP,empresa:v('p_emp'),nome:v('p_nom'),telefone:v('p_tel'),email:v('p_mail'),linhas:txtP().split('\n').slice(1).concat(v('p_tel')?['Telefone: '+v('p_tel')]:[])}}});
-    var anexosP=[];
-    $('p_arq').addEventListener('change',function(){
-      var fs=[].slice.call(this.files||[]),ul=$('p_arqs'),av=$('p_av'),tot=fs.reduce(function(t,f){return t+f.size},0);
-      anexosP=[];ul.innerHTML='';
-      if(fs.length>3||tot>10*1024*1024){this.value='';av.className='aviso-ped erro';av.textContent='Envie até 3 arquivos, com no máximo 10 MB no total.';return}
-      av.className='aviso-ped';av.textContent='';
-      fs.forEach(function(f){var li=document.createElement('li');li.textContent=f.name+' ('+Math.max(1,Math.round(f.size/1024))+' KB)';ul.appendChild(li);
-        var r=new FileReader();r.onload=function(){anexosP.push({nome:f.name,tipo:f.type,dados:String(r.result).split(',')[1]})};r.readAsDataURL(f)});
-    });
-    P.ligar({botao:$('e_wa'),aviso:$('e_av'),obrig:['nome','telefone'],coleta:function(){return {servico:'Eventos e confraternizações',resumo:(v('e_tipo')||'Evento')+(v('e_qtd')?' para '+v('e_qtd')+' pessoas':''),wa:'5571992022915',empresa:v('e_emp'),nome:v('e_nom'),telefone:v('e_tel'),email:v('e_mail'),linhas:txtE().split('\n').slice(1)}}});
-  }
-  var ct={serv:'',tipo:'empresa'};
-  document.querySelectorAll('[data-ct]').forEach(function(a){a.addEventListener('click',function(ev){
-    ev.preventDefault();var d=a.getAttribute('data-ct').split('|');ct={serv:d[0],tipo:d[2]};
-    $('mCtT').textContent=d[1];
-    $('c_av').className='aviso-ped';$('c_av').textContent='';
-    $('mCt').querySelectorAll('.so-emp').forEach(function(x){x.style.display=ct.tipo==='empresa'?'':'none'});
-    $('mCt').querySelectorAll('.so-pes').forEach(function(x){x.style.display=ct.tipo==='pessoa'?'':'none'});
-    $('c_msg').placeholder=ct.tipo==='pessoa'?'Ex.: tenho experiência em vendas, quero currículo e dicas para entrevista':'Ex.: melhor horário para conversar, o que mais preocupa hoje';
-    abre($('mCt'));
-  })});
-  function txtC(){var l=[];
-    if(ct.tipo==='empresa'&&v('c_emp'))l.push('Empresa: '+v('c_emp'));
-    if(v('c_nom'))l.push('Nome: '+v('c_nom'));
-    if(v('c_tel'))l.push('Telefone: '+v('c_tel'));
-    if(ct.tipo==='empresa'&&v('c_qtd'))l.push('Funcionários: '+v('c_qtd'));
-    if(ct.tipo==='pessoa'&&v('c_area'))l.push('Cargo ou área: '+v('c_area'));
-    if(v('c_cid'))l.push('Cidade: '+v('c_cid'));
-    if(v('c_msg'))l.push('Detalhes: '+v('c_msg'));
-    return l}
-  if(P)P.ligar({botao:$('c_wa'),aviso:$('c_av'),obrig:['nome','telefone'],coleta:function(){return {servico:ct.serv,
-    resumo:ct.serv+(ct.tipo==='pessoa'&&v('c_area')?' - '+v('c_area'):'')+(ct.tipo==='empresa'&&v('c_qtd')?' ('+v('c_qtd')+' funcionários)':''),
-    wa:'5571992022915',empresa:ct.tipo==='empresa'?v('c_emp'):'',nome:v('c_nom'),telefone:v('c_tel'),email:v('c_mail'),cidade:v('c_cid'),linhas:txtC()}}});
-  document.querySelectorAll('.modal').forEach(function(m){m.querySelector('.fecha').addEventListener('click',function(){var a=m.querySelector('.aviso-ped');if(a){a.className='aviso-ped';a.textContent=''}m.querySelectorAll('.ped-oculto').forEach(function(x){x.classList.remove('ped-oculto')})})});
-})();
-</script>
 <script src="/contagem.js"></script>
 <script src="/efeitos.js" defer></script>
 </body>
