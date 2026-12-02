@@ -363,6 +363,32 @@ button.btn{font-family:inherit}
 @media(max-width:620px){.modal .form .dup,.modal .form .bts{grid-template-columns:1fr}.modal .form{padding:22px 18px}}
 
 /* ===== versão enxuta 01/12 ===== */
+.dig-sec .ext.sob>.ideias{grid-column:1/-1;margin-top:4px}
+.card.cand{position:relative;padding-left:104px;min-height:150px}
+.ica{position:absolute;left:20px;top:22px;width:68px;height:68px;border-radius:18px;background:var(--cla,#E6F6F2);display:grid;place-items:center}
+.ica svg{width:52px;height:52px;overflow:visible}
+.ica-v .lupa{animation:lupa 3.2s ease-in-out infinite;transform-origin:44px 40px}
+@keyframes lupa{0%,100%{transform:translate(0,0)}25%{transform:translate(-14px,-6px)}50%{transform:translate(-22px,4px)}75%{transform:translate(-6px,6px)}}
+.ica-c .ln{stroke:#9fb8b1;stroke-width:3;stroke-linecap:round;fill:none;stroke-dasharray:24;stroke-dashoffset:24;animation:esc 4s ease-in-out infinite}
+.ica-c .l2{animation-delay:.5s}.ica-c .l3{animation-delay:1s}.ica-c .l4{animation-delay:1.5s}
+@keyframes esc{0%{stroke-dashoffset:24}30%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+.ica-c .lap{animation:lap 1s ease-in-out infinite alternate;transform-origin:48px 52px}
+@keyframes lap{to{transform:rotate(-10deg) translate(-3px,0)}}
+.ica-l svg{animation:pulsa 2.4s ease-in-out infinite}
+@keyframes pulsa{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.ica-l .pop{position:absolute;right:-6px;top:-8px;background:#7ED67A;color:#1F4B40;font-style:normal;font-weight:800;font-size:12px;border-radius:999px;padding:2px 7px;animation:pop 2.4s ease-in-out infinite}
+@keyframes pop{0%,40%{opacity:0;transform:translateY(6px)}55%,85%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-6px)}}
+.card.foto .cb{flex:1}
+@media(prefers-reduced-motion:reduce){.ica *{animation:none!important}.ica-c .ln{stroke-dashoffset:0}}
+.ideias .rot{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--ver)}
+@media(max-width:620px){.card.cand{padding-left:84px;min-height:0}.ica{left:16px;top:20px;width:54px;height:54px;border-radius:14px}.ica svg{width:40px;height:40px}}
+
+.duo.duo1{grid-template-columns:1fr}
+.ideias{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ideias .rot{grid-column:1/-1;margin:0}
+.ideia{display:flex;flex-direction:column;gap:6px;border:2px solid #7ED67A;border-radius:14px;padding:14px;background:#fff;text-decoration:none;transition:transform .15s}
+.ideia:hover{transform:translateY(-2px)}.ideia b{color:var(--esc);font-size:16px}.ideia small{color:var(--sua);font-size:13.5px;line-height:1.45;flex:1}.ideia em{font-style:normal;font-weight:700;color:var(--ver);font-size:14px}
+@media(max-width:620px){.ideias{grid-template-columns:1fr}}
+
 .vit .sc{position:absolute;inset:0;opacity:0;animation:troca 9s infinite;background:#fff;font-size:11px;color:#1F4B40}
 .vit .sc.s2{animation-delay:3s}.vit .sc.s3{animation-delay:6s}
 .vit .ah{background:#2c4a40;color:#fff;padding:14px 12px 12px}.vit .ah b{display:block;font-size:13px}.vit .ah small{opacity:.8}
@@ -509,7 +535,7 @@ button.btn{font-family:inherit}
 <circle cx="270" cy="182" r="16" fill="#6b4430"/><rect x="258" y="166" width="10" height="20" rx="5" fill="#6b4430"/>
 <path d="M182 250c-8 20-6 36 0 50" stroke="#7fb8d6" stroke-width="30" fill="none" stroke-linecap="round"/>
 </svg></div>
-    <div class="cards"><a class="card foto" href="/pedido/?tipo=rh&mod=contratar"><img src="https://images.pexels.com/photos/4226115/pexels-photo-4226115.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Entrevista de emprego numa loja" loading="lazy"><div class="cb"><span class="tg">01</span><h3>Contratar bem</h3><span class="cont" data-cont="Contratar bem" hidden></span><p>Você só conversa com os finalistas. Recrutamento, admissão e exames.</p><span class="vai2">Ver detalhes e pedir &rarr;</span></div></a><a class="card foto" href="/pedido/?tipo=rh&mod=manter"><img src="https://images.pexels.com/photos/8475205/pexels-photo-8475205.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Colegas de avental conversando na loja" loading="lazy"><div class="cb"><span class="tg">02</span><h3>Manter a equipe em dia</h3><span class="cont" data-cont="Manter a equipe em dia" hidden></span><p>Departamento pessoal, regulamento, treinamentos e clima.</p><span class="vai2">Ver detalhes e pedir &rarr;</span></div></a><a class="card foto" href="/pedido/?tipo=rh&mod=proteger"><img src="https://images.pexels.com/photos/7875831/pexels-photo-7875831.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pessoa assinando documento" loading="lazy"><div class="cb"><span class="tg">03</span><h3>Proteger a empresa</h3><span class="cont" data-cont="Proteger a empresa" hidden></span><p>Prevenção antes da reclamação trabalhista: CLT, advertências e rescisões.</p><span class="vai2">Ver detalhes e pedir &rarr;</span></div></a><a class="card" href="/pedido/?tipo=eventos"><span class="tg">Equipe unida</span><h3>Eventos e confraternizações</h3><span class="cont" data-cont="Eventos e confraternizações" hidden></span><p>Fim de ano, integração e datas comemorativas, dentro do seu orçamento.</p><span class="vai2">Planejar meu evento &rarr;</span></a><a class="card" href="/pedido/?tipo=planos"><span class="tg">Formas de contratar</span><h3>Planos</h3><p>Avulso, RH Essencial ou RH Completo. Começa com uma conversa gratuita.</p><span class="vai2">Ver planos &rarr;</span></a></div>
+    <div class="cards"><a class="card foto" href="/pedido/?tipo=rh&mod=contratar"><img src="https://images.pexels.com/photos/4226115/pexels-photo-4226115.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Entrevista de emprego numa loja" loading="lazy"><div class="cb"><span class="tg">01</span><h3>Contratar bem</h3><span class="cont" data-cont="Contratar bem" hidden></span><p>Você só conversa com os finalistas. Recrutamento, admissão e exames.</p><span class="vai2">Ver detalhes e pedir &rarr;</span></div></a><a class="card foto" href="/pedido/?tipo=rh&mod=manter"><img src="https://images.pexels.com/photos/8475205/pexels-photo-8475205.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Colegas de avental conversando na loja" loading="lazy"><div class="cb"><span class="tg">02</span><h3>Manter a equipe em dia</h3><span class="cont" data-cont="Manter a equipe em dia" hidden></span><p>Departamento pessoal, regulamento, treinamentos e clima.</p><span class="vai2">Ver detalhes e pedir &rarr;</span></div></a><a class="card foto" href="/pedido/?tipo=rh&mod=proteger"><img src="https://images.pexels.com/photos/7875831/pexels-photo-7875831.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pessoa assinando documento" loading="lazy"><div class="cb"><span class="tg">03</span><h3>Proteger a empresa</h3><span class="cont" data-cont="Proteger a empresa" hidden></span><p>Prevenção antes da reclamação trabalhista: CLT, advertências e rescisões.</p><span class="vai2">Ver detalhes e pedir &rarr;</span></div></a><a class="card foto" href="/pedido/?tipo=eventos"><img src="https://images.pexels.com/photos/3856042/pexels-photo-3856042.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Equipe comemorando junta numa confraternização" loading="lazy"><div class="cb"><span class="tg">Equipe unida</span><h3>Eventos e confraternizações</h3><span class="cont" data-cont="Eventos e confraternizações" hidden></span><p>Fim de ano, integração e datas comemorativas, dentro do seu orçamento.</p><span class="vai2">Planejar meu evento &rarr;</span></div></a><a class="card foto" href="/pedido/?tipo=planos"><img src="https://images.pexels.com/photos/8152734/pexels-photo-8152734.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Consultora apertando a mão de um cliente" loading="lazy"><div class="cb"><span class="tg">Formas de contratar</span><h3>Planos</h3><p>Avulso, RH Essencial ou RH Completo. Começa com uma conversa gratuita.</p><span class="vai2">Ver planos &rarr;</span></div></a></div>
   </div>
 </section>
 
@@ -577,7 +603,6 @@ button.btn{font-family:inherit}
             </table>
             <p>Orçamento grátis pela ficha. 50% na aprovação e 50% na entrega · 1 rodada de ajustes · 7 dias de garantia nas fórmulas · prazo de 3, 7 ou 10 a 15 dias úteis, conforme o tamanho.</p>
           </div>
-          <div class="caso"><b>Caso real:</b> uma empresa de Candeias pediu só uma planilha para anotar entradas e saídas dos funcionários. Entregamos um sistema de ponto completo, com app no celular, relatórios automáticos e folha do mês pronta.</div>
           <div class="entregues" id="entregues" hidden><b>Pedidos já recebidos</b>
             <ul data-cont-lista="Planilha de controle|Dashboard|Portal da empresa|Automação de relatórios e avisos|App ou formulário no celular|Integração Google Planilhas e Excel/OneDrive|Apresentação gerencial em PowerPoint|Solução sob medida"></ul>
           </div>
@@ -597,7 +622,7 @@ button.btn{font-family:inherit}
               <div class="pe">Atualiza sozinho a partir das planilhas de vendas e caixa</div>
             </div>
           </div>
-          <div class="duo">
+          <div class="duo duo1">
             <div>
               <p class="rot">Mini portal</p>
               <div class="vt portal">
@@ -609,18 +634,6 @@ button.btn{font-family:inherit}
                   <div><b>F</b>Pedir folga</div>
                   <div><b>!</b>Avisos</div>
                 </div>
-              </div>
-            </div>
-            <div>
-              <p class="rot">App · Ponto RHAqui</p>
-              <div class="fone">
-                <div class="topo"><b>Ponto RHAqui</b>Bom dia, Ana</div>
-                <div class="hora">07:58</div>
-                <div class="dia">Terça, 25 de novembro</div>
-                <div class="bt">Registrar entrada</div>
-                <div class="bt cl">Saída para almoço</div>
-                <div class="bt cl">Saída final</div>
-                <div class="ok">Localização confirmada</div>
               </div>
             </div>
           </div>
@@ -637,11 +650,15 @@ button.btn{font-family:inherit}
           <div class="seta">Aviso automático por e-mail quando o saldo fica baixo</div>
         </div>
           </div>
+          
           <div class="aviso-ex">Exemplos com dados fictícios</div>
         </div>
+        <div class="ideias">
+            <p class="rot">Alguém teve uma ideia e nós concretizamos</p>
+            <a class="ideia" href="/ponto/"><b>Ponto RHAqui</b><span class="cont" data-cont="Ponto RHAqui" hidden></span><small>Uma empresa de Candeias pediu só uma planilha para anotar entradas e saídas. Virou um app de ponto com localização, escala, espelho e folha do mês em PDF. A partir de R$ 59/mês.</small><em>Conhecer o Ponto &rarr;</em></a>
+            <a class="ideia" href="/escala/"><b>Escala RHAqui</b><span class="cont" data-cont="Escala RHAqui" hidden></span><small>Montar a escala com domingos e feriados no rodízio tomava horas. Virou um serviço: a gente monta a escala da sua equipe do jeito que a convenção pede.</small><em>Quero minha escala &rarr;</em></a>
+          </div>
       </div></div>
-    <p class="intro" style="margin-top:28px">Também da nossa casa:</p>
-    <div class="cards cards-2"><a class="card dest" href="/ponto/"><span class="tg">Destaque</span><h3>Ponto RHAqui</h3><span class="cont" data-cont="Ponto RHAqui" hidden></span><p>Ponto pelo celular com localização, escala e espelho no app e folha do mês em PDF. A partir de R$ 59/mês.</p><span class="vai2">Conhecer o Ponto &rarr;</span></a><a class="card dest" href="/escala/"><span class="tg">Destaque</span><h3>Escala RHAqui</h3><span class="cont" data-cont="Escala RHAqui" hidden></span><p>A gente monta a escala da sua equipe com domingos e feriados no rodízio, do jeito que a convenção pede.</p><span class="vai2">Quero minha escala &rarr;</span></a></div>
     </div>
   </div>
 </section>
@@ -651,7 +668,7 @@ button.btn{font-family:inherit}
   <div class="wrap">
     <span class="olho">Sou candidato</span>
     <h2>Procurando emprego no comércio?</h2>
-    <div class="cards"><a class="card" href="/vagas/"><span class="tg">Grátis</span><h3>Vagas abertas</h3><p>Veja as vagas do comércio da região e candidate-se.</p><span class="vai2">Ver vagas &rarr;</span></a><a class="card" href="/pedido/?tipo=curriculo"><span class="tg">Para quem busca emprego</span><h3>Currículo profissional</h3><span class="cont" data-cont="Currículo profissional" hidden></span><p>Currículo bem escrito, com revisão e dicas para a entrevista.</p><span class="vai2">Quero fazer meu currículo &rarr;</span></a><a class="card" href="/linkedin/"><span class="tg">Novo</span><h3>Consultoria de LinkedIn</h3><span class="cont" data-cont="Consultoria de LinkedIn" hidden></span><p>Perfil que chama a atenção de recrutadores, revisado pela nossa especialista em RH.</p><span class="vai2">Conhecer a consultoria &rarr;</span></a></div>
+    <div class="cards"><a class="card cand" href="/vagas/"><span class="ica ica-v"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="22" width="40" height="28" rx="5" fill="#E6F6F2" stroke="#0F766E" stroke-width="3"/><path d="M23 22v-5a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v5" fill="none" stroke="#0F766E" stroke-width="3"/><path d="M10 33h40" stroke="#0F766E" stroke-width="3"/><g class="lupa"><circle cx="44" cy="40" r="9" fill="#fff" stroke="#1F4B40" stroke-width="3.5"/><path d="M50.5 46.5l7 7" stroke="#1F4B40" stroke-width="4" stroke-linecap="round"/></g></svg></span><span class="tg">Grátis</span><h3>Vagas abertas</h3><p>Veja as vagas do comércio da região e candidate-se.</p><span class="vai2">Ver vagas &rarr;</span></a><a class="card cand" href="/pedido/?tipo=curriculo"><span class="ica ica-c"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="8" width="36" height="48" rx="5" fill="#fff" stroke="#0F766E" stroke-width="3"/><circle cx="25" cy="21" r="5" fill="#7ED67A"/><path class="ln l1" d="M34 19h10M34 24h7"/><path class="ln l2" d="M21 34h22"/><path class="ln l3" d="M21 41h22"/><path class="ln l4" d="M21 48h14"/><g class="lap"><path d="M44 50l10-18 4 2-10 18-5 2z" fill="#1F4B40"/></g></svg></span><span class="tg">Para quem busca emprego</span><h3>Currículo profissional</h3><span class="cont" data-cont="Currículo profissional" hidden></span><p>Currículo bem escrito, com revisão e dicas para a entrevista.</p><span class="vai2">Quero fazer meu currículo &rarr;</span></a><a class="card cand" href="/linkedin/"><span class="ica ica-l"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="8" width="48" height="48" rx="10" fill="#0A66C2"/><rect x="17" y="27" width="7" height="20" fill="#fff"/><circle cx="20.5" cy="19.5" r="4.3" fill="#fff"/><path d="M29 27h7v3c1.4-2.3 4-3.6 7-3.6 5 0 8 3.2 8 9.4V47h-7V37.5c0-3-1.2-4.6-3.6-4.6S36 34.6 36 37.5V47h-7z" fill="#fff"/></svg><i class="pop">+1</i></span><span class="tg">Novo</span><h3>Consultoria de LinkedIn</h3><span class="cont" data-cont="Consultoria de LinkedIn" hidden></span><p>Perfil que chama a atenção de recrutadores, revisado pela nossa especialista em RH.</p><span class="vai2">Conhecer a consultoria &rarr;</span></a></div>
   </div>
 </section>
 
