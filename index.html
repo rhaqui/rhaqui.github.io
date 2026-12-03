@@ -6,640 +6,389 @@
 <title>RHAqui | Soluções Empresariais</title>
 <meta name="description" content="RHAqui Soluções Empresariais: consultoria de RH e departamento pessoal para o comércio. Presencial em Candeias e região, até Salvador; online para todo o Brasil. Ponto RHAqui e Escala RHAqui.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
 <style>
-:root{--esc:#1F4B40;--ver:#0F766E;--cla:#E6F6F2;--pon:#7ED67A;--txt:#1d2b27;--sua:#5b6f69;--lin:#dde9e5;--fun:#f6faf8}
+:root{--esc:#1F4B3F;--ver:#0F766E;--men:#CFEBE3;--cla:#E6F6F2;--bege:#CEC2AE;--cre:#F6F3EE;--are:#F4F0E9;--cin:#FAFAF9;--txt:#1d2b27;--sua:#4f5f5a;--lin:#d9d6d0;--rod:#1D2D29}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;color:var(--txt);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{font-family:Satoshi,Inter,system-ui,sans-serif;color:var(--txt);background:var(--cin);line-height:1.55;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
+svg{flex:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-h1,h2,h3{line-height:1.15;letter-spacing:-.02em}
-h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;color:var(--esc)}
-.olho{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ver)}
-.olho:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--pon)}
-.intro{font-size:18px;color:var(--sua);max-width:680px;margin-top:14px}
+h1,h2,h3,.fecho p{font-family:Sora,Satoshi,system-ui,sans-serif}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em}
+h2{font-size:clamp(34px,4.4vw,58px);font-weight:700;color:var(--esc)}
+.olho{display:block;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--txt);margin-bottom:14px}
+.intro{font-size:16px;color:var(--sua);max-width:470px;margin-top:22px}
 .sec{padding:96px 0}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s;border:2px solid transparent;cursor:pointer}
-.btn-pri{background:var(--ver);color:#fff;box-shadow:0 10px 24px rgba(15,118,110,.28)}
-.btn-pri:hover{background:var(--esc);transform:translateY(-1px)}
-.btn-sec{border-color:var(--esc);color:var(--esc);background:#fff}
-.btn-sec:hover{background:var(--cla)}
-.btn-cla{background:#fff;color:var(--esc)}
-.btn-bor{border-color:rgba(255,255,255,.6);color:#fff}
-.btn svg{width:20px;height:20px;fill:currentColor}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 24px;border-radius:999px;font-weight:600;font-size:14px;letter-spacing:.04em;text-transform:uppercase;transition:.2s;border:1.5px solid transparent;cursor:pointer;font-family:inherit}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn-pri{background:var(--ver);color:#fff}
+.btn-pri:hover{background:var(--esc)}
+.btn-bco{background:#fff;color:var(--esc);border-color:#fff}
+.btn-bco:hover{background:var(--cla)}
 
 /* topo */
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--lin)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
-.marca{display:flex;align-items:center;gap:10px;font-weight:800;font-size:24px;letter-spacing:-.03em;color:var(--esc)}
-.marca b{color:var(--ver)}
-.ic{position:relative;width:38px;height:38px;border-radius:24%;background:var(--esc);display:grid;place-items:center;flex-shrink:0}
-.ic svg{width:62%;height:62%;fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round}
-.ic i{position:absolute;top:13%;right:13%;width:20%;height:20%;border-radius:50%;background:var(--pon)}
-.menu{display:flex;align-items:center;gap:28px;font-size:15px;font-weight:500;color:var(--sua)}
-.menu a:hover{color:var(--ver)}
-.menu .btn{padding:11px 20px;font-size:15px;color:#fff}
+header{position:sticky;top:0;z-index:30;background:var(--cre)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.marca img{height:22px;width:auto}
+.menu{display:flex;align-items:center;gap:clamp(18px,4vw,64px);font-size:15px;font-weight:500;letter-spacing:.03em;text-transform:uppercase;color:var(--esc)}
+.menu a:not(.btn):hover{color:var(--ver)}
+.menu .btn{padding:11px 22px;font-size:14px}
+.menu .btn svg{fill:none}
+.burg{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:var(--esc)}
+.burg svg{width:28px;height:28px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}
+.faixa{background:var(--esc);padding:14px 0}
+.faixa .wrap{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+.porta{display:inline-flex;align-items:center;gap:10px;padding:10px 22px;border-radius:999px;font-size:15px;font-weight:500;transition:.2s}
+.porta svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.porta b{font-weight:600;letter-spacing:.03em}
+.porta.emp{background:var(--ver);color:#fff}
+.porta.cand{background:var(--bege);color:var(--esc)}
+.porta:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18)}
 
 /* hero */
-.hero{background:linear-gradient(180deg,var(--cla) 0%,#fff 100%);padding:64px 0 80px;overflow:hidden}
-.hero-g{display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center}
-.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--lin);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:600;color:var(--esc);box-shadow:0 4px 14px rgba(31,75,64,.06)}
-.pill i{width:8px;height:8px;border-radius:50%;background:var(--pon);box-shadow:0 0 0 4px rgba(126,214,122,.25)}
-.hero h1{font-size:clamp(38px,5.2vw,62px);font-weight:800;color:var(--esc);margin:22px 0 18px}
-.hero h1 em{font-style:normal;color:var(--ver);position:relative;white-space:nowrap}
-.hero h1 em:after{content:"";position:absolute;left:0;right:0;bottom:4px;height:10px;background:rgba(126,214,122,.45);z-index:-1;border-radius:4px}
-.hero .lead{font-size:19px;color:var(--sua);max-width:560px}
-.acoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
-.checks{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:14.5px;color:var(--esc);font-weight:500}
-.checks span{display:flex;align-items:center;gap:8px}
-.checks svg{width:18px;height:18px;fill:none;stroke:var(--ver);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-.colagem{position:relative;height:520px}
-.colagem .f1{position:absolute;right:0;top:0;width:82%;height:440px;border-radius:28px;object-fit:cover;box-shadow:0 30px 60px rgba(31,75,64,.22)}
-.colagem .f2{position:absolute;left:0;bottom:0;width:46%;height:230px;border-radius:22px;object-fit:cover;border:6px solid #fff;box-shadow:0 20px 40px rgba(31,75,64,.2)}
-.flut{position:absolute;background:#fff;border-radius:16px;box-shadow:0 18px 40px rgba(31,75,64,.18);padding:14px 16px;display:flex;gap:12px;align-items:center;font-size:13.5px}
-.flut b{display:block;color:var(--esc);font-size:15px}
-.flut small{color:var(--sua)}
-.flut .ok{width:38px;height:38px;border-radius:12px;background:var(--cla);display:grid;place-items:center;flex-shrink:0}
-.flut .ok svg{width:20px;height:20px;fill:none;stroke:var(--ver);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.flut.a{left:4%;top:34px}
-.flut.b{right:-8px;bottom:36px}
+.hero{position:relative;min-height:640px;color:#fff;overflow:hidden;background:#2a211c url(/img/home_hero.webp) center 30%/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,14,12,.78) 0%,rgba(10,14,12,.55) 42%,rgba(10,14,12,.08) 70%,rgba(10,14,12,0) 100%)}
+.hero .wrap{position:relative;min-height:640px;display:flex;flex-direction:column;justify-content:center;padding-top:40px;padding-bottom:110px}
+.hero small.onde{font-size:15px;opacity:.95}
+.hero h1{font-size:clamp(40px,5.4vw,66px);font-weight:400;margin:20px 0 24px;max-width:640px;line-height:1.12}
+.hero h1 b{font-weight:700}
+.hero .lead{font-size:16px;max-width:480px;opacity:.95}
+.acoes{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.acoes .btn{padding:11px 22px;font-size:13px}
+.checks{display:grid;grid-template-columns:auto auto;gap:12px 40px;margin-top:26px;font-size:14.5px;justify-content:start}
+.checks span{display:flex;align-items:center;gap:12px}
+.checks svg{width:18px;height:18px;fill:none;stroke:#7ED6B8;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.flut{position:absolute;z-index:2;width:224px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(10px) saturate(1.3);backdrop-filter:blur(10px) saturate(1.3);border:1px solid rgba(255,255,255,.55);color:var(--txt);border-radius:14px;box-shadow:0 14px 34px rgba(0,0,0,.22);overflow:hidden;display:flex;flex-direction:column}
+.flut .cab{display:flex;align-items:center;gap:10px;padding:10px 14px}
+/* o cartão fica fixo; a tela do app (sobe) e do simulador (desce) estica e recolhe */
+.exp{max-height:0;overflow:hidden;animation:abre 8s cubic-bezier(.65,0,.35,1) infinite}
+.exp>div{padding:10px 12px 2px;opacity:0;animation:mostra 8s ease-in-out infinite}
+.flut.b .exp,.flut.b .exp>div{animation-delay:-4s}
+.flut.b .exp>div{padding:2px 12px 10px}
+@keyframes abre{0%,12%{max-height:0}26%,62%{max-height:260px}76%,100%{max-height:0}}
+@keyframes mostra{0%,16%{opacity:0}28%,58%{opacity:1}70%,100%{opacity:0}}
+.mapp{border-bottom:1px solid rgba(31,75,63,.12);padding-bottom:8px!important}
+.marca-app{display:flex;justify-content:space-between;align-items:center;background:rgba(31,75,63,.92);color:#CFEBE3;border-radius:8px;padding:6px 10px;font-size:10.5px;letter-spacing:.08em;font-weight:700;margin-bottom:4px}
+.marca-app span{display:flex;align-items:center;gap:6px;white-space:nowrap}
+.marca-app img{height:9px;width:auto}
+.marca-app small{display:inline;color:#CFEBE3;font-size:10.5px;opacity:.8;letter-spacing:0;font-weight:500}
+.mapp .lin{display:flex;justify-content:space-between;font-size:11.5px;padding:4px 2px;border-bottom:1px dashed rgba(31,75,63,.14)}
+.mapp .lin i{font-style:normal;font-weight:700;color:var(--esc)}
+.mapp .lin.ok i{color:var(--ver)}
+.mapp .lin.pend i{color:#a3aba8;font-weight:500}
+.mapp .gps{margin-top:6px;font-size:10.5px;color:var(--ver);font-weight:600}
+.msim{border-top:1px solid rgba(31,75,63,.12);padding-top:8px!important}
+.msim table{width:100%;border-collapse:separate;border-spacing:2px;font-size:10px;text-align:center}
+.msim th{font-weight:600;color:#7b8581}
+.msim td{border-radius:4px;padding:3px 0;font-weight:700}
+.msim td.n{text-align:left;font-weight:600;color:var(--txt);padding-left:2px}
+.msim .m{background:rgba(207,235,227,.9);color:var(--ver)}.msim .t{background:rgba(251,242,222,.95);color:#9a6a12}.msim .f{background:rgba(236,234,230,.9);color:#8a8f8c}
+.msim .leg{font-size:10px;color:#5f6b67;margin-top:4px}
+.flut .ic{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:#FBF2DE}
+.flut .ic svg{width:20px;height:20px;fill:none;stroke:var(--ver);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.flut b{display:block;font-size:13.5px}
+.flut .hora{color:var(--ver);font-weight:700;font-size:13.5px;line-height:1}
+.flut small{display:block;font-size:11.5px;color:#5f6b67}
+.flut.a{bottom:calc(100% - 290px);right:calc(50% - 380px)}
+.flut.b{top:360px;right:calc(50% - 600px)}
+.flut.b .ic{background:var(--cla)}
+.app-ic{position:absolute;z-index:2;top:62px;right:calc(50% - 600px);width:96px;height:96px;border-radius:14px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.25);animation:boia 7s ease-in-out infinite;animation-delay:-1.5s}
+.app-ic img{width:100%;height:100%;object-fit:cover}
+@keyframes boia{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.desca{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;letter-spacing:.08em;color:#fff;opacity:.9}
+.desca svg{width:76px;height:22px;fill:none;stroke:#fff;stroke-width:1.4;animation:desce 2s ease-in-out infinite}
+@keyframes desce{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+.seg{background:#fff;border-bottom:1px solid #eceae6}
+.seg ul{list-style:none;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:28px 0;font-size:14.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--esc)}
 
-/* faixa segmentos */
-.seg{border-top:1px solid var(--lin);border-bottom:1px solid var(--lin);background:#fff}
-.seg .wrap{display:flex;align-items:center;gap:34px;padding-top:24px;padding-bottom:24px;flex-wrap:wrap;justify-content:center}
-.seg p{font-size:14px;font-weight:600;color:var(--sua);text-transform:uppercase;letter-spacing:.06em}
-.seg ul{list-style:none;display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
-.seg li{background:var(--fun);border:1px solid var(--lin);border-radius:999px;padding:8px 16px;font-weight:600;font-size:14.5px;color:var(--esc)}
+/* empresa */
+.par{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.par .foto{border-radius:28px;overflow:hidden;aspect-ratio:3/2}
+.par .foto img{width:100%;height:100%;object-fit:cover}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:64px}
+.card{background:#fff;border:1px solid var(--lin);border-radius:22px;padding:30px 24px 26px;display:flex;flex-direction:column;transition:.2s;min-height:280px}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(31,75,63,.10);border-color:#bcd3cc}
+.card .ico{width:34px;height:34px;margin-bottom:34px}
+.card .ico svg{width:34px;height:34px;fill:none;stroke:var(--esc);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:22px;font-weight:700;color:var(--esc);margin-bottom:10px}
+.card p{font-size:14.5px;color:var(--txt);flex:1}
+.vai{margin-top:22px;font-size:14px;font-weight:600;color:var(--ver)}
+.planos-l{margin-top:26px;text-align:center;font-size:15px;color:var(--sua)}
+.planos-l a{color:var(--ver);font-weight:600;border-bottom:1px solid currentColor}
 
-/* jornada */
-.jor-g{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:48px}
-.jor{border-radius:24px;overflow:hidden;background:#fff;border:1px solid var(--lin);display:flex;flex-direction:column;transition:.25s}
-.jor:hover{transform:translateY(-4px);box-shadow:0 24px 48px rgba(31,75,64,.12)}
-.jor .foto{position:relative;height:220px}
-.jor .foto img{width:100%;height:100%;object-fit:cover}
-.jor .num{position:absolute;left:18px;top:18px;background:#fff;color:var(--esc);font-weight:800;font-size:13px;border-radius:999px;padding:6px 12px;letter-spacing:.04em}
-.jor .corpo{padding:26px 26px 30px}
-.jor h3{font-size:23px;color:var(--esc);font-weight:800}
-.jor .sub{color:var(--sua);margin:8px 0 16px;font-size:15.5px}
-.jor ul{list-style:none;display:grid;gap:10px}
-.jor li{display:flex;gap:10px;font-size:15px}
-.jor li:before{content:"";flex-shrink:0;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--cla) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230F766E' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
-.jor li b{color:var(--esc)}
-.extras{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:22px;margin-top:26px}
-.ext{border-radius:22px;padding:26px;background:var(--fun);border:1px solid var(--lin)}
-.ext h3{font-size:19px;color:var(--esc);margin-bottom:6px}
-.ext p{font-size:15px;color:var(--sua)}
-.ext.transp{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center;background:#fff}
-.ext.transp img{width:150px;height:150px;border-radius:16px;object-fit:cover}
-.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--ver);background:var(--cla);border-radius:999px;padding:4px 10px;margin-bottom:8px}
+/* digital */
+.dig{background:var(--are)}
+.dig-g{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.selo{display:inline-flex;align-items:center;gap:12px;background:#fff;border-radius:999px;padding:9px 18px;margin:30px 0 18px;font-size:14.5px;font-weight:600}
+.selo svg{width:18px;height:18px;fill:none;stroke:var(--ver);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.lista{list-style:none;max-width:470px}
+.lista li{position:relative;padding:14px 0 14px 22px;border-bottom:1px solid #dcd6cc;font-size:14.5px}
+.lista .lk{color:var(--ver);font-weight:700}
+.lista .lk:hover{text-decoration:underline}
+.lista li:before{content:"";position:absolute;left:4px;top:23px;width:5px;height:5px;border-radius:50%;background:var(--txt)}
+details.precos{margin-top:22px;max-width:470px;background:#fff;border-radius:16px;padding:4px 18px}
+details.precos summary{cursor:pointer;padding:12px 0;font-weight:600;color:var(--esc);list-style:none;display:flex;justify-content:space-between;align-items:center}
+details.precos summary::-webkit-details-marker{display:none}
+details.precos summary:after{content:"+";font-size:22px;color:var(--ver)}
+details.precos[open] summary:after{content:"–"}
+.precos table{width:100%;border-collapse:collapse;font-size:14px}
+.precos td{padding:8px 0;border-top:1px solid #eee}
+.precos td.v{text-align:right;font-weight:700;color:var(--esc);white-space:nowrap;padding-left:12px}
+.precos p{font-size:13px;color:var(--sua);padding:10px 0 14px}
+.entregues{margin-top:16px;max-width:470px;font-size:14px}
+.entregues ul{list-style:none;margin-top:6px}
+.entregues .qt{display:inline-block;min-width:26px;padding:1px 8px;border-radius:999px;background:var(--cla);color:var(--ver);font-weight:700;text-align:center}
+.dig .btn{margin-top:28px}
+.rot{font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--ver);margin:0 0 8px}
+.vitrine{display:grid;gap:22px}
+.vt{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(31,75,63,.08)}
+.vt .bar{background:var(--esc);color:#fff;font-weight:600;font-size:14px;padding:12px 16px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:14px 14px 4px}
+.kpi{background:var(--cla);border-radius:10px;padding:10px 12px}
+.kpi small{display:block;font-size:12px;color:var(--sua)}
+.kpi b{font-size:17px;color:var(--esc)}
+.kpi i{font-style:normal;font-size:11.5px;color:#13905f;font-weight:700}
+.barras{display:flex;align-items:flex-end;gap:14px;height:110px;padding:14px 14px 22px}
+.barras span{flex:1;background:linear-gradient(#14a594,#0F766E);border-radius:4px 4px 0 0;position:relative}
+.barras em{position:absolute;bottom:-19px;left:0;right:0;text-align:center;font-style:normal;font-size:11px;color:var(--sua)}
+.vt .pe{font-size:12px;color:var(--sua);padding:8px 14px 12px}
+.portal .url{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #eee}
+.portal .url i{width:7px;height:7px;border-radius:50%;background:#d6d6d6}
+.portal .url span{margin-left:8px;flex:1;background:#f3f3f3;border-radius:6px;padding:3px 10px;font-size:12px;color:#777}
+.portal .ola{font-weight:700;color:var(--esc);padding:12px 14px 4px;font-size:14px}
+.ptiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:8px 14px 14px}
+.ptiles div{border:1px solid #e7ece9;border-radius:10px;padding:10px 12px;font-size:13px;font-weight:600;color:var(--esc)}
+.ptiles b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--cla);color:var(--ver);font-size:11px;margin-bottom:6px}
+.sheet table{width:100%;border-collapse:collapse;font-size:13.5px}
+.sheet th{background:var(--cla);text-align:left;padding:10px 14px;color:var(--esc);font-weight:600}
+.sheet td{padding:10px 14px;border-top:1px solid #eee}
+.sheet .ok{color:#13905f;font-weight:700}.sheet .al{color:#c2630a;font-weight:700}
+.sheet .seta{background:#f2f8f6;text-align:center;font-size:13px;font-weight:600;color:var(--ver);padding:10px}
+.aviso-ex{font-size:12px;color:var(--sua);text-align:right;margin-top:-10px}
 
-/* produtos */
-.prod{background:var(--esc);color:#fff;position:relative;overflow:hidden}
-.prod:before{content:"";position:absolute;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(126,214,122,.18),transparent 65%);right:-200px;top:-200px}
-.prod h2{color:#fff}
-.prod .olho{color:var(--pon)}
-.prod .intro{color:#c9ded8}
-.prod-g{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:48px;position:relative}
-.pcard{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:26px;padding:32px;display:grid;grid-template-columns:1fr 200px;gap:24px;align-items:start}
-.pcard h3{font-size:26px;font-weight:800}
-.pcard h3 span{color:var(--pon)}
-.pcard .sub{color:#c9ded8;margin:6px 0 16px}
-.pcard ul{list-style:none;display:grid;gap:9px;font-size:14.5px;color:#e6f1ee}
-.pcard li{padding-left:22px;position:relative}
-.pcard li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:9px;border-radius:50%;background:var(--pon)}
-.pcard>.msub{background:#fff;border-radius:18px;padding:14px;color:#1F4B40;align-self:center;width:100%}.pcard>.msub .t{font-weight:800;font-size:13px;margin-bottom:8px}.pcard>.msub table{width:100%;border-collapse:separate;border-spacing:3px;font-size:12px;text-align:center}.pcard>.msub th{color:#5b6f69}.pcard>.msub td{background:#E6F6F2;border-radius:5px;padding:4px 0;font-weight:700}.pcard>.msub td.f{background:#f1f3f2;color:#8a9a96}.pcard>.msub td.n{background:#0F766E;color:#fff}.pcard>.msub .leg{display:flex;gap:12px;margin-top:8px;font-size:11.5px;color:#5b6f69}
-.ext.sob .entregues ul{padding:0;margin:0}.ext.sob .entregues li{padding-left:0}.entregues{margin:0 0 16px;border:1px solid var(--lin);border-radius:14px;padding:12px 14px;background:#fff}.entregues>b{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--ver);margin-bottom:6px}.entregues ul{list-style:none;display:grid;gap:6px;padding:0;margin:0}.entregues li{display:flex;align-items:center;gap:10px;font-size:14.5px}.entregues li:before{display:none}.entregues .qt{min-width:30px;height:30px;border-radius:9px;background:var(--ver);color:#fff;font-weight:800;display:inline-grid;place-items:center}
-.pcard .rod{margin-top:18px;font-size:14px;font-weight:600;color:var(--pon)}
-.badge{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;background:var(--pon);color:var(--esc);border-radius:999px;padding:4px 10px;margin-bottom:12px}
-/* celular */
-.cel{width:200px;border-radius:30px;background:#0d1f1a;padding:9px;box-shadow:0 24px 50px rgba(0,0,0,.35)}
-.tela{border-radius:22px;overflow:hidden;background:#f4f7f6;color:var(--txt);font-size:11px}
-.tela .cab{background:#2c4a40;color:#fff;padding:14px 12px 12px}
-.tela .cab b{font-size:13px;display:block}
-.tela .cab small{display:inline-block;margin-top:6px;background:rgba(255,255,255,.15);border-radius:999px;padding:2px 8px;font-size:9.5px}
-.tela .hora{text-align:center;padding:14px 0 6px;font-size:26px;font-weight:800;color:#2c4a40}
-.tela .dt{text-align:center;color:var(--sua);font-size:10px}
-.tela .bt{margin:10px 12px 0;border-radius:10px;padding:10px;text-align:center;font-weight:700;font-size:11.5px}
-.tela .bt.v{background:#0F766E;color:#fff}
-.tela .bt.c{background:#fff;border:1px solid var(--lin);color:#2c4a40}
-.tela .reg{margin:12px;background:#fff;border-radius:10px;padding:8px 10px;display:grid;gap:4px}
-.tela .reg div{display:flex;justify-content:space-between;color:var(--sua)}
-.tela .reg b{color:#2c4a40}
-/* escala */
-.esc{width:200px;background:#fff;border-radius:18px;padding:14px;color:var(--txt);box-shadow:0 24px 50px rgba(0,0,0,.35);font-size:10px}
-.esc .t{font-weight:800;color:var(--esc);font-size:12px;margin-bottom:8px}
-.esc table{width:100%;border-collapse:separate;border-spacing:3px}
-.esc th{color:var(--sua);font-weight:600}
-.esc td{height:20px;border-radius:5px;background:var(--cla);text-align:center;font-weight:700;color:var(--esc)}
-.esc td.f{background:#fde7d9;color:#9a4a1a}
-.esc td.n{background:var(--ver);color:#fff}
-.esc .leg{display:flex;gap:8px;margin-top:8px;color:var(--sua)}
+/* candidato */
+.cand-sec{text-align:center}
+.cand-sec .cards{grid-template-columns:repeat(3,1fr);text-align:left;margin-top:44px}
+.card.cd{min-height:250px;padding-top:22px}
+.tg{align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:22px}
+.tg.g{background:var(--ver);color:#fff}
+.tg.b{background:var(--bege);color:#fff}
+.tg.n{border:1.5px solid var(--ver);color:var(--esc)}
+.card.cd .ico{margin-bottom:22px}
+.card.cd .ico svg{stroke:var(--bege);stroke-width:2}
 
-/* praia */
-.praia{position:relative;min-height:440px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(23,59,50,.93) 0%,rgba(23,59,50,.78) 42%,rgba(15,118,110,.25) 100%),url(https://images.pexels.com/photos/33263728/pexels-photo-33263728.jpeg?auto=compress&cs=tinysrgb&w=1920) center 60%/cover}
-.praia .wrap{width:100%}
-.praia h2{color:#fff;max-width:560px}
-.praia p{font-size:18px;color:#e2efeb;max-width:520px;margin:16px 0 26px}
-.locais{display:flex;flex-wrap:wrap;gap:10px;max-width:560px}
-.locais span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:7px 14px;font-weight:600;font-size:14.5px;backdrop-filter:blur(4px)}
-.credito{position:absolute;right:16px;bottom:10px;font-size:11px;opacity:.7}
+/* quem somos */
+.pes-g{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:56px}
+.pes{background:#fff;border-radius:22px;padding:30px;display:flex;gap:24px;align-items:flex-start}
+.pes img{width:92px;height:92px;border-radius:50%;object-fit:cover;flex:none}
+.pes h3{font-size:24px;color:var(--esc);font-weight:700}
+.pes .cargo{font-weight:700;font-size:14.5px;margin:6px 0 8px}
+.pes p{font-size:14.5px}
+.fecho{position:relative;text-align:center;padding:70px 0 90px;overflow:hidden}
+.fecho p{position:relative;z-index:1;font-size:clamp(24px,2.6vw,32px);font-weight:500;color:var(--esc);line-height:1.25}
+.fecho .btn{position:relative;z-index:1;margin-top:34px}
+.fecho .marca-d{position:absolute;left:50%;bottom:-6%;transform:translateX(-50%);width:104%;max-width:none;opacity:.06;pointer-events:none}
 
-/* vagas */
-.vag-g{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.vag-f{position:relative}
-.vag-f img{border-radius:26px;height:440px;width:100%;object-fit:cover}
-.vag-f .flut{left:-20px;bottom:30px}
-.vag-bt{display:grid;gap:12px;margin-top:28px;max-width:420px}
-
-/* planos */
-.planos{background:var(--fun)}
-.pl-g{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px;align-items:stretch}
-.pl{background:#fff;border:1px solid var(--lin);border-radius:24px;padding:32px;display:flex;flex-direction:column}
-.pl h3{font-size:24px;color:var(--esc);font-weight:800}
-.pl .para{color:var(--ver);font-weight:600;margin:4px 0 14px;font-size:15px}
-.pl p{color:var(--sua);font-size:15.5px;flex:1}
-.pl .btn{margin-top:22px}
-.pl.dest{background:var(--esc);color:#fff;border-color:var(--esc);transform:scale(1.03);box-shadow:0 30px 60px rgba(31,75,64,.25);position:relative}
-.pl.dest h3{color:#fff}.pl.dest .para{color:var(--pon)}.pl.dest p{color:#d3e6e0}
-.pl.dest .fit{position:absolute;top:-13px;left:32px;background:var(--pon);color:var(--esc);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;border-radius:999px;padding:5px 12px}
-
-/* como */
-.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:48px;counter-reset:p}
-.passo{position:relative;padding-top:66px}
-.passo:before{counter-increment:p;content:counter(p);position:absolute;top:0;left:0;width:48px;height:48px;border-radius:14px;background:var(--cla);color:var(--ver);font-weight:800;font-size:20px;display:grid;place-items:center}
-.passo:after{content:"";position:absolute;top:24px;left:62px;right:-12px;height:2px;background:repeating-linear-gradient(90deg,var(--lin) 0 8px,transparent 8px 14px)}
-.passo:last-child:after{display:none}
-.passo h3{font-size:19px;color:var(--esc);margin-bottom:6px}
-.passo p{color:var(--sua);font-size:15px}
-
-/* quem */
-.quem{background:linear-gradient(180deg,#fff 0%,var(--cla) 100%)}
-.pes-g{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:44px}
-.pes{background:#fff;border-radius:24px;padding:30px;border:1px solid var(--lin);display:grid;grid-template-columns:92px 1fr;gap:22px;align-items:start}
-.av{width:92px;height:92px;border-radius:26px;background:linear-gradient(135deg,var(--ver),var(--esc));color:#fff;font-size:38px;font-weight:800;display:grid;place-items:center}
-.pes h3{font-size:22px;color:var(--esc)}
-.pes .cargo{color:var(--ver);font-weight:600;font-size:14.5px;margin:2px 0 10px}
-.pes p{color:var(--sua);font-size:15.5px}
-.quem-g{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:center;margin-top:44px}
-.quem-g .pes-g{grid-template-columns:1fr;margin-top:0;gap:18px}
-.foto-eq{margin:0;position:relative}
-.foto-eq img{display:block;width:100%;height:auto;aspect-ratio:6/5;object-fit:cover;border-radius:28px;border:6px solid #fff;box-shadow:0 18px 40px rgba(15,58,50,.16)}
-.foto-eq figcaption{position:absolute;left:18px;bottom:18px;background:rgba(255,255,255,.94);color:var(--esc);font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.12)}
-.av.foto{background:var(--cla);overflow:hidden;padding:0}
-.av.foto img{width:100%;height:100%;object-fit:cover;display:block}
-@media(max-width:980px){.quem-g{grid-template-columns:1fr}.foto-eq{max-width:520px;margin:0 auto}}
-.frase{margin-top:44px;text-align:center;font-size:clamp(22px,3vw,32px);font-weight:800;font-style:italic;color:var(--ver);letter-spacing:-.02em}
-
-/* faq */
-.faq-g{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
-details{border-bottom:1px solid var(--lin);padding:20px 0}
-summary{cursor:pointer;list-style:none;font-weight:700;font-size:17px;color:var(--esc);display:flex;justify-content:space-between;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"+";font-size:24px;line-height:1;color:var(--ver);font-weight:500}
-details[open] summary:after{content:"–"}
-details p{color:var(--sua);margin-top:10px;font-size:15.5px}
-
-/* cta */
-.cta{padding:0 0 96px}
-.cta-box{border-radius:32px;padding:64px;background:radial-gradient(ellipse at 85% 110%,rgba(126,214,122,.35),transparent 55%),linear-gradient(135deg,var(--ver),var(--esc));color:#fff;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
-.cta h2{color:#fff}
-.cta p{color:#d9ece6;font-size:18px;margin-top:12px}
-.cta .lado{display:grid;gap:12px}
-.cta .infos{font-size:15px;color:#d9ece6;margin-top:6px;display:grid;gap:4px}
-
-footer{background:#132f28;color:#a9c2bb;padding:48px 0 36px;font-size:14.5px}
-.rod-g{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px}
-footer .marca{color:#fff}
-footer h4{color:#fff;font-size:15px;margin-bottom:10px}
+/* rodapé */
+footer{background:var(--rod);color:#c6cfcc;padding:60px 0 30px;font-size:14px}
+.depo{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:30px 34px;margin-bottom:48px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:start}
+.depo .asp{font-family:Sora,serif;font-size:64px;line-height:.8;color:#7ED6B8}
+.depo blockquote{font-size:17px;line-height:1.6;color:#eef3f1}
+.depo .quem{margin-top:14px;font-size:14px;color:#c6cfcc}
+.depo .quem b{color:#fff}
+.depo .fez{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.depo .fez span{font-size:12.5px;padding:4px 12px;border-radius:999px;background:rgba(126,214,184,.14);color:#bfe9da}
+.rod-g{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
+footer .marca img{height:20px}
+footer h4{color:#fff;font-size:15px;margin-bottom:12px}
 footer a:hover{color:#fff}
-.lgpd{border-top:1px solid rgba(255,255,255,.1);margin-top:32px;padding-top:20px;font-size:13px;opacity:.85}
-.zap{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 28px rgba(0,0,0,.25);z-index:60}
-.zap svg{width:32px;height:32px;fill:#fff}
+.lgpd{border-top:1px solid rgba(255,255,255,.12);margin-top:40px;padding-top:22px;font-size:12.5px;line-height:1.7}
+.zap{position:fixed;right:22px;bottom:22px;z-index:40;width:58px;height:58px;border-radius:50%;background:#7ED67A;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25);transition:.2s}
+.zap:hover{transform:scale(1.07)}
+.zap svg{width:30px;height:30px;fill:#fff}
 
-@media(max-width:980px){
-  .menu a:not(.btn){display:none}
-  .hero-g,.vag-g,.faq-g,.cta-box{grid-template-columns:1fr}
-  .colagem{height:440px}
-  .jor-g,.pl-g,.prod-g,.pes-g{grid-template-columns:1fr}
-  .extras{grid-template-columns:1fr}
-  .passos{grid-template-columns:1fr 1fr}
-  .passo:after{display:none}
-  .pl.dest{transform:none}
+/* celular */
+@media (max-width:1100px){.flut.b,.app-ic{right:24px}.flut.a{right:150px}}
+@media (max-width:900px){
+  .menu{display:none;position:absolute;top:76px;left:0;right:0;background:var(--cre);flex-direction:column;align-items:flex-start;gap:0;padding:6px 24px 18px;box-shadow:0 12px 20px rgba(0,0,0,.08)}
+  .menu.aberto{display:flex}
+  .menu a{padding:12px 0;width:100%}
+  .menu .btn{margin-top:8px;width:auto;padding:11px 22px}
+  .burg{display:block}
+  .par,.dig-g,.pes-g{grid-template-columns:1fr;gap:34px}
+  .cards,.cand-sec .cards{grid-template-columns:1fr 1fr}
+  .seg ul{justify-content:center}
 }
-@media(max-width:620px){
+@media (max-width:640px){
+  .depo{grid-template-columns:1fr;padding:24px;gap:6px}
   .wrap{padding:0 16px}
   .sec{padding:64px 0}
-  .hero{padding:36px 0 56px}
-  .colagem{height:360px}
-  .colagem .f1{height:300px;width:88%}
-  .colagem .f2{height:160px;width:52%}
-  .flut.b{right:0;bottom:6px}
-  .flut.a{top:16px;left:0}
-  .acoes .btn,.vag-bt .btn{width:100%}
-  .pcard{grid-template-columns:1fr;justify-items:start}
-  .ext.transp{grid-template-columns:1fr}
-  .ext.transp img{width:100%;height:180px}
-  .passos{grid-template-columns:1fr}
-  .pes{grid-template-columns:1fr}
-  .cta-box{padding:36px 24px;border-radius:24px}
-  .rod-g{grid-template-columns:1fr}
-  .vag-f img{height:320px}
-  .vag-f .flut{left:10px}
-  .menu .btn span{display:none}
-  .praia{min-height:520px;background-position:62% center}
+  .faixa .wrap{flex-direction:column;align-items:stretch}
+  .porta{justify-content:center;font-size:14px;padding:10px 14px}
+  .porta span{text-align:left}
+  .hero{background-position:62% center}
+  .hero:before{background:linear-gradient(180deg,rgba(10,14,12,.55),rgba(10,14,12,.8))}
+  .hero .wrap{min-height:0;padding-top:150px;padding-bottom:100px}
+  .flut.a{top:20px;bottom:auto;left:16px;right:auto;width:auto}
+  .exp{display:none}
+  .app-ic{top:20px;right:16px;width:72px;height:72px}
+  .flut.b{display:none}
+  .checks{grid-template-columns:1fr}
+  .cards,.cand-sec .cards{grid-template-columns:1fr}
+  .card{min-height:0}
+  .card .ico{margin-bottom:18px}
+  .seg ul{font-size:12.5px;gap:10px 18px;padding:20px 0}
+  .pes{flex-direction:column;padding:24px}
+  .rod-g{grid-template-columns:1fr;gap:26px}
+  .kpis{grid-template-columns:1fr 1fr 1fr;gap:6px}.kpi{padding:8px}.kpi b{font-size:14px}
 }
-.escolha{background:var(--esc);padding:14px 0}
-.escolha .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center}
-.escolha p{color:#c9ded8;font-weight:600;font-size:15px;margin-right:4px}
-.esc-bt{display:flex;align-items:center;gap:12px;background:#fff;border-radius:16px;padding:10px 18px 10px 12px;min-width:270px;transition:.2s}
-.esc-bt:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.25)}
-.esc-bt .i{width:40px;height:40px;border-radius:12px;background:var(--cla);display:grid;place-items:center;flex-shrink:0}
-.esc-bt .i svg{width:22px;height:22px;fill:none;stroke:var(--ver);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.esc-bt b{display:block;color:var(--esc);font-size:16px}
-.esc-bt small{color:var(--sua);font-size:13px}
-.esc-bt.cand{background:var(--pon)}.esc-bt.cand .i{background:#fff}
-@media(max-width:620px){.esc-bt{min-width:0;width:100%}.escolha p{width:100%;text-align:center}}
-.extras{grid-template-columns:1fr 1fr!important}
-@media(max-width:980px){.extras{grid-template-columns:1fr!important}}
-.ext.sob{grid-column:1/-1;display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;background:#fff;border:2px solid var(--ver)}
-.ext.sob ul{list-style:none;display:grid;gap:8px;margin:12px 0 16px}
-.ext.sob li{font-size:15px;color:var(--sua);padding-left:22px;position:relative}
-.ext.sob li:before{content:"";position:absolute;left:0;top:7px;width:10px;height:10px;border-radius:3px;background:var(--ver)}
-.vitrine{display:grid;gap:14px}
-.vitrine .rot{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--ver);margin:0 0 6px}
-.vitrine .duo{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;align-items:stretch}
-.vt{background:#fff;border:1px solid var(--lin);border-radius:16px;box-shadow:0 10px 24px rgba(15,58,50,.08);overflow:hidden}
-.vt .bar{background:var(--esc);color:#fff;font-weight:700;font-size:13px;padding:9px 12px}
-.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px 12px 4px}
-.kpi{background:var(--cla);border-radius:10px;padding:8px 10px}
-.kpi small{display:block;font-size:11px;color:var(--sua)}
-.kpi b{font-size:16px;color:var(--esc)}
-.kpi i{font-style:normal;font-size:11px;font-weight:700;color:#15803D}
-.barras{display:flex;align-items:flex-end;gap:10px;height:86px;padding:8px 14px 0}
-.barras span{flex:1;background:linear-gradient(180deg,#14B8A6,var(--ver));border-radius:6px 6px 0 0;position:relative}
-.barras span em{position:absolute;bottom:-18px;left:0;right:0;text-align:center;font-style:normal;font-size:10.5px;color:var(--sua)}
-.vt .pe{font-size:11.5px;color:var(--sua);padding:24px 12px 10px}
-.portal .url{display:flex;align-items:center;gap:6px;background:#F1F5F4;padding:7px 10px;border-bottom:1px solid var(--lin);font-size:11px;color:var(--sua)}
-.portal .url i{width:7px;height:7px;border-radius:50%;background:#CBD5D1;display:inline-block}
-.portal .url span{margin-left:6px;background:#fff;border-radius:6px;padding:2px 8px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.portal .ola{font-weight:700;color:var(--esc);font-size:13px;padding:10px 12px 4px}
-.ptiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:6px 12px 12px}
-.ptiles div{border:1px solid var(--lin);border-radius:10px;padding:9px 8px;font-size:12px;font-weight:600;color:var(--esc);background:#FAFCFB}
-.ptiles div b{display:block;width:22px;height:22px;border-radius:7px;background:var(--cla);color:var(--ver);font-size:12px;line-height:22px;text-align:center;margin-bottom:4px}
-.fone{max-width:190px;margin:0 auto;border:7px solid #1F2A27;border-radius:26px;overflow:hidden;background:#F4F7F6;box-shadow:0 10px 24px rgba(15,58,50,.14)}
-.fone .topo{background:#2c4a40;color:#fff;padding:10px 12px;font-size:12px}
-.fone .topo b{display:block;font-size:13.5px}
-.fone .hora{text-align:center;font-size:26px;font-weight:800;color:var(--esc);padding:10px 0 2px}
-.fone .dia{text-align:center;font-size:11px;color:var(--sua);margin-bottom:8px}
-.fone .bt{margin:0 12px 7px;border-radius:10px;padding:8px;text-align:center;font-size:12px;font-weight:700;color:#fff;background:var(--ver)}
-.fone .bt.cl{background:#fff;color:var(--esc);border:1px solid var(--lin)}
-.fone .ok{margin:4px 12px 12px;font-size:11px;color:#15803D;font-weight:700;text-align:center}
-.vitrine .aviso-ex{font-size:11.5px;color:var(--sua);text-align:right}
-.ext.sob{align-items:start}
-@media(max-width:620px){.vitrine .duo{grid-template-columns:1fr}.kpis{gap:6px;padding:10px 10px 4px}.kpi{padding:7px 8px}.kpi b{font-size:13px;display:block}.kpi i{display:block}}
-.precos{border:1px solid var(--lin);border-radius:14px;padding:12px 14px;background:var(--fun);margin:0 0 16px}
-.precos>b{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--ver);margin-bottom:6px}
-.precos table{width:100%;border-collapse:collapse;font-size:14px}
-.precos td{padding:5px 0;border-top:1px solid var(--lin);color:var(--txt);vertical-align:top}
-.precos tr:first-child td{border-top:0}
-.precos td.v{text-align:right;font-weight:700;color:var(--esc);white-space:nowrap;padding-left:12px}
-.precos p{font-size:12.5px;color:var(--sua);margin:8px 0 0}
-.modal .precos{margin:10px 0 4px}.modal .precos summary{cursor:pointer;list-style-position:inside}.modal .precos summary b{display:inline;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--ver)}.modal .precos table{margin-top:6px}
-.ext.sob .caso{background:var(--cla);border-radius:14px;padding:12px 14px;font-size:14.5px;color:var(--esc);margin-bottom:16px}
-.sheet{border:1px solid var(--lin);border-radius:14px;overflow:hidden;font-size:12.5px;box-shadow:0 14px 30px rgba(15,60,50,.10)}
-.sheet .bar{background:var(--esc);color:#fff;font-weight:700;padding:9px 12px}
-.sheet table{width:100%;border-collapse:collapse}
-.sheet th{background:var(--cla);color:var(--esc);text-align:left;padding:7px 10px;font-weight:700}
-.sheet td{padding:7px 10px;border-top:1px solid var(--lin);color:#33443f}
-.sheet .ok{color:#15803d;font-weight:700}.sheet .al{color:#b45309;font-weight:700}
-.sheet .seta{display:flex;align-items:center;justify-content:center;gap:8px;padding:9px;background:var(--fun);color:var(--ver);font-weight:700;font-size:12.5px}
-@media(max-width:980px){.ext.sob{grid-template-columns:1fr}}
-.clic{position:relative;transition:transform .15s,box-shadow .15s}
-.clic:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(0,0,0,.14)}
-.clic .vai::after,.clic .estica::after{content:"";position:absolute;inset:0;border-radius:inherit;z-index:1}
-.vai{display:inline-block;margin-top:14px;font-weight:700;color:var(--ver);text-decoration:none}
-.vai:hover{text-decoration:underline}
-.jor .opc{list-style:none;display:grid;gap:8px}
-.jor .opc li:before{display:none}
-.jor .opc label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;padding:8px 10px;border:1px solid var(--lin);border-radius:12px;position:relative;z-index:2;background:#fff;transition:.15s}
-.jor .opc label:hover{border-color:var(--ver)}
-.jor .opc input{width:18px;height:18px;margin-top:3px;flex-shrink:0;accent-color:var(--ver)}
-.jor .opc label:has(input:checked){background:var(--cla);border-color:var(--ver)}
-.jor .dica{font-size:13.5px;color:var(--sua);margin:14px 0 8px}
-.jor .pedir{width:100%;position:relative;z-index:2}
-.jor .pedir:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
-.ext.sob #abrePlan{position:relative;z-index:2}
-#abreEv{position:relative;z-index:2;margin-top:6px}
-button.btn{font-family:inherit}
-.embreve{display:inline-block;margin-top:6px;padding:6px 12px;border-radius:999px;background:#FEF3C7;color:#92400E;font-size:13.5px;font-weight:600}
-.ext.emprep img{filter:grayscale(.5);opacity:.85}
-.anexo{border:1.5px dashed var(--ver);border-radius:14px;padding:12px 14px;background:var(--cla)}.anexo input{background:#fff;width:100%}.anexo small{display:block;font-size:12.5px;color:var(--sua);margin-top:6px;line-height:1.4}.anexo ul{list-style:none;margin:6px 0 0;padding:0;font-size:13px;color:var(--esc)}.anexo li{padding:3px 0}.anexo li:before{content:"📎 "}
-.aviso-ped{display:none;margin-top:12px;padding:12px 14px;border-radius:12px;font-size:14.5px;line-height:1.5}
-.aviso-ped.ok{display:block;background:var(--cla);color:var(--esc);border:1px solid var(--ver)}
-.aviso-ped.erro{display:block;background:#FEF2F2;color:#991B1B;border:1px solid #FCA5A5}
-.aviso-ped a{color:inherit;font-weight:700}
-.modal{position:fixed;inset:0;background:rgba(15,40,34,.55);display:none;align-items:flex-start;justify-content:center;z-index:100;padding:24px 16px;overflow-y:auto}
-.modal.on{display:flex}
-.modal .form{max-width:560px;width:100%;position:relative;margin:auto 0}
-.modal h3{font-size:22px;color:var(--esc);margin-bottom:4px;padding-right:36px}
-.modal .msub{font-size:14.5px;color:var(--sua)}
-.modal .fecha{position:absolute;top:16px;right:16px;width:36px;height:36px;border-radius:50%;border:1px solid var(--lin);background:#fff;font-size:20px;line-height:1;cursor:pointer;color:var(--esc)}
-.modal .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.modal .tags span{background:var(--cla);color:var(--esc);font-size:13px;font-weight:600;border-radius:999px;padding:5px 11px}
-.modal .grade{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px}
-.modal .grade label,.modal .rad label{display:flex;gap:8px;align-items:center;font-weight:500;margin:4px 0;color:var(--txt)}
-.modal .grade input,.modal .rad input{width:17px;height:17px;accent-color:var(--ver)}
-.modal .rad{display:flex;gap:18px;flex-wrap:wrap}
-@media(max-width:620px){.modal .grade{grid-template-columns:1fr}}
-.modal .form{background:#fff;border:1px solid var(--lin);border-radius:22px;padding:28px;box-shadow:0 14px 34px rgba(31,75,64,.18)}
-.modal .form>label,.modal .form .dup label{display:block;font-weight:600;font-size:14px;color:var(--esc);margin:14px 0 5px}
-.modal .form input:not([type=checkbox]):not([type=radio]),.modal .form select,.modal .form textarea{display:block;width:100%;font:inherit;font-size:15px;padding:11px 13px;border:1px solid #c9dad5;border-radius:12px;background:#fff;color:var(--txt)}
-.modal .form input:focus,.modal .form select:focus,.modal .form textarea:focus{outline:2px solid var(--ver);border-color:transparent}
-.modal .form .dup{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.modal .form .bts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.modal .form .bts .btn{padding:14px 16px;font-size:15px;white-space:nowrap}
-.modal .form .obs{font-size:12.5px;color:var(--sua);margin-top:12px}
-@media(max-width:620px){.modal .form .dup,.modal .form .bts{grid-template-columns:1fr}.modal .form{padding:22px 18px}}
-
-/* ===== versão enxuta 01/12 ===== */
-.vitrine .ideias{margin-top:6px}.vitrine .ideia{padding:12px}.vitrine .ideia small{font-size:13px}
-.card.cand{position:relative;padding-left:104px;min-height:150px}
-.ica{position:absolute;left:20px;top:22px;width:68px;height:68px;border-radius:18px;background:var(--cla,#E6F6F2);display:grid;place-items:center}
-.ica svg{width:52px;height:52px;overflow:visible}
-.ica-v .lupa{animation:lupa 3.2s ease-in-out infinite;transform-origin:44px 40px}
-@keyframes lupa{0%,100%{transform:translate(0,0)}25%{transform:translate(-14px,-6px)}50%{transform:translate(-22px,4px)}75%{transform:translate(-6px,6px)}}
-.ica-c .ln{stroke:#9fb8b1;stroke-width:3;stroke-linecap:round;fill:none;stroke-dasharray:24;stroke-dashoffset:24;animation:esc 4s ease-in-out infinite}
-.ica-c .l2{animation-delay:.5s}.ica-c .l3{animation-delay:1s}.ica-c .l4{animation-delay:1.5s}
-@keyframes esc{0%{stroke-dashoffset:24}30%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
-.ica-c .lap{animation:lap 1s ease-in-out infinite alternate;transform-origin:48px 52px}
-@keyframes lap{to{transform:rotate(-10deg) translate(-3px,0)}}
-.ica-l svg{animation:pulsa 2.4s ease-in-out infinite}
-@keyframes pulsa{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
-.ica-l .pop{position:absolute;right:-6px;top:-8px;background:#7ED67A;color:#1F4B40;font-style:normal;font-weight:800;font-size:12px;border-radius:999px;padding:2px 7px;animation:pop 2.4s ease-in-out infinite}
-@keyframes pop{0%,40%{opacity:0;transform:translateY(6px)}55%,85%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-6px)}}
-.card.foto .cb{flex:1}
-@media(prefers-reduced-motion:reduce){.ica *{animation:none!important}.ica-c .ln{stroke-dashoffset:0}}
-.ideias .rot{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--ver)}
-@media(max-width:620px){.card.cand{padding-left:84px;min-height:0}.ica{left:16px;top:20px;width:54px;height:54px;border-radius:14px}.ica svg{width:40px;height:40px}}
-
-.duo.duo1{grid-template-columns:1fr}
-.ideias{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ideias .rot{grid-column:1/-1;margin:0}
-.ideia{display:flex;flex-direction:column;gap:6px;border:2px solid #7ED67A;border-radius:14px;padding:14px;background:#fff;text-decoration:none;transition:transform .15s}
-.ideia:hover{transform:translateY(-2px)}.ideia b{color:var(--esc);font-size:16px}.ideia small{color:var(--sua);font-size:13.5px;line-height:1.45;flex:1}.ideia em{font-style:normal;font-weight:700;color:var(--ver);font-size:14px}
-@media(max-width:620px){.ideias{grid-template-columns:1fr}}
-
-.vit .sc{position:absolute;inset:0;opacity:0;animation:troca 9s infinite;background:#fff;font-size:11px;color:#1F4B40}
-.vit .sc.s2{animation-delay:3s}.vit .sc.s3{animation-delay:6s}
-.vit .ah{background:#2c4a40;color:#fff;padding:14px 12px 12px}.vit .ah b{display:block;font-size:13px}.vit .ah small{opacity:.8}
-.vit .ab{padding:10px}.vit .hr{font-size:30px;font-weight:800;text-align:center;margin-top:4px}.vit .dt{text-align:center;color:#5b6b66;margin-bottom:8px}
-.vit .fone .bt{border:1px solid #d6e4e0;border-radius:9px;padding:7px;text-align:center;font-weight:700;margin:6px 0 0;background:#fff;color:#1F4B40;font-size:11px}.vit .fone .bt.on{background:#0F766E;color:#fff;border-color:#0F766E}
-.vit .loc{color:#0F766E;font-weight:700;text-align:center;margin-top:8px;font-size:10px}
-.vit .ln{display:flex;justify-content:space-between;padding:6px 2px;border-bottom:1px solid #edf3f1}.vit .ln.hj{background:#E6F6F2;font-weight:700}.vit .ln.fg span:last-child{color:#b45309;font-weight:700}
-.vit .kp{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:6px}.vit .kp div{background:#E6F6F2;border-radius:8px;padding:6px;text-align:center}.vit .kp b{display:block;font-size:15px}.vit .kp .ok2{color:#0F766E}.vit .kp small{color:#5b6b66}
-@media(max-width:560px){.vit .sc{font-size:9px}.vit .hr{font-size:22px}.vit .bt{padding:4px}}
-@media(prefers-reduced-motion:reduce){.vit .sc{animation:none}.vit .sc.s1{opacity:1}}
-
-.dig-sec .extras{display:grid;margin-top:24px}.dig-sec .ext.sob{color:var(--txt)}
-.cards-2{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-
-.sec-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:32px;align-items:center}
-.sec-top .ilu{width:100%;height:auto}
-@media(max-width:820px){.sec-top{grid-template-columns:1fr}.sec-top .ilu{max-width:380px;margin:0 auto}}
-
-.card.foto{padding:0;overflow:hidden}.card.foto img{width:100%;height:150px;object-fit:cover;display:block}.card.foto .cb{display:flex;flex-direction:column;gap:6px;padding:16px 20px 20px;flex:1}
-
-.vit .fone{position:absolute;left:0;bottom:0;z-index:2;width:200px;aspect-ratio:390/800;border:8px solid #10221d;border-radius:32px;overflow:hidden;background:#fff;box-shadow:0 24px 48px rgba(16,34,29,.35)}
-.vit .flut.a{left:4%;right:auto;top:34px;bottom:auto;animation:pulo 9s infinite}
-.vit .flut.b{left:auto;right:-8px;top:auto;bottom:150px}
-@keyframes troca{0%{opacity:0;transform:translateY(0)}4%{opacity:1}33%{opacity:1;transform:translateY(-4%)}37%,100%{opacity:0}}
-@keyframes pulo{0%,2%{transform:scale(.9);opacity:0}6%,30%{transform:scale(1);opacity:1}34%,100%{opacity:1}}
-@media(max-width:900px){.vit .fone{width:150px}.vit .flut.b{left:auto;right:0}}
-@media(max-width:560px){.vit .fone{width:130px;border-width:6px;border-radius:24px}.vit .flut.a{bottom:8px}.vit .flut.b{top:0}}
-@media(prefers-reduced-motion:reduce){.vit .flut.a{animation:none}}
-.escolha .esc-bt.dig .i{background:#b45309}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:22px}
-.card{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--lin);border-radius:18px;padding:20px;text-decoration:none;color:var(--txt);transition:transform .15s,box-shadow .15s}
-.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(31,75,64,.14)}
-.card h3{font-size:19px;color:var(--esc);margin:0}
-.card p{margin:0;color:var(--sua);font-size:15px;flex:1}
-.card .vai2{font-weight:700;color:var(--ver);font-size:14.5px;margin-top:6px}
-.card .tg{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--ver)}
-.dig-sec{background:linear-gradient(135deg,#1F4B40,#0F766E);color:#fff}
-.dig-sec h2,.dig-sec .olho{color:#fff}.dig-sec .intro{color:#d8efe9}
-.dig-sec .card{border:0}
-.dig-sec .card.dest{border:3px solid #7ED67A}
-.dig-sec .card .tg{color:#b45309}
-.quem-c{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:28px;align-items:center;margin-top:18px}
-.quem-c img{width:100%;height:auto;border-radius:18px}
-@media(max-width:720px){.quem-c{grid-template-columns:1fr}}
-#empresa .cards{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
-.linha-at{display:inline-block;margin-top:10px;font-size:14px;color:var(--sua)}
-
+@media (prefers-reduced-motion:reduce){.exp,.exp>div,.app-ic,.desca svg{animation:none}}
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a href="/" class="marca"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.2"/><path d="M5.5 19.5c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/></svg><i></i></span><span><b>RH</b>Aqui</span></a>
+    <a href="/" class="marca" aria-label="RHAqui, início"><img src="/img/rhaqui_logo_verde.webp" width="168" height="22" alt="RHAQUI"></a>
+    <button class="burg" aria-label="Abrir menu" onclick="document.querySelector('.menu').classList.toggle('aberto')"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <nav class="menu">
       <a href="/#empresa">Para empresas</a>
       <a href="/#digital">Soluções digitais</a>
-      <a href="/#candidato">Candidatos</a>
       <a href="/#quem">Quem somos</a>
       <a href="/pedido/">Fazer pedido</a>
-      <a class="btn btn-pri" href="https://wa.me/5571992022915" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg><span>Fale conosco</span></a>
+      <a class="btn btn-pri" href="https://wa.me/5571992022915" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20l1.2-4.4A8.4 8.4 0 1 1 20 11.5z"/></svg><span>Fale conosco</span></a>
     </nav>
   </div>
 </header>
 
-<div class="escolha">
+<div class="faixa">
   <div class="wrap">
-    <p>Você procura:</p>
-    <a class="esc-bt" href="#empresa"><span class="i"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></span><span><b>Sou empresa</b><small>Quero cuidar da minha equipe</small></span></a>
-    <a class="esc-bt dig" href="#digital"><span class="i"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 15v-3M12 15V9M16 15v-5"/></svg></span><span><b>Soluções digitais</b><small>Ponto, escala, planilhas e apps</small></span></a>
-    <a class="esc-bt cand" href="#candidato"><span class="i"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.9 3.1-6.5 7-6.5s7 2.6 7 6.5"/></svg></span><span><b>Sou candidato</b><small>Quero buscar oportunidades e aprimorar meu currículo</small></span></a>
+    <a class="porta emp" href="#empresa"><svg viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg><span><b>SOU EMPRESA</b> - Quero melhorar minha equipe</span></a>
+    <a class="porta cand" href="#candidato"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c0-3.9 3.1-6.4 7-6.4s7 2.5 7 6.4"/></svg><span><b>SOU CANDIDATO</b> - Oportunidades e aprimorar currículo</span></a>
   </div>
 </div>
 
-<section class="hero" id="inicio">
-  <div class="wrap hero-g">
-    <div>
-      <span class="pill"><i></i>Presencial em Candeias e região até Salvador · Online para todo o Brasil</span>
-      <h1>O RH da sua loja, resolvido por <em>quem é daqui</em>.</h1>
-      <p class="lead">Vagas, admissões, exames, ponto, escalas e demissões, do jeito que a CLT e a convenção do comércio pedem. Você cuida das vendas; a gente cuida da equipe.</p>
-      <div class="acoes">
-        <a class="btn btn-pri" href="/pedido/?tipo=conversa">Agende uma conversa gratuita</a>
-        <a class="btn btn-sec" href="#empresa">Ver serviços</a>
-      </div>
-      <div class="checks">
-        <span><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Atendimento presencial e por WhatsApp</span>
-        <span><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Convenção do comércio local</span>
-        <span><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Tecnologia própria</span>
-      </div>
+<section class="hero" id="inicio" aria-label="Apresentação">
+  <div class="flut a">
+    <div class="exp"><div class="mapp"><div class="marca-app"><span><img src="/img/rhaqui_logo_menta.webp" alt="RHAQUI">| PONTO</span></div><div class="lin ok"><span>Entrada</span><i>07:58 ✓</i></div><div class="lin pend"><span>Saída para almoço</span><i>--:--</i></div><div class="lin pend"><span>Retorno do almoço</span><i>--:--</i></div><div class="lin pend"><span>Saída final</span><i>--:--</i></div><div class="gps">Localização confirmada</div></div></div>
+    <div class="cab"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12.5 2.5 2.5 5-5.5"/></svg></span><div><span class="hora">7:58</span><b>Entrada registrada</b><small>Triângulo, Candeias/BA</small></div></div>
+  </div>
+  <div class="app-ic"><img src="/img/rhaqui_app_icon.webp" alt="Ícone do app Ponto RHAqui"></div>
+  <div class="flut b">
+    <div class="cab"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><div><b>Escala Dezembro<br>pronta</b></div></div>
+    <div class="exp"><div class="msim"><div class="marca-app"><span><img src="/img/rhaqui_logo_menta.webp" alt="RHAQUI">| ESCALA</span></div><table><tr><th></th><th>S</th><th>T</th><th>Q</th><th>Q</th><th>S</th><th>S</th><th>D</th></tr><tr><td class="n">Ana</td><td class="m">M</td><td class="m">M</td><td class="f">F</td><td class="m">M</td><td class="m">M</td><td class="t">T</td><td class="m">M</td></tr><tr><td class="n">Bruno</td><td class="t">T</td><td class="t">T</td><td class="t">T</td><td class="f">F</td><td class="t">T</td><td class="m">M</td><td class="f">F</td></tr><tr><td class="n">Carla</td><td class="m">M</td><td class="f">F</td><td class="m">M</td><td class="m">M</td><td class="t">T</td><td class="t">T</td><td class="t">T</td></tr></table><div class="leg">M manhã · T tarde · F folga</div></div></div>
+  </div>
+  <div class="wrap">
+    <small class="onde">*Presencial em Candeias e região · Online para todo o Brasil</small>
+    <h1><b>O RH</b> da sua loja, resolvido por <b>aqui.</b></h1>
+    <p class="lead">Vagas, admissões, exames, ponto, escalas e demissões, do jeito que a CLT e a convenção do comércio pedem. Você cuida das vendas; a gente cuida da equipe.</p>
+    <div class="acoes">
+      <a class="btn btn-pri" href="/pedido/?tipo=conversa"><svg viewBox="0 0 24 24"><path d="M20 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20l1.2-4.4A8.4 8.4 0 1 1 20 11.5z"/></svg>Agendar conversa gratuita</a>
+      <a class="btn btn-bco" href="#empresa">Ver serviços</a>
     </div>
-    <div class="colagem vit" aria-label="Telas do Ponto RHAqui e do Escala RHAqui (dados fictícios)">
-      <img class="f1" src="https://images.pexels.com/photos/36730430/pexels-photo-36730430.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Vendedora sorrindo atendendo cliente no balcão de uma loja de roupas">
-      <div class="fone"><div class="tela">
-<div class="sc s1"><div class="ah"><b>Ponto RHAqui</b><small>Olá, Maria Souza</small></div><div class="ab"><div class="hr">07:58</div><div class="dt">Terça, 1 de dezembro</div><div class="bt on">Registrar entrada</div><div class="bt">Saída para almoço</div><div class="bt">Retorno do almoço</div><div class="bt">Saída final</div><div class="loc">Localização confirmada</div></div></div>
-<div class="sc s2"><div class="ah"><b>Minha escala</b><small>Comércio 44h</small></div><div class="ab"><div class="ln"><span>Seg</span><span>08:00 – 18:00</span></div><div class="ln"><span>Ter</span><span>08:00 – 18:00</span></div><div class="ln"><span>Qua</span><span>08:00 – 18:00</span></div><div class="ln"><span>Qui</span><span>08:00 – 18:00</span></div><div class="ln"><span>Sex</span><span>08:00 – 18:00</span></div><div class="ln hj"><span>Sáb</span><span>08:00 – 12:00</span></div><div class="ln fg"><span>Dom</span><span>Folga</span></div></div></div>
-<div class="sc s3"><div class="ah"><b>Meu espelho</b><small>Novembro 2026</small></div><div class="ab"><div class="kp"><div><b>141:07</b><small>trabalhadas</small></div><div><b class="ok2">+0:59</b><small>saldo</small></div></div><div class="ln"><span>28 sáb</span><span>07:58 · 12:00</span></div><div class="ln"><span>27 sex</span><span>08:00 · 18:00</span></div><div class="ln"><span>26 qui</span><span>08:02 · 18:00</span></div><div class="ln"><span>25 qua</span><span>08:00 · 18:01</span></div><div class="ln"><span>24 ter</span><span>07:57 · 18:04</span></div></div></div>
-</div></div>
-      <div class="flut a"><span class="ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Entrada registrada · 07:58</b><small>Ponto RHAqui · com localização</small></div></div>
-      <div class="flut b"><span class="ok"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><div><b>Escala de dezembro pronta</b><small>Domingos e feriados no rodízio</small></div></div>
+    <div class="checks">
+      <span style="grid-column:1/-1"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Atendimento presencial* e por WhatsApp</span>
+      <span><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Convenção do comércio local</span>
+      <span><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Tecnologia própria</span>
     </div>
   </div>
+  <a class="desca" href="#empresa">DESÇA MAIS<svg viewBox="0 0 76 22"><path d="M1 1l37 20L75 1"/></svg></a>
 </section>
 
 <div class="seg">
-  <div class="wrap">
-    <p>Feito para</p>
-    <ul><li>Comércio em geral</li><li>Lojas</li><li>Supermercados e mercadinhos</li><li>Prestadores de serviços</li><li>Comércio de praia</li></ul>
-  </div>
+  <div class="wrap"><ul><li>Comércio em geral</li><li>Lojas</li><li>Supermercados e mercadinhos</li><li>Prestadores de serviços</li><li>Comércio de praia</li></ul></div>
 </div>
-
 
 <span id="servicos"></span><span id="planos"></span>
 <section class="sec" id="empresa">
   <div class="wrap">
-    <div class="sec-top"><div>
-    <span class="olho">Sou empresa</span>
-    <h2>Dúvida com férias, rescisão ou escala?</h2>
-    <p class="intro">Deixe o RH com a gente: da vaga aberta ao último dia do funcionário, do jeito que a CLT e a convenção pedem. Escolha o que precisa; os detalhes e o pedido abrem em outra página.</p>
-    </div><svg class="ilu" width="480" height="360" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Ilustração: profissional pensativo diante de processos de RH">
-<circle cx="250" cy="190" r="150" fill="#E6F6F2"/>
-<g font-family="Inter,Arial,sans-serif" font-weight="700">
-<g transform="translate(40 40)"><rect width="104" height="40" rx="20" fill="#fff" stroke="#c9dad5"/><text x="52" y="26" font-size="15" fill="#1F4B40" text-anchor="middle">Férias?</text></g>
-<g transform="translate(330 30)"><rect width="118" height="40" rx="20" fill="#fff" stroke="#c9dad5"/><text x="59" y="26" font-size="15" fill="#1F4B40" text-anchor="middle">Rescisão?</text></g>
-<g transform="translate(20 130)"><rect width="96" height="40" rx="20" fill="#0F766E"/><text x="48" y="26" font-size="15" fill="#fff" text-anchor="middle">Escala?</text></g>
-<g transform="translate(370 120)"><rect width="90" height="40" rx="20" fill="#fff" stroke="#c9dad5"/><text x="45" y="26" font-size="15" fill="#1F4B40" text-anchor="middle">CLT?</text></g>
-<text x="300" y="112" font-size="44" fill="#7ED67A">?</text><text x="170" y="98" font-size="30" fill="#0F766E" opacity=".6">?</text>
-</g>
-<circle cx="160" cy="92" r="4" fill="#c9dad5"/><circle cx="185" cy="118" r="6" fill="#c9dad5"/>
-<rect x="60" y="300" width="380" height="14" rx="7" fill="#1F4B40"/>
-<g transform="translate(300 250) rotate(-6)"><rect width="96" height="56" rx="6" fill="#fff" stroke="#c9dad5"/><rect x="10" y="12" width="60" height="6" rx="3" fill="#9fb8b1"/><rect x="10" y="26" width="74" height="5" rx="2.5" fill="#d6e4e0"/><rect x="10" y="38" width="50" height="5" rx="2.5" fill="#d6e4e0"/></g>
-<g transform="translate(316 238) rotate(4)"><rect width="96" height="56" rx="6" fill="#fff" stroke="#c9dad5"/><rect x="10" y="12" width="44" height="6" rx="3" fill="#0F766E"/><rect x="10" y="26" width="74" height="5" rx="2.5" fill="#d6e4e0"/><rect x="10" y="38" width="62" height="5" rx="2.5" fill="#d6e4e0"/></g>
-<path d="M150 300c0-62 34-96 92-96s92 34 92 96z" fill="#7fb8d6"/>
-<path d="M226 206l16 26 16-26z" fill="#fff"/>
-<path d="M238 214l4 6 4-6-4 50z" fill="#1F4B40"/>
-<rect x="228" y="176" width="28" height="34" rx="10" fill="#5a3a28"/>
-<ellipse cx="242" cy="146" rx="42" ry="48" fill="#6b4430"/>
-<path d="M200 140c-2-34 18-52 42-52s46 16 42 52c-6-14-14-22-20-24-14 6-38 6-52 0-6 4-10 12-12 24z" fill="#1d1410"/>
-<path d="M206 158c4 26 18 38 36 38s32-12 36-38c-6 10-14 14-20 14-6 6-26 6-32 0-6 0-14-4-20-14z" fill="#1d1410"/>
-<ellipse cx="200" cy="150" rx="7" ry="11" fill="#6b4430"/><ellipse cx="284" cy="150" rx="7" ry="11" fill="#6b4430"/>
-<path d="M220 132q8-7 16 0M250 129q9-5 17 2" stroke="#1d1410" stroke-width="4" fill="none" stroke-linecap="round"/>
-<circle cx="228" cy="146" r="4" fill="#1d1410"/><circle cx="258" cy="146" r="4" fill="#1d1410"/>
-<path d="M236 178q8-4 16 0" stroke="#6b4430" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-<path d="M302 250c10-30 2-56-20-70" stroke="#7fb8d6" stroke-width="30" fill="none" stroke-linecap="round"/>
-<circle cx="270" cy="182" r="16" fill="#6b4430"/><rect x="258" y="166" width="10" height="20" rx="5" fill="#6b4430"/>
-<path d="M182 250c-8 20-6 36 0 50" stroke="#7fb8d6" stroke-width="30" fill="none" stroke-linecap="round"/>
-</svg></div>
-    <div class="cards"><a class="card foto" href="/pedido/?tipo=rh&mod=contratar"><img src="https://images.pexels.com/photos/4226115/pexels-photo-4226115.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Entrevista de emprego numa loja" loading="lazy"><div class="cb"><span class="tg">01</span><h3>Contratar bem</h3><span class="cont" data-cont="Contratar bem" hidden></span><p>Você só conversa com os finalistas. Recrutamento, admissão e exames.</p><span class="vai2">Ver detalhes e pedir &rarr;</span></div></a><a class="card foto" href="/pedido/?tipo=rh&mod=manter"><img src="https://images.pexels.com/photos/8475205/pexels-photo-8475205.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Colegas de avental conversando na loja" loading="lazy"><div class="cb"><span class="tg">02</span><h3>Manter a equipe em dia</h3><span class="cont" data-cont="Manter a equipe em dia" hidden></span><p>Departamento pessoal, regulamento, treinamentos e clima.</p><span class="vai2">Ver detalhes e pedir &rarr;</span></div></a><a class="card foto" href="/pedido/?tipo=rh&mod=proteger"><img src="https://images.pexels.com/photos/7875831/pexels-photo-7875831.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pessoa assinando documento" loading="lazy"><div class="cb"><span class="tg">03</span><h3>Proteger a empresa</h3><span class="cont" data-cont="Proteger a empresa" hidden></span><p>Prevenção antes da reclamação trabalhista: CLT, advertências e rescisões.</p><span class="vai2">Ver detalhes e pedir &rarr;</span></div></a><a class="card foto" href="/pedido/?tipo=eventos"><img src="https://images.pexels.com/photos/3856042/pexels-photo-3856042.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Equipe comemorando junta numa confraternização" loading="lazy"><div class="cb"><span class="tg">Equipe unida</span><h3>Eventos e confraternizações</h3><span class="cont" data-cont="Eventos e confraternizações" hidden></span><p>Fim de ano, integração e datas comemorativas, dentro do seu orçamento.</p><span class="vai2">Planejar meu evento &rarr;</span></div></a><a class="card foto" href="/pedido/?tipo=planos"><img src="https://images.pexels.com/photos/8152734/pexels-photo-8152734.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Consultora apertando a mão de um cliente" loading="lazy"><div class="cb"><span class="tg">Formas de contratar</span><h3>Planos</h3><p>Avulso, RH Essencial ou RH Completo. Começa com uma conversa gratuita.</p><span class="vai2">Ver planos &rarr;</span></div></a></div>
+    <div class="par">
+      <div class="foto"><img src="/img/home_loja.webp" width="1100" height="734" alt="Dono de loja conversando com funcionário no balcão" loading="lazy"></div>
+      <div>
+        <span class="olho">Auxiliamos sua empresa</span>
+        <h2>Contratação, férias, rescisão</h2>
+        <p class="intro">Deixe o RH com a gente: da vaga aberta ao último dia do funcionário, do jeito que a CLT e a convenção pedem. Escolha o que precisa; os detalhes e o pedido abrem em outra página.</p>
+      </div>
+    </div>
+    <div class="cards">
+      <a class="card" href="/pedido/?tipo=rh&mod=contratar"><span class="ico"><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10z"/><path d="M7 10l4-8a2.5 2.5 0 0 1 2.5 2.5V9h5.6a2 2 0 0 1 2 2.3l-1.3 7.6a2.5 2.5 0 0 1-2.5 2.1H7"/></svg></span><h3>Contratar<br>bem</h3><span class="cont" data-cont="Contratar bem" hidden></span><p>Você só conversa com os finalistas. Recrutamento, admissão e exames.</p><span class="vai">Ver detalhes e pedir &rarr;</span></a>
+      <a class="card" href="/pedido/?tipo=rh&mod=manter"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><h3>Manter<br>a equipe</h3><span class="cont" data-cont="Manter a equipe em dia" hidden></span><p>Departamento pessoal, regulamento, treinamento e clima.</p><span class="vai">Ver detalhes e pedir &rarr;</span></a>
+      <a class="card" href="/pedido/?tipo=rh&mod=proteger"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><h3>Proteger<br>a empresa</h3><span class="cont" data-cont="Proteger a empresa" hidden></span><p>Prevenção antes da reclamação trabalhista: CLT, advertências e rescisões.</p><span class="vai">Ver detalhes e pedir &rarr;</span></a>
+      <a class="card" href="/pedido/?tipo=eventos"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></span><h3>Eventos da<br>empresa</h3><span class="cont" data-cont="Eventos e confraternizações" hidden></span><p>Fim de ano, integração e datas comemorativas, dentro do seu orçamento.</p><span class="vai">Planejar meu evento &rarr;</span></a>
+    </div>
+    <p class="planos-l">Prefere um pacote mensal? <a href="/pedido/?tipo=planos">Ver planos: Avulso, RH Essencial ou RH Completo</a></p>
   </div>
 </section>
 
 <span id="solucoes"></span>
-<section class="sec dig-sec" id="digital">
-  <div class="wrap">
-    <div class="sec-top"><div>
-    <span class="olho">Soluções digitais</span>
-    <h2>Planilha travada? Controle no caderno?</h2>
-    <p class="intro">Montamos planilhas, apps, portais e dashboards sob medida para empresas, funcionários e autônomos resolverem problemas do dia a dia.</p>
-    </div><svg class="ilu" width="480" height="360" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Ilustração: profissional diante de uma planilha complexa">
-<circle cx="230" cy="190" r="150" fill="#E6F6F2"/>
-<g transform="translate(270 34)"><rect width="190" height="150" rx="12" fill="#fff" stroke="#c9dad5"/><rect width="190" height="26" rx="12" fill="#1F4B40"/><rect y="14" width="190" height="12" fill="#1F4B40"/>
-<g fill="#E6F6F2"><rect x="12" y="38" width="36" height="16" rx="3"/><rect x="54" y="38" width="36" height="16" rx="3"/><rect x="96" y="38" width="36" height="16" rx="3"/><rect x="138" y="38" width="40" height="16" rx="3"/><rect x="12" y="60" width="36" height="16" rx="3"/><rect x="96" y="60" width="36" height="16" rx="3"/><rect x="138" y="60" width="40" height="16" rx="3"/><rect x="12" y="82" width="36" height="16" rx="3"/><rect x="54" y="82" width="36" height="16" rx="3"/><rect x="138" y="82" width="40" height="16" rx="3"/></g>
-<rect x="54" y="60" width="36" height="16" rx="3" fill="#fde2e2"/><rect x="96" y="82" width="36" height="16" rx="3" fill="#fde2e2"/>
-<text x="62" y="72" font-family="Inter,Arial" font-size="10" font-weight="700" fill="#c0392b">#REF!</text><text x="100" y="94" font-family="Inter,Arial" font-size="10" font-weight="700" fill="#c0392b">#N/D</text>
-<text x="12" y="122" font-family="monospace" font-size="11" fill="#1F4B40">=SE(PROCV(A2;Plan2!...</text>
-<path d="M14 136h160" stroke="#d6e4e0" stroke-width="5" stroke-linecap="round"/></g>
-<path d="M276 196c-20 10-26 30-14 44" stroke="#9fb8b1" stroke-width="3" fill="none" stroke-dasharray="6 6"/>
-<text x="40" y="96" font-family="Inter,Arial" font-weight="800" font-size="46" fill="#7ED67A">?</text>
-<text x="80" y="60" font-family="Inter,Arial" font-weight="800" font-size="28" fill="#0F766E" opacity=".6">?</text>
-<rect x="40" y="300" width="400" height="14" rx="7" fill="#1F4B40"/>
-<path d="M250 300l14-62h120l-14 62z" fill="#9fb8b1"/><path d="M240 300h150v6H240z" fill="#7d9993"/>
-<circle cx="317" cy="268" r="7" fill="#fff" opacity=".7"/>
-<path d="M100 300c0-60 32-94 88-94s88 34 88 94z" fill="#0F766E"/>
-<path d="M172 208q16 22 32 0" stroke="#0b5c56" stroke-width="5" fill="none"/>
-<rect x="175" y="178" width="26" height="32" rx="10" fill="#7a4a2e"/>
-<g fill="#24160f"><circle cx="160" cy="118" r="26"/><circle cx="188" cy="98" r="28"/><circle cx="218" cy="116" r="26"/><circle cx="150" cy="148" r="22"/><circle cx="226" cy="148" r="22"/><circle cx="156" cy="176" r="18"/><circle cx="222" cy="176" r="18"/></g>
-<ellipse cx="188" cy="148" rx="36" ry="42" fill="#7a4a2e"/>
-<path d="M154 128c10-22 58-22 68 0-10-8-26-10-34-10s-24 2-34 10z" fill="#24160f"/>
-<path d="M168 136q8-6 15 0M194 136q8-6 15 0" stroke="#24160f" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-<circle cx="176" cy="150" r="4" fill="#24160f"/><circle cx="201" cy="150" r="4" fill="#24160f"/>
-<path d="M180 172q8 4 16-2" stroke="#4a2a18" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-<circle cx="152" cy="164" r="4" fill="#7ED67A"/>
-<path d="M124 250c-14-40-6-80 22-100" stroke="#0F766E" stroke-width="28" fill="none" stroke-linecap="round"/>
-<circle cx="150" cy="140" r="14" fill="#7a4a2e"/>
-<path d="M250 252c20 10 36 18 50 26" stroke="#0F766E" stroke-width="28" fill="none" stroke-linecap="round"/>
-<circle cx="304" cy="282" r="13" fill="#7a4a2e"/>
-</svg></div>
-    <div class="extras"><div class="ext sob">
-        <div>
-          <div class="lot" data-lottie="dashboard" aria-hidden="true"></div>
-          <span class="tag">Novo · Tecnologia sob medida</span>
-          <h3>Planilhas, apps, portais e dashboards sob medida</h3><span class="cont" data-cont="Planilha de controle|Dashboard|Portal da empresa|Automação de relatórios e avisos|App ou formulário no celular|Integração Google Planilhas e Excel/OneDrive|Apresentação gerencial em PowerPoint|Solução sob medida" hidden></span>
-          <p>Montamos planilhas, portais e painéis para organizar o que hoje está no papel, no caderno ou na cabeça de alguém, e para mostrar os números do negócio num lugar só.</p>
-          <ul>
-            <li>Planilhas de controle: estoque, caixa, vendas, entregas, frota, pedidos</li>
-            <li>Dashboards: painéis com vendas, estoque, caixa e equipe atualizados sozinhos</li>
-            <li>Portal da empresa: um endereço único com acessos, documentos e pedidos da equipe</li>
-            <li>Automação de tarefas repetitivas: relatórios e avisos por e-mail</li>
-            <li>Formulários e apps simples no celular, ligados à planilha</li>
-            <li>Integração entre Google Planilhas e Excel/OneDrive: os dados conversam entre os dois</li>
-            <li>Apresentações gerenciais em PowerPoint: resultados do mês, metas e indicadores prontos para a reunião</li>
-          </ul>
-          <div class="precos"><b>Preços de lançamento</b>
-            <table>
-              <tr><td>Ajuste ou conserto de planilha</td><td class="v">R$ 40/h <small>(mín. 1 h)</small></td></tr>
-              <tr><td>Planilha de controle simples (até 3 abas)</td><td class="v">R$ 98,50</td></tr>
-              <tr><td>Planilha completa (4 a 8 abas)</td><td class="v">R$ 198,50</td></tr>
-              <tr><td>Dashboard de indicadores</td><td class="v">R$ 248,50</td></tr>
-              <tr><td>Mini portal ou app Google</td><td class="v">a partir de R$ 398,50</td></tr>
-              <tr><td>Apresentação gerencial em PowerPoint (até 10 slides)</td><td class="v">R$ 123,50</td></tr>
-              <tr><td>Atualização mensal da apresentação</td><td class="v">R$ 74,50/mês</td></tr>
-              <tr><td>Suporte mensal de planilhas (1 h inclusa)</td><td class="v">R$ 49,50/mês</td></tr>
-            </table>
-            <p>Orçamento grátis pela ficha. 50% na aprovação e 50% na entrega · 1 rodada de ajustes · 7 dias de garantia nas fórmulas · prazo de 3, 7 ou 10 a 15 dias úteis, conforme o tamanho.</p>
+<section class="sec dig" id="digital">
+  <div class="wrap dig-g">
+    <div>
+      <span class="olho">Soluções digitais</span>
+      <h2>Chega de controle no caderno</h2>
+      <p class="intro">Montamos planilhas, apps, portais e dashboards sob medida para empresas, funcionários e autônomos resolverem problemas do dia a dia.</p>
+      <span class="selo"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Planilhas, apps, portais e dashboards sob medida</span>
+      <span class="cont" data-cont="Planilha de controle|Dashboard|Portal da empresa|Automação de relatórios e avisos|App ou formulário no celular|Integração Google Planilhas e Excel/OneDrive|Apresentação gerencial em PowerPoint|Solução sob medida" hidden></span>
+      <ul class="lista">
+        <li>Planilhas de controle: estoque, caixa, vendas, entregas, frota, pedidos</li>
+        <li>Dashboards: painéis com vendas, estoque, caixa e equipe atualizados sozinhos</li>
+        <li>Portal da empresa: um endereço único com acessos, documentos e pedidos da equipe</li>
+        <li>Automação de tarefas repetitivas: relatórios e avisos por e-mail</li>
+        <li>Formulários e apps simples no celular, ligados à planilha</li>
+        <li>Integração entre Google Planilhas e Excel/OneDrive: os dados conversam entre os dois</li>
+        <li>Apresentações gerenciais em PowerPoint: resultados do mês, metas e indicadores prontos para a reunião</li>
+        <li><a class="lk" href="/ponto/">Ponto RHAqui</a>: app de ponto com localização, escala, espelho e folha do mês. <a class="lk" href="/ponto/">Conhecer &rarr;</a></li>
+        <li><a class="lk" href="/escala/">Escala RHAqui</a>: a gente monta a escala da sua equipe do jeito que a convenção pede. <a class="lk" href="/escala/">Quero minha escala &rarr;</a></li>
+      </ul>
+      <details class="precos"><summary>Ver preços de lançamento</summary>
+        <table>
+          <tr><td>Ajuste ou conserto de planilha</td><td class="v">R$ 40/h <small>(mín. 1 h)</small></td></tr>
+          <tr><td>Planilha de controle simples (até 3 abas)</td><td class="v">R$ 98,50</td></tr>
+          <tr><td>Planilha completa (4 a 8 abas)</td><td class="v">R$ 198,50</td></tr>
+          <tr><td>Dashboard de indicadores</td><td class="v">R$ 248,50</td></tr>
+          <tr><td>Mini portal ou app Google</td><td class="v">a partir de R$ 398,50</td></tr>
+          <tr><td>Apresentação gerencial em PowerPoint (até 10 slides)</td><td class="v">R$ 123,50</td></tr>
+          <tr><td>Atualização mensal da apresentação</td><td class="v">R$ 74,50/mês</td></tr>
+          <tr><td>Suporte mensal de planilhas (1 h inclusa)</td><td class="v">R$ 49,50/mês</td></tr>
+        </table>
+        <p>Orçamento grátis pela ficha. 50% na aprovação e 50% na entrega · 1 rodada de ajustes · 7 dias de garantia nas fórmulas · prazo de 3, 7 ou 10 a 15 dias úteis, conforme o tamanho.</p>
+      </details>
+      <div class="entregues" id="entregues" hidden><b>Pedidos já recebidos</b>
+        <ul data-cont-lista="Planilha de controle|Dashboard|Portal da empresa|Automação de relatórios e avisos|App ou formulário no celular|Integração Google Planilhas e Excel/OneDrive|Apresentação gerencial em PowerPoint|Solução sob medida"></ul>
+      </div>
+      <a class="btn btn-pri" href="/pedido/?tipo=planilhas"><svg viewBox="0 0 24 24"><path d="M20 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20l1.2-4.4A8.4 8.4 0 1 1 20 11.5z"/></svg>Pedir orçamento grátis</a>
+    </div>
+    <div class="vitrine">
+      <div aria-hidden="true">
+        <p class="rot">Painel de controle</p>
+        <div class="vt">
+          <div class="bar">Painel de vendas · Novembro</div>
+          <div class="kpis">
+            <div class="kpi"><small>Vendas no mês</small><b>R$ 48,2 mil</b> <i>+12%</i></div>
+            <div class="kpi"><small>Ticket médio</small><b>R$ 86</b> <i>+4%</i></div>
+            <div class="kpi"><small>Caixa hoje</small><b>R$ 3.410</b></div>
           </div>
-          <div class="entregues" id="entregues" hidden><b>Pedidos já recebidos</b>
-            <ul data-cont-lista="Planilha de controle|Dashboard|Portal da empresa|Automação de relatórios e avisos|App ou formulário no celular|Integração Google Planilhas e Excel/OneDrive|Apresentação gerencial em PowerPoint|Solução sob medida"></ul>
-          </div>
-          <a class="btn btn-pri" href="/pedido/?tipo=planilhas">Pedir orçamento grátis</a>
+          <div class="barras"><span style="height:55%"><em>Sem 1</em></span><span style="height:72%"><em>Sem 2</em></span><span style="height:64%"><em>Sem 3</em></span><span style="height:92%"><em>Sem 4</em></span></div>
+          <div class="pe">Atualiza sozinho a partir das planilhas de vendas e caixa</div>
         </div>
-        <div class="vitrine" aria-hidden="true">
-          <div>
-            <p class="rot">Dashboard</p>
-            <div class="vt">
-              <div class="bar">Painel de vendas · Novembro</div>
-              <div class="kpis">
-                <div class="kpi"><small>Vendas no mês</small><b>R$ 48,2 mil</b> <i>+12%</i></div>
-                <div class="kpi"><small>Ticket médio</small><b>R$ 86</b> <i>+4%</i></div>
-                <div class="kpi"><small>Caixa hoje</small><b>R$ 3.410</b></div>
-              </div>
-              <div class="barras"><span style="height:55%"><em>Sem 1</em></span><span style="height:72%"><em>Sem 2</em></span><span style="height:64%"><em>Sem 3</em></span><span style="height:92%"><em>Sem 4</em></span></div>
-              <div class="pe">Atualiza sozinho a partir das planilhas de vendas e caixa</div>
-            </div>
-          </div>
-          <div class="duo duo1">
-            <div>
-              <p class="rot">Mini portal</p>
-              <div class="vt portal">
-                <div class="url"><i></i><i></i><i></i><span>portal.suaempresa.com.br</span></div>
-                <div class="ola">Olá, equipe!</div>
-                <div class="ptiles">
-                  <div><b>$</b>Holerites</div>
-                  <div><b>D</b>Documentos</div>
-                  <div><b>F</b>Pedir folga</div>
-                  <div><b>!</b>Avisos</div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div>
-            <p class="rot">Planilha de controle</p>
-        <div class="sheet">
+      </div>
+      <div aria-hidden="true">
+        <p class="rot">Mini portal</p>
+        <div class="vt portal">
+          <div class="url"><i></i><i></i><i></i><span>portal.suaempresa.com.br</span></div>
+          <div class="ola">Olá, equipe!</div>
+          <div class="ptiles"><div><b>$</b>Holerites</div><div><b>D</b>Documentos</div><div><b>F</b>Pedir folga</div><div><b>!</b>Avisos</div></div>
+        </div>
+      </div>
+      <div aria-hidden="true">
+        <p class="rot">Planilha de controle</p>
+        <div class="vt sheet">
           <div class="bar">Controle de estoque · Novembro</div>
           <table>
             <tr><th>Produto</th><th>Entrada</th><th>Saída</th><th>Saldo</th></tr>
@@ -649,69 +398,61 @@ button.btn{font-family:inherit}
           </table>
           <div class="seta">Aviso automático por e-mail quando o saldo fica baixo</div>
         </div>
-          </div>
-          
-          <div class="aviso-ex">Exemplos com dados fictícios</div>
-          <div class="ideias">
-            <p class="rot">Alguém teve uma ideia e nós concretizamos</p>
-            <a class="ideia" href="/ponto/"><b>Ponto RHAqui</b><span class="cont" data-cont="Ponto RHAqui" hidden></span><small>Uma empresa de Candeias pediu só uma planilha para anotar entradas e saídas. Virou um app de ponto com localização, escala, espelho e folha do mês em PDF. A partir de R$ 59/mês.</small><em>Conhecer o Ponto &rarr;</em></a>
-            <a class="ideia" href="/escala/"><b>Escala RHAqui</b><span class="cont" data-cont="Escala RHAqui" hidden></span><small>Montar a escala com domingos e feriados no rodízio tomava horas. Virou um serviço: a gente monta a escala da sua equipe do jeito que a convenção pede.</small><em>Quero minha escala &rarr;</em></a>
-          </div>
-        </div>
-      </div></div>
+      </div>
+      <div class="aviso-ex">Exemplos com dados fictícios</div>
     </div>
   </div>
 </section>
 
 <span id="vagas"></span>
-<section class="sec" id="candidato">
+<section class="sec cand-sec" id="candidato">
   <div class="wrap">
-    <span class="olho">Sou candidato</span>
+    <span class="olho">Candidato</span>
     <h2>Procurando emprego no comércio?</h2>
-    <div class="cards"><a class="card cand" href="/vagas/"><span class="ica ica-v"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="22" width="40" height="28" rx="5" fill="#E6F6F2" stroke="#0F766E" stroke-width="3"/><path d="M23 22v-5a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v5" fill="none" stroke="#0F766E" stroke-width="3"/><path d="M10 33h40" stroke="#0F766E" stroke-width="3"/><g class="lupa"><circle cx="44" cy="40" r="9" fill="#fff" stroke="#1F4B40" stroke-width="3.5"/><path d="M50.5 46.5l7 7" stroke="#1F4B40" stroke-width="4" stroke-linecap="round"/></g></svg></span><span class="tg">Grátis</span><h3>Vagas abertas</h3><p>Veja as vagas do comércio da região e candidate-se.</p><span class="vai2">Ver vagas &rarr;</span></a><a class="card cand" href="/pedido/?tipo=curriculo"><span class="ica ica-c"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="8" width="36" height="48" rx="5" fill="#fff" stroke="#0F766E" stroke-width="3"/><circle cx="25" cy="21" r="5" fill="#7ED67A"/><path class="ln l1" d="M34 19h10M34 24h7"/><path class="ln l2" d="M21 34h22"/><path class="ln l3" d="M21 41h22"/><path class="ln l4" d="M21 48h14"/><g class="lap"><path d="M44 50l10-18 4 2-10 18-5 2z" fill="#1F4B40"/></g></svg></span><span class="tg">Para quem busca emprego</span><h3>Currículo profissional</h3><span class="cont" data-cont="Currículo profissional" hidden></span><p>Currículo bem escrito, com revisão e dicas para a entrevista.</p><span class="vai2">Quero fazer meu currículo &rarr;</span></a><a class="card cand" href="/linkedin/"><span class="ica ica-l"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="8" width="48" height="48" rx="10" fill="#0A66C2"/><rect x="17" y="27" width="7" height="20" fill="#fff"/><circle cx="20.5" cy="19.5" r="4.3" fill="#fff"/><path d="M29 27h7v3c1.4-2.3 4-3.6 7-3.6 5 0 8 3.2 8 9.4V47h-7V37.5c0-3-1.2-4.6-3.6-4.6S36 34.6 36 37.5V47h-7z" fill="#fff"/></svg><i class="pop">+1</i></span><span class="tg">Novo</span><h3>Consultoria de LinkedIn</h3><span class="cont" data-cont="Consultoria de LinkedIn" hidden></span><p>Perfil que chama a atenção de recrutadores, revisado pela nossa especialista em RH.</p><span class="vai2">Conhecer a consultoria &rarr;</span></a></div>
+    <div class="cards">
+      <a class="card cd" href="/vagas/"><span class="tg g">Grátis</span><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M9 7v13M15 7v13"/></svg></span><h3>Vagas<br>abertas</h3><p>Veja as vagas do comércio da região e candidate-se.</p><span class="vai">Ver vagas &rarr;</span></a>
+      <a class="card cd" href="/pedido/?tipo=curriculo"><span class="tg b">Buscando emprego</span><span class="ico"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6M9 9h2"/></svg></span><h3>Currículo<br>profissional</h3><span class="cont" data-cont="Currículo profissional" hidden></span><p>Currículo bem escrito, com revisão e dicas para a entrevista.</p><span class="vai">Quero fazer meu currículo &rarr;</span></a>
+      <a class="card cd" href="/linkedin/"><span class="tg n">Novo</span><span class="ico"><svg viewBox="0 0 24 24" style="stroke:none"><rect x="3" y="9" width="4" height="12" fill="#0A66C2"/><circle cx="5" cy="4.8" r="2.3" fill="#0A66C2"/><path d="M9.5 9h3.8v1.7c.8-1.3 2.2-2 3.9-2 2.9 0 4.3 1.8 4.3 5.3V21h-4v-6.3c0-1.7-.7-2.6-2-2.6s-2.1.9-2.1 2.6V21h-3.9z" fill="#0A66C2"/></svg></span><h3>Consultoria<br>de LinkedIn</h3><span class="cont" data-cont="Consultoria de LinkedIn" hidden></span><p>Perfil que chama a atenção de recrutadores, revisado pela nossa especialista em RH.</p><span class="vai">Conhecer a consultoria &rarr;</span></a>
+    </div>
   </div>
 </section>
 
-<section class="sec quem" id="quem">
+<section class="sec" id="quem" style="padding-bottom:0">
   <div class="wrap">
-    <span class="olho">Quem somos</span>
-    <h2>Duas pessoas, uma forma de fazer RH</h2>
-    <p class="intro">RHAqui quer dizer RH perto de você: aqui na sua cidade, aqui no seu WhatsApp, aqui dentro da sua empresa.</p>
-    <div class="quem-g">
-    <figure class="foto-eq">
-      <img src="/img/equipe.webp" width="600" height="500" alt="Uislani e Marcelo Gonçalves, responsáveis pela RHAqui" loading="lazy" decoding="async">
-      <figcaption>Uislani e Marcelo, responsáveis pela RHAqui</figcaption>
-    </figure>
+    <div class="par">
+      <div class="foto"><img src="/img/home_casal.webp" width="1100" height="734" alt="Uislani e Marcelo Gonçalves, responsáveis pela RHAqui" loading="lazy"></div>
+      <div>
+        <span class="olho">Quem somos</span>
+        <h2>Duas pessoas que enxergam sua coragem</h2>
+        <p class="intro">RHAqui quer dizer RH perto de você: aqui na sua cidade, aqui no seu WhatsApp, aqui dentro da sua empresa.</p>
+      </div>
+    </div>
     <div class="pes-g">
-      <div class="pes">
-        <div class="av foto"><img src="/img/uislani.webp" width="92" height="92" alt="Uislani Gonçalves" loading="lazy"></div>
-        <div>
-          <h3>Uislani Gonçalves</h3>
-          <div class="cargo">Gestão de Pessoas e Departamento Pessoal</div>
-          <p>Gestora de RH com experiência prática em departamento pessoal e gerência de lojas do comércio. Domina a legislação trabalhista e a convenção coletiva do comércio da região e prepara currículos profissionais.</p>
-        </div>
-      </div>
-      <div class="pes">
-        <div class="av foto"><img src="/img/marcelo.webp" width="92" height="92" alt="Marcelo Gonçalves" loading="lazy"></div>
-        <div>
-          <h3>Marcelo Gonçalves</h3>
-          <div class="cargo">Implantação, Tecnologia e Suporte</div>
-          <p>Engenheiro de Produção, criador do Ponto RHAqui e do Escala RHAqui. Usa a visão de processos da engenharia para transformar rotinas de RH em ferramentas simples, implanta nas empresas e cuida do suporte de perto.</p>
-        </div>
-      </div>
+      <div class="pes"><img src="/img/home_uislani.webp" width="92" height="92" alt="Uislani Gonçalves" loading="lazy"><div><h3>Uislani Gonçalves</h3><div class="cargo">Gestão de Pessoas e Departamento Pessoal</div><p>Gestora de RH com experiência prática em departamento pessoal e gerência de lojas do comércio. Domina a legislação trabalhista e a convenção coletiva do comércio da região e prepara currículos profissionais.</p></div></div>
+      <div class="pes"><img src="/img/home_marcelo.webp" width="92" height="92" alt="Marcelo Gonçalves" loading="lazy"><div><h3>Marcelo Gonçalves</h3><div class="cargo">Implantação, Tecnologia e Suporte</div><p>Engenheiro de Produção, criador do Ponto RHAqui e do Escala RHAqui. Usa a visão de processos da engenharia para transformar rotinas de RH em ferramentas simples, implanta nas empresas e cuida do suporte de perto.</p></div></div>
     </div>
-    </div>
-    <div class="frase">RH simples, humano e que funciona.</div>
-    <p style="text-align:center;margin-top:18px"><a class="btn btn-pri" href="/pedido/?tipo=conversa">Agende uma conversa gratuita</a></p>
+  </div>
+  <div class="fecho">
+    <img class="marca-d" src="/img/rhaqui_logo_verde.webp" alt="" aria-hidden="true">
+    <p>Pensamos nas soluções RHAQUI<br>para facilitar sua gestão</p>
+    <a class="btn btn-pri" href="/pedido/?tipo=conversa"><svg viewBox="0 0 24 24"><path d="M20 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20l1.2-4.4A8.4 8.4 0 1 1 20 11.5z"/></svg>Agendar conversa gratuita</a>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
+    <figure class="depo" aria-label="Depoimento de cliente">
+      <span class="asp" aria-hidden="true">&ldquo;</span>
+      <div>
+        <blockquote>Gostaria de agradecer ao time RHAqui pela disponibilidade, atenção e parceria. Tivemos o apoio da equipe em demandas administrativas e de RH, que contribuíram para a melhoria e a organização dos nossos controles internos.</blockquote>
+        <div class="fez"><span>Controle do transporte da equipe</span><span>Matriz de treinamentos</span><span>Controle de almoço</span></div>
+        <figcaption class="quem"><b>Ápice</b> · Candeias/BA</figcaption>
+      </div>
+    </figure>
     <div class="rod-g">
       <div>
-        <div class="marca"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.2"/><path d="M5.5 19.5c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/></svg><i></i></span><span><b>RH</b>Aqui</span></div>
-        <p style="margin-top:10px">Soluções Empresariais · Uislani Gonçalves &amp; Marcelo Gonçalves</p>
+        <div class="marca"><img src="/img/rhaqui_logo_branco.webp" width="152" height="20" alt="RHAQUI"></div>
+        <p style="margin-top:14px">Soluções Empresariais · Uislani Gonçalves &amp; Marcelo Gonçalves</p>
       </div>
       <div><h4>Navegue</h4><a href="/#empresa">Para empresas</a><br><a href="/#digital">Soluções digitais</a><br><a href="/ponto/">Ponto RHAqui</a><br><a href="/escala/">Escala RHAqui</a><br><a href="/linkedin/">Consultoria de LinkedIn</a><br><a href="/vagas/">Vagas abertas</a><br><a href="/vagas/cadastrar/">Anunciar vaga grátis</a><br><a href="/pedido/">Fazer pedido</a></div>
       <div><h4>Contato</h4>(71) 99202-2915<br>rhaqui.solucoes@gmail.com<br>Candeias/BA</div>
