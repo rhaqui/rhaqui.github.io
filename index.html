@@ -251,6 +251,19 @@ footer a:hover{color:#fff}
 @media (prefers-reduced-motion:reduce){.exp,.exp>div,.app-ic,.desca svg{animation:none}}
 </style>
 <style id="marca-texto">.rq{display:inline-block;height:.7em;aspect-ratio:1870/246;vertical-align:baseline;background:currentColor;-webkit-mask:url(/img/rhaqui_wordmark.webp) center/contain no-repeat;mask:url(/img/rhaqui_wordmark.webp) center/contain no-repeat;overflow:hidden;white-space:nowrap;text-indent:110%;font-style:normal;margin:0 .04em}.btn>.rq{margin-left:-5px}</style>
+<style id="cartoes-clicaveis">
+a.flut,a.app-ic{text-decoration:none;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease}
+a.flut:hover,a.flut:focus-visible{transform:translateY(-4px);box-shadow:0 20px 44px rgba(0,0,0,.30),0 0 0 3px rgba(125,214,145,.55)}
+a.app-ic:hover{transform:translateY(-4px) scale(1.04)}
+a.flut{animation:brilho 2.8s ease-out infinite}
+a.flut.b{animation-delay:1.4s}
+a.flut:hover,a.flut:focus-visible{animation:none}
+@keyframes brilho{0%{box-shadow:0 14px 34px rgba(0,0,0,.22),0 0 0 0 rgba(125,214,145,.6)}70%{box-shadow:0 14px 34px rgba(0,0,0,.22),0 0 0 12px rgba(125,214,145,0)}100%{box-shadow:0 14px 34px rgba(0,0,0,.22),0 0 0 0 rgba(125,214,145,0)}}
+.flut .cab{flex-wrap:wrap}.flut.a{bottom:calc(100% - 345px)}
+.flut .ir{flex-basis:100%;margin-top:6px;font-size:12px;font-weight:700;color:#fff;background:var(--esc,#1F4B3F);border-radius:999px;padding:5px 10px;text-align:center;letter-spacing:.02em}
+a.flut:hover .ir{background:#2E6B57}
+@media (prefers-reduced-motion:reduce){a.flut{animation:none}}
+</style>
 </head>
 <body>
 
@@ -276,15 +289,15 @@ footer a:hover{color:#fff}
 </div>
 
 <section class="hero" id="inicio" aria-label="Apresentação">
-  <div class="flut a">
+  <a class="flut a" href="/ponto/" aria-label="Conhecer o Ponto RHAQUI">
     <div class="exp"><div class="mapp"><div class="marca-app"><span><img src="/img/rhaqui_logo_menta.webp" alt="RHAQUI">| PONTO</span></div><div class="lin ok"><span>Entrada</span><i>07:58 ✓</i></div><div class="lin pend"><span>Saída para almoço</span><i>--:--</i></div><div class="lin pend"><span>Retorno do almoço</span><i>--:--</i></div><div class="lin pend"><span>Saída final</span><i>--:--</i></div><div class="gps">Localização confirmada</div></div></div>
-    <div class="cab"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12.5 2.5 2.5 5-5.5"/></svg></span><div><span class="hora">7:58</span><b>Entrada registrada</b><small>Triângulo, Candeias/BA</small></div></div>
-  </div>
-  <div class="app-ic"><img src="/img/rhaqui_app_icon.webp" alt="Ícone do app Ponto RHAqui"></div>
-  <div class="flut b">
-    <div class="cab"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><div><b>Escala Dezembro<br>pronta</b></div></div>
+    <div class="cab"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12.5 2.5 2.5 5-5.5"/></svg></span><div><span class="hora">7:58</span><b>Entrada registrada</b><small>Triângulo, Candeias/BA</small></div><span class="ir">Ver o Ponto →</span></div>
+  </a>
+  <a class="app-ic" href="/ponto/" aria-label="Conhecer o Ponto RHAQUI"><img src="/img/rhaqui_app_icon.webp" alt="Ícone do app Ponto RHAqui"></a>
+  <a class="flut b" href="/escala/" aria-label="Conhecer a Escala RHAQUI">
+    <div class="cab"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><div><b>Escala Dezembro<br>pronta</b></div><span class="ir">Ver a Escala →</span></div>
     <div class="exp"><div class="msim"><div class="marca-app"><span><img src="/img/rhaqui_logo_menta.webp" alt="RHAQUI">| ESCALA</span></div><table><tr><th></th><th>S</th><th>T</th><th>Q</th><th>Q</th><th>S</th><th>S</th><th>D</th></tr><tr><td class="n">Ana</td><td class="m">M</td><td class="m">M</td><td class="f">F</td><td class="m">M</td><td class="m">M</td><td class="t">T</td><td class="m">M</td></tr><tr><td class="n">Bruno</td><td class="t">T</td><td class="t">T</td><td class="t">T</td><td class="f">F</td><td class="t">T</td><td class="m">M</td><td class="f">F</td></tr><tr><td class="n">Carla</td><td class="m">M</td><td class="f">F</td><td class="m">M</td><td class="m">M</td><td class="t">T</td><td class="t">T</td><td class="t">T</td></tr></table><div class="leg">M manhã · T tarde · F folga</div></div></div>
-  </div>
+  </a>
   <div class="wrap">
     <small class="onde">*Presencial em Candeias e região · Online para todo o Brasil</small>
     <h1><b>O RH</b> da sua loja, resolvido por <b>aqui.</b></h1>
