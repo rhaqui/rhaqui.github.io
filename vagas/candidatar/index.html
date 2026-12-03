@@ -6,7 +6,9 @@
 <title>Enviar currículo | RHAqui</title>
 <meta name="description" content="Envie seu currículo para uma vaga ou para o banco de talentos da RHAqui. Grátis, pelo site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
 <style>
 :root{--esc:#1F4B40;--ver:#0F766E;--cla:#E6F6F2;--pon:#7ED67A;--txt:#1d2b27;--sua:#5b6f69;--lin:#dde9e5;--fun:#f6faf8;--av:#8A5A00;--avf:#FFF2D6;--er:#B42318;--erf:#FDE7E5}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -81,12 +83,28 @@ footer a{text-decoration:underline}
 .ou input{width:20px;height:20px;margin-top:2px;flex-shrink:0;accent-color:var(--ver)}
 .prev{background:#FFF2D6;color:#8A5A00;border-radius:12px;padding:10px 14px;font-size:14px;margin-top:14px}
 </style>
+<style id="visual-03-12">
+/* Padrão visual RHAqui 03/12/2026 (igual à home) */
+:root{--esc:#1F4B3F;--cre:#F6F3EE;--are:#F4F0E9;--rod:#1D2D29}
+body{font-family:Satoshi,Inter,system-ui,sans-serif}
+h1,h2,h3,h4{font-family:Sora,Satoshi,system-ui,sans-serif;letter-spacing:-.02em}
+h1,h2{font-weight:700}
+header{background:var(--cre)!important;border-bottom:0!important;backdrop-filter:none!important}
+.marca img{height:22px;width:auto;display:block}
+footer .marca img{height:20px}
+.menu{text-transform:uppercase;letter-spacing:.03em;color:var(--esc)!important;font-size:14.5px!important}
+.menu a:not(.btn):hover{color:var(--ver)}
+.btn{font-weight:600!important;letter-spacing:.03em}
+header .btn,.hero .btn{text-transform:uppercase;font-size:14px!important}
+footer{background:var(--rod)!important}
+.hero{background:linear-gradient(180deg,var(--cre) 0%,#FAFAF9 100%)!important}
+</style>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a href="/" class="marca"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.2"/><path d="M5.5 19.5c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/></svg><i></i></span><span><b>RH</b>Aqui</span></a>
+    <a href="/" class="marca"><img src="/img/rhaqui_logo_verde.webp" width="168" height="22" alt="RHAQUI"></a>
     <a class="lk" href="/vagas/"><span>Ver </span>vagas abertas &rarr;</a>
   </div>
 </header>
